@@ -1,20 +1,25 @@
-# The remaining interval
+# What remains between the proved ranges
 
-[Overview](../README.md) · [Statement in full](../lean/Inspect.lean#L17-L23) · [Proof](../lean/Conclusion.lean#L37-L55)
+[Overview and definitions](../README.md) · [Roadmap](../ROADMAP.md) · [Lean statements](../lean/Recheck.lean)
 
-Suppose an increasing list of distinct integer denominators above one sums reciprocally to one and has every gap at most two. Its largest denominator $M$ must satisfy
+With $U=5^{24}2^{16945}$ and $d,T$ as in the overview, [`Final.actual`](../lean/Remainder.lean#L45) leaves two strict intervals for the original problem.
 
 $$
-U<M<T.
+ U<M<12196d\qquad\text{or}\qquad 12220d<M<T.
 $$
 
-The lower endpoint comes from the [last finite interval](../lean/LocalBand.lean#L379). The upper endpoint is the threshold in the [upper theorem](../lean/PriorUpper.lean#L27409). Both are covered. This identifies what remains **in this proof**. Other work may exclude additional parts of the interval.
+All four boundary points are accounted for. The theorem allows us to focus on this region even though we know more about some maxima inside it. [`Final.h4`](../lean/Remainder.lean#L76) and [`Final.sloan`](../lean/Remainder.lean#L79) restrict the independent prime questions to the same two intervals. The [covering-set criterion](../grid/README.md) describes their extra demands.
 
-## Two possible targets
+## Three further closed intervals for exact sums
 
-1. **Original question.** Show that every actual list with its maximum in the interval has a gap of at least three. [`original_iff`](../lean/Conclusion.lean#L37) proves equivalence to the full conjecture.
-2. **Independent prime choices.** For each prime, allow a separate selection of multiples satisfying its divisibility test. Show that every such collection must miss an adjacent pair in the required sense. The [precise remaining statement](../lean/LocalTarget.lean) quantifies over both ends of each admissible interval.
+For each $a$ in $\{19937,21701,23209\}$, set $n=2^a$. [MiddleRanges](../lean/MiddleRanges.lean) establishes the gap throughout
 
-An actual list supplies a legal selection at every prime, using its own multiples. [`middle_of_independent`](../lean/Assemble.lean#L85) proves that the second target suffices for the first. A successful direct proof may use the fact that all the multiples must come from one common list whose reciprocal sum is exactly one.
+$$
+               n\le M\le\left\lfloor 2718n/1000\right\rfloor.
+$$
 
-A failure of this independent test by itself would give no counterexample to Erdős. The [prime-power theorem](../prime-power-theorem/README.md) gives a separate sufficient condition for constructing actual counterexamples, at scales where that theorem applies.
+Each interval lies in the second region above. Its lower endpoint exceeds the 17,490-bit endpoint $12220d$ and its upper endpoint is below $T$. These three results are separate from the joined theorem.
+
+For $M<3n$ the only possible multiples of $n$ are $n$ and $2n$. If selected, $2n$ would be the only selected multiple of $2^{a+1}$, impossible after clearing denominators and reducing modulo 2. That leaves $n$ as the only possible multiple of $2^a$, so the same argument excludes it. Also $n-1$ is prime in the three cases by [Lucas–Lehmer certificates](../lean/MersenneProofs.lean). Its possible cofactors 1 and 2 have cleared nonempty sums 1, 2 and 3, all below the prime. Thus $n-1,n$ are consecutive omissions. The full reciprocal sum above $n$ is bounded by $\log(2.718)<1$.
+
+At $n=32$ and $M=80$ the distinction is visible. The independent binary test with a common denominator divisible by 64 allows 32 alone. The exact identity excludes 64 and then 32. [SecondDigit](../lean/SecondDigit.lean) proves this mechanism. Other independent rows could still produce a contradiction. No failure of H4 follows.

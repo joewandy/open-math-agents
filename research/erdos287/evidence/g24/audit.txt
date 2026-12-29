@@ -1,0 +1,53 @@
+K 14050 base bits 16957 H bits 3316 P bits 10092 ceiling percent 2
+K 14050 base bits 16957 H bits 3316 P bits 10092 ceiling percent 62
+terminal cap floors at Y0 13998 13996
+certificate 450fa04dc2ed4588b810e1ad201b8b7aa78d15ddf1896c5e273794f6260efa11
+K 37 base bits 47 H bits 9 P bits 29 ceiling percent 47
+0 82540373815877 floor 36 2 bits 16971 verified
+K 37 base bits 47 H bits 9 P bits 29 ceiling percent 37
+1 82746710468249 floor 36 2 bits 16972 verified
+K 37 base bits 47 H bits 9 P bits 29 ceiling percent 35
+2 82953562448447 floor 36 2 bits 16973 verified
+K 37 base bits 47 H bits 9 P bits 29 ceiling percent 62
+3 83160931805447 floor 36 2 bits 16975 verified
+K 37 base bits 47 H bits 9 P bits 29 ceiling percent 94
+4 83368819510349 floor 36 2 bits 16976 verified
+K 37 base bits 47 H bits 9 P bits 29 ceiling percent 15
+5 83577226892633 floor 36 2 bits 16977 verified
+K 37 base bits 47 H bits 9 P bits 29 ceiling percent 61
+6 83786155508537 floor 36 2 bits 16979 verified
+K 37 base bits 47 H bits 9 P bits 29 ceiling percent 8
+7 83995606022843 floor 36 2 bits 16980 verified
+K 37 base bits 47 H bits 9 P bits 29 ceiling percent 35
+8 84205580372027 floor 36 2 bits 16981 verified
+K 37 base bits 47 H bits 9 P bits 29 ceiling percent 79
+9 84416079542513 floor 36 2 bits 16983 verified
+K 37 base bits 47 H bits 9 P bits 29 ceiling percent 56
+10 84627104868179 floor 36 2 bits 16984 verified
+K 37 base bits 47 H bits 9 P bits 29 ceiling percent 16
+11 84838657701509 floor 36 2 bits 16985 verified
+K 37 base bits 47 H bits 9 P bits 29 ceiling percent 56
+12 85050739493033 floor 36 2 bits 16987 verified
+K 37 base bits 47 H bits 9 P bits 29 ceiling percent 9
+13 85263351356969 floor 36 2 bits 16988 verified
+K 37 base bits 47 H bits 9 P bits 29 ceiling percent 35
+14 85476494685719 floor 36 2 bits 16989 verified
+K 37 base bits 47 H bits 9 P bits 29 ceiling percent 54
+15 85690171144493 floor 36 2 bits 16991 verified
+K 37 base bits 47 H bits 9 P bits 29 ceiling percent 41
+16 85904381283023 floor 36 2 bits 16992 verified
+K 37 base bits 47 H bits 9 P bits 29 ceiling percent 3
+17 86119127241779 floor 36 2 bits 16993 verified
+K 37 base bits 47 H bits 9 P bits 29 ceiling percent 31
+18 86334409918739 floor 36 2 bits 16995 verified
+K 37 base bits 47 H bits 9 P bits 29 ceiling percent 39
+19 86550231499793 floor 36 2 bits 16996 verified
+K 37 base bits 47 H bits 9 P bits 29 ceiling percent 25
+20 86766591162089 floor 36 2 bits 16997 verified
+K 37 base bits 47 H bits 9 P bits 29 ceiling percent 10
+21 86983492346873 floor 36 2 bits 16999 verified
+K 37 base bits 47 H bits 9 P bits 29 ceiling percent 89
+22 87200936056343 floor 36 2 bits 17000 verified
+successive joins beyond the size-only test 22 plus the terminal join
+covered X < M <= Y, 5109 to 5118 digits, floor(Y/X) 1685762288
+decimal SHA-256 of Y c4dde35fb0875ecb869b3e581c9b3e19f5606da2e8412372024624d42baa3b4e

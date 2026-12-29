@@ -1,0 +1,9 @@
+maximum bit length 17490 digits 5265 5265 cap 12243
+SHA-256 of d written in decimal ec979ba837d5dfae8c1589dbe978fb21440ae3dad7ffcb4960b6544455843cd0
+LCM on the common cofactor subinterval, bit length 17541
+row 1 half-power base 331 bits 17477 lengths 12197 12221 individual complement succeeds True
+row 2 half-power base 347 bits 17477 lengths 12196 12220 individual complement succeeds True
+row 3 half-power base 59 bits 17477 lengths 12194 12218 individual complement succeeds True
+row 4 half-power base 113 bits 17477 lengths 12195 12219 individual complement succeeds True
+Three exact contacts at both ends of the interval and therefore throughout.
+PASS chain excluded, both alternating choices survive without sharing rule, both separate centres remain possible in Boolean test.

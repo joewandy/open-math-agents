@@ -20,7 +20,17 @@ TARGETS = {
     "prime-powers": "DirectChoice",
     "upper": "PriorUpper",
     "extension": "LocalBand",
-    "ranges": "Inspect",
+    "previous": "Inspect",
+    "grid": "GridInspect",
+    "joint": "SevenInspect",
+    "second-digit": "MiddleRanges",
+    "day27": "Day27Inspect",
+    "continuous": "Confirm",
+    "contacts": "ContactInspect",
+    "isolated": "Review",
+    "cuts": "CutReview",
+    "ranges": "Recheck",
+    "separate": "Reimport",
 }
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}
 FLAGS = ["-j1", "-s65536", "-DautoImplicit=false",
@@ -36,7 +46,7 @@ def read_inputs():
     with (HERE / "sources.tsv").open(encoding="utf-8", newline="") as f:
         rows = list(csv.DictReader(f, delimiter="\t"))
     actual = {p.relative_to(SOURCES).as_posix() for p in SOURCES.rglob("*.lean")}
-    require(len(rows) == len(actual) == 386 and {r["file"] for r in rows} == actual,
+    require(len(rows) == len(actual) == 500 and {r["file"] for r in rows} == actual,
             "Unexpected source inventory")
     graph, files = {}, {}
     for row in rows:

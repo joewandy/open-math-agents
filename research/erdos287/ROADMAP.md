@@ -1,35 +1,50 @@
-# How the proofs fit together
+# A guide to the proofs and the open cases
 
-[Overview](README.md) · [Progress](PROGRESS.md) · [Credits](CREDITS.md)
+[Overview](README.md) · [Verification record](PROGRESS.md) · [Reproduction](reproduction/README.md) · [Credits](CREDITS.md)
 
-```text
-                 Erdős problem 287
-                Split by the maximum M
-                          |
-       +------------------+------------------+
-       |                  |                  |
-     M ≤ U             U < M < T           T ≤ M
-    verified              OPEN             verified
-       |                  |                  |
-   12,949 rows       One exact list      145 groups
-   Last interval     or a stronger       Weighted counts
-   30 more pairs     prime test          Forbidden pair
-```
+Start with one increasing list of denominators $1<A=s_1<\cdots<s_k=M$ whose reciprocals sum to 1. If all jumps have size 1 or 2, then for each $A\le j<M$ the list contains $j$ or $j+1$. Finding two consecutive omissions inside the interval rules the list out.
 
-The [combined theorem](lean/Conclusion.lean#L37) shows that resolving the middle for actual lists would settle the question. A proof for all independent selections would also suffice.
+## Follow the proof for the original problem
 
-| Question | Start here | What the result supplies |
-|---|---|---|
-| Where does the finite range end? | [Intervals and joins](finite-proof/README.md) | The exact endpoint and a checked chain to it. |
-| Why does the upper range work? | [The two prime hits](upper-proof/README.md) | One pair that every admissible list must omit. |
-| What would solve the problem? | [The remaining interval](middle-range/README.md) | An equivalent restricted problem and a sufficient stronger test. |
-| What would refute it? | [The prime-power alternative](prime-power-theorem/README.md) | A specific failure that would produce many exact counterexamples. |
-| Can finite coverage just be doubled forever? | [The induction and a limitation](negative-results/README.md) | The precise missing hypothesis and an obstruction to one strategy. |
+~~~text
+                     Read the last denominator M
+                                  |
+         +------------------------+-----------------------+
+         |                        |                       |
+    Through U               Between U and T          From T onward
+         |                        |                       |
+    Certified pairs          Can four rows            One pair from
+    over intervals           force a gap?              the upper proof
+         |                        |                       |
+    Gap proved           Yes on [12196d,12220d]         Gap proved
+                                  |
+                     Two open intervals remain
+                                  |
+                  Three more closed subintervals
+                    ruled out by the binary test
+                                  |
+                 Can we rule out every other M?
+                                Open
+~~~
 
-## How this relates to Left to Solve
+1. [Finite intervals](finite-proof/README.md) start with a small exact proof and then use Sloan's numerical witnesses. The [new arithmetic](new-ranges/README.md) controls a row of multiples using both the selected and omitted cofactors. The [joined range](lean/Resolution.lean) reaches $U=5^{24}2^{16945}$.
+2. [Upper proof](upper-proof/README.md) gives a forbidden pair for each $M\ge T$. The file includes the entire sampling argument. The [definitions of $d$ and $T$](README.md) fix the thresholds used in this package.
+3. [Shared factors](new-ranges/Contacts.md) exclude the intervening closed interval. [Recheck](lean/Recheck.lean) states all endpoints explicitly and checks the original question and the independent prime test separately.
+4. [Three binary intervals](middle-range/README.md) use another consequence of exact equality. Their separate theorem applies only to the original question.
 
-The [Sloan parent reduction](lean/OMAReductions/R_Erdos287_erdos_287_R1_H2_R3.lean) labels the small, finite and subsequent ranges H1, H2 and H3. The labels restart under each reduction.
+## Which statement would suffice?
 
-* The [local finite split](lean/OMAReductions/R_Erdos287_erdos_287_R1_H2_R3_H2_R1.lean) builds a proof of the parent's H2. The 30 additional pairs extend beyond that target.
-* The [upper split](lean/OMAReductions/R_Erdos287_erdos_287_R1_H2_R3_H3_R1.lean) is a different branch under the parent's H3. Its own H1, H2 and H3 are supplied in this package. Its H4 is the remaining independent-choice problem after removing the verified part, by [`h4_iff`](lean/Assemble.lean#L32).
-* [PR #377688](https://github.com/lefttosolve2/open-math-agents/pull/377688) contains that upper split and proofs of its first two hypotheses. This research package includes the upper sampling argument as well. It does not change the PR or confer a checker verdict.
+| Question | What a proof must exclude |
+|---|---|
+| Original gap conjecture | A single covering list with the actual endpoints and reciprocal sum exactly 1. |
+| Middle hypothesis H4 of the local reduction | A covering subset of an admissible interval whose reciprocal sum lies on a [specified rational grid](grid/README.md). This subset may omit the prescribed endpoints. |
+
+[`Final.sufficient`](lean/Remainder.lean#L82) proves the implication from the second statement to the first. The converse is unknown here. In particular, finding a set on the grid would still leave the exact sum and endpoints to check.
+
+## Where a new argument would help
+
+* **One set of choices.** [Powers of seven](joint-choices/README.md) give a small obstruction that cannot be inferred from whether each individual site is possible. [Separated rows](separate-rows/README.md) show how larger primes can force matching choices. The remaining difficulty is to guarantee a conflict for every surviving list, including at a single isolated maximum.
+* **Shortening a counterexample.** [Endpoint repair](paper/README.md) explains why preserving divisibility through a cut can still leave a hole in the cover. Two different primes may block the two ends. The [concrete example](separate-rows/Control.md) shows the effect of an extra prime.
+* **Extending the finite proof.** [A conditional doubling step](negative-results/README.md) needs a supply of witnesses. The [prime-power alternative](prime-power-theorem/README.md) identifies a necessary condition for the conjecture. Neither argument currently supplies the next witness at every scale.
+
+For orientation, G21 denotes the upper proof, G22 the independent-choice criterion, G23 the exact-list work and finite joins, G24 the new continuous range and shared-factor result, and G25 the separated-row test. These are stages of this research. The [progress record](PROGRESS.md) distinguishes local checks from public submissions.

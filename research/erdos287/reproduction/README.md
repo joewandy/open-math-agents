@@ -16,11 +16,20 @@ git sparse-checkout set research/erdos287
 cd research/erdos287
 ```
 
-The next command uses only Python 3.10 or later. It verifies all 386 source hashes, checks local imports and rejects dependency cycles. This is an integrity check. The mathematics is checked in step 3.
+The next command uses only Python 3.10 or later. It verifies all 500 source hashes, checks local imports and rejects dependency cycles. This is an integrity check. The mathematics is checked in step 3.
 
 ```bash
 python3 reproduction/check.py --sources-only
+sha256sum --quiet -c SHA256SUMS
 ```
+
+The checksum list covers the individual files inside the archive, excluding the list itself. To reproduce the independent arithmetic checks, use Python 3.12 on Linux as an ordinary user with assertions enabled. No third-party Python packages are required. Run this from the project directory.
+
+```bash
+python3 -IB reproduction/evidence.py
+```
+
+The [script](evidence.py) checks the G24 band, shared factors and cuts. It also regenerates the two G25 rows and the 354-term list before independently checking the evidence. It compares six outputs byte for byte. These calculations supplement the Lean replays.
 
 ## 2. Set up Lean in a separate directory
 
@@ -42,19 +51,19 @@ Leave the dependency revisions in the upstream manifest unchanged. For a preconf
 
 ## 3. Choose a check
 
-Start with the five-module obstruction proof.
+Start with the five-module obstruction proof. Use `ranges` for the main joined theorem, `second-digit` for the three separate intervals, or `separate` for the distant-row comparison.
 
 ```bash
 lake env python3 "$project/reproduction/check.py" obstruction
 ```
 
-For all 386 modules, including all numerical certificates, run
+For all 500 modules, including all numerical certificates, run
 
 ```bash
 lake env python3 "$project/reproduction/check.py" all --jobs 2
 ```
 
-Each invocation compiles the selected sources in a fresh temporary directory, runs `leanchecker -v` on each resulting module and audits the embedded `#print axioms` reports. Only `propext`, `Classical.choice` and `Quot.sound` are allowed. The checked range statement is restated in [Inspect.lean](../lean/Inspect.lean). Expect substantial CPU time for the full replay. Each invocation starts over. Use one job on a machine with limited memory. Set `TMPDIR` to a directory with room for temporary Lean objects.
+Each invocation compiles the selected sources in a fresh temporary directory, runs `leanchecker -v` on each resulting module and audits the embedded `#print axioms` reports. Only `propext`, `Classical.choice` and `Quot.sound` are allowed. The checked range statement is restated in [Recheck.lean](../lean/Recheck.lean). Expect substantial CPU time for the full replay. Each invocation starts over. Use one job on a machine with limited memory. Set `TMPDIR` to a directory with room for temporary Lean objects.
 
 | Target | Modules | Scope |
 |---|---:|---|
@@ -63,8 +72,18 @@ Each invocation compiles the selected sources in a fresh temporary directory, ru
 | `prime-powers` | 158 | Dependencies of `DirectChoice.either` |
 | `upper` | 4 | Combined upper proof and three reduction files |
 | `extension` | 17 | The additional 30 intervals |
-| `ranges` | 212 | Joined finite and upper proof, including the inspection |
-| `all` | 386 | Every source, including five additional modules from the original 163-module prime-power check |
+| `previous` | 212 | Earlier finite and upper proof through the 4,067-digit cutoff |
+| `grid` | 6 | Independent-choice criterion |
+| `joint` | 15 | Simultaneous restrictions and linear relaxation |
+| `second-digit` | 6 | Three additional intervals using binary divisibility |
+| `day27` | 271 | Sloan's day 27 data and the joined 5,109-digit range |
+| `continuous` | 277 | Continuous range through the 5,118-digit cutoff |
+| `contacts` | 13 | Shared-factor restriction |
+| `isolated` | 26 | Four-prime interval with 5,265-digit endpoints |
+| `cuts` | 12 | Four-prime and five-prime endpoint tests |
+| `ranges` | 290 | Joined range proof with two remaining open intervals |
+| `separate` | 13 | Distant rows and the extra prime with 47 multiples |
+| `all` | 500 | Every source, including five additional modules from the original 163-module prime-power check |
 
 Modules overlap between targets. Do not add the counts. The original prime-power check also audited a separate import of all public and private theorem declarations. The portable checker audits the reports present in the released files. The two report counts serve different purposes.
 

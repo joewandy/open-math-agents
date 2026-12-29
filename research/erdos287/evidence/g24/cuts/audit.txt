@@ -1,0 +1,17 @@
+When a pair is missed, full mass is < 84/100 on the left or < 46/100 on the right.
+Every unit-capable cut contains the entire interval 884977897 1043651633
+prime 65228227 cofactors 7 21 masks 32768 pass 2
+prime 63212707 cofactors 8 22 masks 32768 pass 2
+prime 1043651633 cofactors 1 1 masks 2 pass 1
+prime 884977897 cofactors 1 1 masks 2 pass 1
+prime 913195177 cofactors 1 1 masks 2 pass 1
+[65228227, 63212707] states 00 01 10 11
+[65228227, 63212707, 1043651633] states 10 11
+[65228227, 63212707, 884977897] states 01 11
+[65228227, 63212707, 1043651633, 884977897] states 11
+[65228227, 63212707, 1043651633, 884977897, 913195177] states none
+Full-span common masks. Low < 57/100, high > 11/10. Neither is a unit sum.
+Reduced-residue proof reproduced. The exact fifth prime forces the missing multiple 14p.
+Nonempty proper subintervals covered by the implication 436254560070253560
+Separate 17 to 95 projection check 3081 intervals with at least two sites.
+PASS. The four-prime obstruction concerns selected tests. The fifth prime rules out the exact sum.

@@ -1,0 +1,24 @@
+G24 comparison
+G 4199 H 13 a b 3 3 synchronised [13, 17, 19] 14 differs
+G25 exact control
+trials through first joint hit 23368
+p 5429904253440779869610917961147 q 5366341359385390939544794227949 row sizes 42 40
+A 124887797829137937001051113106381 M 391742919235133538586769978640277 D 410555180440430163438262940577600
+G 203079283326684719 H 372 4 H^6 10600287165628416
+only positive quotients among 1 through 372 using every auxiliary prime 73 71
+p slots [23, 46, 69] unique (1, 1, 1)
+q slots [73] unique (1,)
+q slots [31, 62] unique (0, 1)
+four-prime projections 102 sites and two disjoint pairs
+prime neighbours above M/2 2 out of 145 locations [225386337094186419460881357573859, 238915787151394314262880390290469]
+exact sum 1 in two computations. Distinct terms 354 minimum 2 maximum 391742919235133538586769978640277
+both neighbours of both singleton primes selected. A is not the minimum of this exact list
+a surviving short relation u v 378359 367993 K divides u
+extra prime 8317829107047355956294431053321 multiples through M 47
+forced holes 166356582140947119125888621066419 166356582140947119125888621066420 through 397109260594518929526314772868225
+PASS. No global gap claim for the witness. The two omissions alone defeat every possible list at M.
+Scale check, endpoints only, no new continuous range
+K 18013 numbers of upper-half primes including K 947
+20 chosen auxiliary primes 9007 9011 9013 9029 9041 9043 9049 9059 9067 9091 9103 9109 9127 9133 9137 9151 9157 9161 9173 9181
+G bits 264 n bits 25976 bits of Kn and 2Kn 25990 25991
+PASS. Direct integer comparisons at K = 18013, including the older height and dilation thresholds.

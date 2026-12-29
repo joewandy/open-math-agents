@@ -1,38 +1,40 @@
 # Erdős 287 · Gaps in Egyptian fractions
 
-**Partial results in Lean 4 · 27 December 2026 · [@joewandy](https://github.com/joewandy)**
+**Partial results in Lean 4 · 29 December 2026 · [@joewandy](https://github.com/joewandy)**
 
-**The conjecture remains open.** We verified the gap through a 4,067-digit endpoint and from a much larger threshold onward. A single Lean theorem identifies the exact interval left to prove.
+Write 1 as a sum of distinct unit fractions with increasing integer denominators greater than 1. Must two successive denominators differ by at least 3? For example, $1/2+1/3+1/6=1$ and the jump from 3 to 6 has size 3.
 
-[Read the roadmap](ROADMAP.md) · [Check the proofs](reproduction/README.md) · [Download the source bundle](https://raw.githubusercontent.com/joewandy/open-math-agents/erdos287-verified/research/erdos287/Erdos287-source.zip) · [Credits](CREDITS.md)
+**The conjecture remains open.** We prove the gap for every maximum denominator through the 5,118-digit number $U=5^{24}2^{16945}$, on several further intervals and above an explicit upper threshold. The uncovered region is still enormous.
 
-## The question
+[Roadmap](ROADMAP.md) · [Download the sources](https://raw.githubusercontent.com/joewandy/open-math-agents/erdos287-verified/research/erdos287/Erdos287-source.zip) · [Reproduce the checks](reproduction/README.md) · [Verification record](PROGRESS.md) · [Credits](CREDITS.md)
 
-Write 1 as a sum of distinct unit fractions with increasing integer denominators greater than 1. Must two successive denominators differ by at least 3?
+## Where a counterexample could lie
 
-For example, $1/2+1/3+1/6=1$. The jump from 3 to 6 has size 3. A counterexample would have to get all the way from the smallest denominator to the largest, $M$, without skipping two adjacent integers.
+Write $M$ for the last denominator. Define
 
-## What is proved
+$$
+d=1+2675\cdot 2^{17000}\operatorname{lcm}(1,\ldots,320),\qquad
+T=2^{2^{4096k^{10}}},\quad k=145\cdot2^{400000000000}.
+$$
 
-| Largest denominator | Result | Lean entry point |
-|---|---|---|
-| $M \le U$ | The gap is at least 3. The endpoint $U$ has 4,067 decimal digits. | [Finite proof](finite-proof/README.md) · [`lower`](lean/Conclusion.lean#L28) |
-| $U < M < T$ | The entire question is equivalent to its restriction to this open interval. | [What remains](middle-range/README.md) · [`original_iff`](lean/Conclusion.lean#L37) |
-| $T \le M$ | The gap is at least 3. A single forbidden pair works for every list with this maximum. | [Upper proof](upper-proof/README.md) · [`upper`](lean/PriorUpper.lean#L27409) |
+| Region | What the joined Lean proof establishes |
+|---|---|
+| $M\le U$ | The [finite proof](finite-proof/README.md) uses Sloan's day 27 data and a [new test for entire rows of multiples](new-ranges/README.md). |
+| $U<M<12196d$ | This is the first interval still to be settled. |
+| $12196d\le M\le12220d$ | A chain of three [shared factors](new-ranges/Contacts.md) excludes the interval. Both endpoints have 5,265 digits. |
+| $12220d<M<T$ | This is the second interval still to be settled. [Three further intervals](middle-range/README.md) inside it are proved separately. |
+| $T\le M$ | The [upper proof](upper-proof/README.md) finds consecutive forbidden sites for every such maximum. |
 
-Here $X=\lfloor 1116544\cdot 2^{13475}/1000000\rfloor$. The [exact endpoint](lean/LocalBand.lean#L390-L398) satisfies $4770660693X\le U<4770660694X$. The upper threshold is $T=2^{2^{4096k^{10}}}$ with $k=145\cdot 2^{400000000000}$. Both endpoints are included in the verified ranges.
+[`Final.actual`](lean/Remainder.lean#L45) proves that settling the original problem is equivalent to proving the gap on the two open intervals. [`Final.location`](lean/Remainder.lean#L54) applies directly to a hypothetical counterexample. These are the bounds of this assembly. [Sloan reports a stronger upper bound separately](https://github.com/sloan111/open-math-agents/blob/7fbeb53179d1302af6659661c4100a7bb89911c4/research/erdos287/day27/report.md).
 
-These are the endpoints of **this proof**. [Sloan's separate calculation](https://github.com/sloan111/open-math-agents/tree/erdos287-adjacent-multiples/research/erdos287/day24) reports a longer continuous range. We use the earlier Sloan certificate and a different extension. No priority or record claim is intended.
+## What might bridge the gap?
 
-## Two results about possible routes through the middle
+* [A single covering set](grid/README.md) characterises the independent prime test. An actual unit sum satisfies further restrictions. [A small example](joint-choices/README.md) explains why two individually possible choices can be incompatible.
+* [Separated prime rows](separate-rows/README.md) can force matching choices even on distant parts of the interval. A 354-term exact sum shows why some pairs survive. The missing step is to force another incompatible choice in every surviving case.
+* [Prime powers](prime-power-theorem/README.md), [attempts at induction](negative-results/README.md) and [endpoint repair](paper/README.md) explain the scope of three other approaches. The last is a research discussion.
 
-* [A necessary prime-power condition](prime-power-theorem/README.md). At sufficiently large scales, absence of a specified pair of neighbouring integers would give exponentially many actual counterexamples. We prove this implication without establishing that the pair is ever absent.
-* [Doubling and its limits](negative-results/README.md). A suitable pair of primes lets one double a verified interval. Infinitely many starting primes defeat any fixed finite choice of multipliers and exponents. The question of success at every scale remains open.
+## How to check or reuse this work
 
-## Checking the work
+Start with [Recheck.lean](lean/Recheck.lean) for the statements or the [small example at 50](finite-proof/README.md) for the method. The proof uses the **type** of the [Formal Conjectures statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/287.lean#L33-L47). No proof of the conjecture is assumed.
 
-The [inspection file](lean/Inspect.lean) restates the conclusions and checks their axioms. The proof uses the **type** of the [original conjecture](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/287.lean#L33-L47). No proof of the open conjecture is assumed.
-
-The [source inventory](reproduction/sources.tsv) covers 386 Lean files. From this directory, check the files with `python3 reproduction/check.py --sources-only`. For kernel replay, follow the [build instructions](reproduction/README.md). [Progress and checks](PROGRESS.md) distinguishes local verification from Left to Solve submissions.
-
-This independent research used OpenAI Codex. The [attribution notes](CREDITS.md) identify the earlier arguments, data and adapted code.
+Run `python3 reproduction/check.py --sources-only` here to check the [500 Lean sources](reproduction/sources.tsv). See the [instructions](reproduction/README.md) for kernel replay and independent arithmetic checks. The research used OpenAI Codex. [Credits](CREDITS.md) identify the earlier results, numerical witnesses and adapted code.
