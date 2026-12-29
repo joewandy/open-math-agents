@@ -4,6 +4,10 @@
 
 The downloadable bundle contains the same Lean and Python sources as this directory. Generated Lean certificate modules are included as text. No private server, external witness generator, precompiled local proof or author account is needed.
 
+## One-file check of the finite extension
+
+To check just the final 24 intervals, use [the small ZIP](https://raw.githubusercontent.com/joewandy/open-math-agents/erdos287-verified/research/erdos287/day27/Erdos287-Day27.zip) and follow its [instructions](../day27/README.md). The proof needs only the pinned Lean and Mathlib versions. Its optional comparison with Sloan's H2 uses four upstream reductions. The supplement has its own [checksums](../day27/SHA256SUMS). The steps below cover the 500 modules in `lean/`.
+
 ## 1. Obtain just this project
 
 [Download the ZIP](https://raw.githubusercontent.com/joewandy/open-math-agents/erdos287-verified/research/erdos287/Erdos287-source.zip), extract it and enter the `erdos287` directory. Alternatively use a sparse checkout.

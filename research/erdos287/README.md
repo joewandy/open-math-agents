@@ -8,6 +8,12 @@ Write 1 as a sum of distinct unit fractions with increasing integer denominators
 
 [Roadmap](ROADMAP.md) · [Download the sources](https://raw.githubusercontent.com/joewandy/open-math-agents/erdos287-verified/research/erdos287/Erdos287-source.zip) · [Reproduce the checks](reproduction/README.md) · [Verification record](PROGRESS.md) · [Credits](CREDITS.md)
 
+## Check the last 24 intervals in one file
+
+[Download the small ZIP](https://raw.githubusercontent.com/joewandy/open-math-agents/erdos287-verified/research/erdos287/day27/Erdos287-Day27.zip) · [Read the guide](day27/README.md) · [View the Lean proof](day27/ExtendDay27.lean#L1019)
+
+The proof starts at Sloan's 5,109-digit cutoff and reaches the 5,118-digit bound $U$ above. It imports only Mathlib. `Gap287.Day27.gap` gives two consecutive denominators that differ by at least three. [The comparison with Sloan's bounded problem](day27/ExtendDay27.lean#L991) shows that raising its lower cutoff to $U$ leaves an equivalent problem. This file covers the final 24 intervals of the existing finite proof.
+
 ## Where a counterexample could lie
 
 Write $M$ for the last denominator. Define
@@ -37,4 +43,4 @@ $$
 
 Start with [Recheck.lean](lean/Recheck.lean) for the statements or the [small example at 50](finite-proof/README.md) for the method. The proof uses the **type** of the [Formal Conjectures statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/287.lean#L33-L47). No proof of the conjecture is assumed.
 
-Run `python3 reproduction/check.py --sources-only` here to check the [500 Lean sources](reproduction/sources.tsv). See the [instructions](reproduction/README.md) for kernel replay and independent arithmetic checks. The research used OpenAI Codex. [Credits](CREDITS.md) identify the earlier results, numerical witnesses and adapted code.
+Run `python3 reproduction/check.py --sources-only` here to check the [500 main Lean sources](reproduction/sources.tsv). See the [instructions](reproduction/README.md) for kernel replay and independent arithmetic checks. The research used OpenAI Codex. [Credits](CREDITS.md) identify the earlier results, numerical witnesses and adapted code.

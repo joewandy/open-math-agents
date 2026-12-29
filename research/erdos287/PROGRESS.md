@@ -2,9 +2,15 @@
 
 **29 December 2026.** These are partial results. The [original problem](README.md) and the [independent prime question](grid/README.md) remain open. The research branch is separate from the Left to Solve review process.
 
-## New in this release
+## Standalone check of the last 24 intervals
 
-The package retains all 386 earlier Lean files byte for byte and adds 114. [The inventory](reproduction/sources.tsv) gives a SHA-256 hash and source group for each module. See the [roadmap](ROADMAP.md) for the mathematical dependencies.
+[ExtendDay27.lean](day27/ExtendDay27.lean) proves the gap for exact reciprocal sums from Sloan's day 27 endpoint through $5^{24}2^{16945}$. It also compares the two lower cutoffs in his bounded integer problem. The [optional check](day27/match/MatchDay27.lean) applies the equivalence to [the accepted declaration](https://github.com/lefttosolve2/open-math-agents/blob/ffebb1318fba23eb53bdfc17e93a91486048fb0e/reductions/Erdos287.erdos_287.R1.H2.R3.H3.R2.H2.R1.lean#L31-L44) directly.
+
+We checked the standalone proof before loading the four upstream reductions. All six modules, including the comparison, passed kernel replay in Lean 4.33.1. The five axiom reports used only `propext`, `Classical.choice` and `Quot.sound` or a subset. The [guide](day27/README.md) gives the statement, attribution and check command. These two files sit outside the 500-module build below. The interval covered is unchanged.
+
+## Main proof collection
+
+The main proof collection retains all 386 earlier Lean files byte for byte and adds 114. [The inventory](reproduction/sources.tsv) gives a SHA-256 hash and source group for each module. See the [roadmap](ROADMAP.md) for the mathematical dependencies.
 
 * G22 gives [the covering-set criterion](grid/README.md).
 * G23 checks the [day 27 data](lean/Day27Inspect.lean) and adds [three intervals](middle-range/README.md) for exact lists. The companion G23a work includes [joint restrictions](joint-choices/README.md).
