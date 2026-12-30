@@ -1,0 +1,8 @@
+Counts {'joint_dead': 2103, 'joint_live': 1410, 'no_endpoint': 9612, 'single_dead': 3094, 'single_live': 1390, 'survives': 41199}
+Population pairs 58808 bases 6536
+Endpoint loss pairs 7997 bases 4370
+No common low pairs 3513 bases 2497
+No common low and high row active pairs 1410 bases 1257
+Every nonempty low choice and high row active pairs 1012 bases 953
+Same, three low bits pairs 58 bases 57
+All classifications, first-index optima and nine digests match.

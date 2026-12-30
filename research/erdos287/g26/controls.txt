@@ -1,0 +1,12 @@
+S=(2, 4, 6) mass=11/12 misses=0 D=3 D/V=3/4 u=[10, 15, 30] g=5 d=1500
+S=(2, 3, 6) mass=1 misses=1 D=0 D/V=0 u=[30, 0, 30] g=30 d=54000
+Small endpoint-preserving sets {'coefficient_terms': 0, 'cover': 2553, 'difference_extra': 16366, 'exact': 5, 'exact_cover': 0, 'exponent_collisions': 112, 'first_digits_wrong_passes': 0, 'full_digits_wrong_passes': 0, 'intervals': 91, 'joint_nontrivial': 15534, 'one_miss': 3688, 'prime_power_tests': 22042, 'prime_power_wrong_passes': 4255, 'sets': 16369}
+Distinct omitted sets checked 4096 rank primes (2, 3, 5, 7, 11, 13, 17)
+All exact lists through 15 [(2, 3, 6), (2, 3, 10, 15), (2, 4, 6, 12), (2, 4, 10, 12, 15), (3, 4, 6, 10, 12, 15)]
+g23/abundance/examples.txt e329d0dd948a3c12a1edfcce5e1da7037d45d0df768b1540bfb7f729e974d389
+I=[2,6] sets=1 both ends=1 min misses=1 optimum sets=1 optimum masks=1 minimal masks=1 starts 2 mod 3 covered=1 distinct weights g=1 d=1
+I=[6,30] sets=2 both ends=1 min misses=7 optimum sets=1 optimum masks=1 minimal masks=2 starts 2 mod 3 covered=0 distinct weights g=1 d=2
+I=[18,108] sets=385 both ends=57 min misses=20 optimum sets=2 optimum masks=2 minimal masks=199 starts 2 mod 3 covered=0 distinct weights g=10 d=24
+I=[20,115] sets=485 both ends=479 min misses=20 optimum sets=1 optimum masks=1 minimal masks=260 starts 2 mod 3 covered=0 distinct weights g=7 d=51
+g25/list.txt 1a22d06d790c93df306b55124fa7cd9ab652802a02e79d0378c40c3196a586b4
+G25 n=354 mass=1 min=2 max=391742919235133538586769978640277 missed pairs=391742919235133538586769978639569 checked missed pair=166356582140947119125888621066419,166356582140947119125888621066420 selected-lcm decimal digits=157

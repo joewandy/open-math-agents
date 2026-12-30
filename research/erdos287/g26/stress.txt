@@ -1,0 +1,4 @@
+B and D exact cover-mask checks {'covers': 2553, 'cut_matrices': 24843, 'energy_terms': 22042, 'rank_two_blocks': 56, 'row_preserving_fills': 2439, 'strict_fills': 2091, 'target_intervals': 27}
+D synthetic totals only {'cubes': 20, 'jet_coefficients': 2096, 'orders': 100, 'points': 136}
+A sample pair costs and C/E synthetic coefficients {'chains_tested_by_class_count': 11, 'weighted_bounds': 336}
+PASS

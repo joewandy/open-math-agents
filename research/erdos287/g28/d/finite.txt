@@ -1,0 +1,4 @@
+Odd interval skeletons 3505 signed minima 47104 forced-zero sets 2048
+Harmonic identities 131070 exact words 10
+Top masks extended to the full grid 523 individual digit repairs 441
+Row choices 78 direct word instances 388796 eligible path inputs 42

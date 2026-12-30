@@ -1,0 +1,22 @@
+PASS 22 input hashes and 11 local modules
+PASS emit.py reproduces lean/G29Rows.lean
+PASS primes.py reproduces lean/G29Prime.lean
+PASS audit.py reproduces controls/audit.txt
+PASS test.py reproduces controls/test.txt
+PASS extra.py reproduces controls/extra.txt
+PASS caps.py reproduces controls/caps.txt
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+PASS Exclusion, 2 axiom reports and kernel replay
+PASS RenewCap, 7 axiom reports and kernel replay
+PASS RenewOmit, 4 axiom reports and kernel replay
+PASS Complement, 7 axiom reports and kernel replay
+PASS CubicPrime, 11 axiom reports and kernel replay
+PASS FinitePower, 4 axiom reports and kernel replay
+PASS MassWindow, 1 axiom reports and kernel replay
+PASS G29Rows, 14 axiom reports and kernel replay
+PASS G29Prime, 11 axiom reports and kernel replay
+PASS G29Band, 10 axiom reports and kernel replay
+PASS G29Audit, 9 axiom reports and kernel replay
+PASS G29Read, 81 axiom reports and kernel replay
+PASS 80 matching reports plus Gap287.window and 12 replays
+Gap287.G29.result depends on Classical.choice, Quot.sound, propext

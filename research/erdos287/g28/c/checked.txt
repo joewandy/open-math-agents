@@ -1,0 +1,4 @@
+K=11 product screen 27720 83711 14 13 [1, 2, 3, 5, 6, 7, 8, 9, 11]
+G8 residual conflicts for 128/128 choices despite complete fractional coverage
+{"K": 16, "M": 24688, "a": 11, "b": 2, "c": 4, "contacts": [16972, 16973], "high": [4, 6, 7, 8, 10, 14, 16], "low": [[1], [1, 2], [2]], "other_masks": 1, "p": 1543, "q": 4243, "sign": -1}
+{"K": 16, "M": 23792, "a": 11, "b": 2, "c": 2, "contacts": [16357, 16358], "high": [5, 6, 7, 10, 13, 16], "low": [[1], [1, 2], [2]], "other_masks": 1, "p": 1487, "q": 8179, "sign": 1}

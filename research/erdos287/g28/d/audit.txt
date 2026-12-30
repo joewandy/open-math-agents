@@ -1,0 +1,4 @@
+Gap and endpoint constants pass. Reciprocal exp(2) is between 0.13533 and 0.13534.
+Return and terminal completion margins pass at log N = 4800.
+Grid reserve, free divisors, crossing and repair error budgets pass.
+Doubling interval upper fractions pass below 0.005 and 0.004 respectively.

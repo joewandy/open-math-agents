@@ -1,0 +1,17 @@
+Path check including infeasible prescriptions: 4665 matched. Feasible strings with multiplicity: 11800
+I=[2,6] sets=1 both ends=1 min misses=1 optimum sets=1 optimum masks=1 minimal masks=1 starts 2 mod 3 covered=1
+Optimal sets: [[2, 3, 6]]
+Missed starts: [(4,)]
+I=[6,30] sets=2 both ends=1 min misses=7 optimum sets=1 optimum masks=1 minimal masks=2 starts 2 mod 3 covered=0
+Optimal sets: [[6, 7, 8, 9, 10, 14, 15, 18, 20, 24, 28, 30]]
+Missed starts: [(11, 12, 16, 21, 22, 25, 26)]
+I=[18,108] sets=385 both ends=57 min misses=20 optimum sets=2 optimum masks=2 minimal masks=199 starts 2 mod 3 covered=0
+I=[20,115] sets=485 both ends=479 min misses=20 optimum sets=1 optimum masks=1 minimal masks=260 starts 2 mod 3 covered=0
+Numerical limit profiles with b=N
+h=1.0400 beta=1.9933059 H=0.1134044 J=2.1717441 zero density at B=0.0977380
+h=1.2000 beta=0.6094266 H=0.2962769 J=1.2181380 zero density at B=0.2193778
+h=1.4000 beta=-0.0483710 H=0.3622322 J=0.9475056 zero density at B=0.2806984
+h=1.3820 beta=-0.0000000 H=0.3603870 J=0.9630536 zero density at B=0.2763932
+h=1.6000 beta=-0.5667224 H=0.3435000 J=0.8177215 zero density at B=0.3237723
+h=1.8000 beta=-1.3028862 H=0.2561762 J=0.7162025 zero density at B=0.3738901
+h=1.9200 beta=-2.3809370 H=0.1514378 J=0.6505834 zero density at B=0.4248440

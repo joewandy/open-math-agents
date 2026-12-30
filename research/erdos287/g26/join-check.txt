@@ -1,0 +1,15 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+a336880dfa10adeebf96e1488f1cc7ce88da2e96627b7c465a6b4537a03acf6c  WordBound.lean
+'Gap287.G26.word_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G26.weighted_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying WordBound
+ee363dc8962c257bc533df1fe635c8b0b699855d21ca73c406314848431f68e0  LocalBound.lean
+'Gap287.G26.LocalBound.count_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G26.LocalBound.price_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G26.LocalBound.power_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LocalBound
+15d86608cb7296cc92e71079a0b0081431cbd0e3223385511fdf9ce929bba22b  Joined.lean
+'Gap287.G26.joined_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G26.height_per_copy' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Joined
+PASS WordBound LocalBound Joined

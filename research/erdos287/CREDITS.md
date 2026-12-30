@@ -18,4 +18,12 @@ This independent project by [@joewandy](https://github.com/joewandy) used OpenAI
 * [OpenAI's family 380 scope note](https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/lean/docs/380.md) motivated the rational certificate format in [SharedChoice](lean/SharedChoice.lean). The local proof uses its own implementation.
 * Lean 4 and Mathlib supply the proof language and libraries. The [build instructions](reproduction/README.md) pin both versions and the statement dependency.
 
+## G26–G29
+
+OpenAI Codex carried out exploration, implementation, proofs, validation and drafting under the project owner's direction. G29 used two isolated proposal programs with a common author. The separate verifier checked arithmetic and relied on the Lean replay for primality. Neither this process nor a kernel replay constitutes external peer review.
+
+* [G26 references](g26/Sources.md) distinguish the underlying mathematical literature from the conditional comparisons proved here.
+* The supplements reuse this collection's exclusion, prime-power and reciprocal-sum results. G27 retains the earlier notices in [its own directory](g27/README.md). The G28 and G29 written arguments cite their analytic inputs separately.
+* We compare with [Sloan's day 29 report](https://github.com/sloan111/open-math-agents/blob/b02d7595d7f590ced9a4f750cbacb2d162cdbc01/research/erdos287/day29/report.md) and [Vasil Zakiev's certificate](https://github.com/wargoblin/erdos-287-lean/tree/v1.4.0). These comparisons do not import their new proof bundles. Zakiev credits Wankang Chen for the prime-power construction and use of overlapping intervals. The [earlier references](https://github.com/wargoblin/erdos-287-lean/blob/v1.4.0/README.md) give further background.
+
 The source code in this directory is provided under the [Apache License 2.0](LICENSE). Earlier contributions retain their notices and authorship. The bundle includes numerical witness values and Lean verification code. The linked external papers, sites and archives remain with their respective authors.

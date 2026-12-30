@@ -4,6 +4,32 @@
 
 The downloadable bundle contains the same Lean and Python sources as this directory. Generated Lean certificate modules are included as text. No private server, external witness generator, precompiled local proof or author account is needed.
 
+## G26–G29 supplements
+
+The four new directories can be checked independently of the original 500 modules. Obtain the archive or sparse checkout as in step 1. For an initial check, run the following from the extracted project root with Python 3.12 on Linux.
+
+```bash
+set -e
+sha256sum --quiet -c SHA256SUMS
+python3 -IB g26/check.py --arithmetic-only
+python3 -IB g27/check.py --sources-only
+python3 -IB g28/check.py --arithmetic-only
+python3 -IB g29/check.py --controls-only
+python3 -IB reproduction/ranges.py
+```
+
+Next follow step 2 to obtain the exact Lean and Mathlib versions. From the pinned Formal Conjectures directory, with `project` still pointing to the project root, run the commands below sequentially.
+
+```bash
+set -e
+for part in g26 g27 g28 g29; do
+  lake env python3 -IB "$project/$part/check.py"
+done
+```
+
+Each checker uses a new working directory. The Lean replays cover the formal statements only. [G26](../g26/README.md) and [G29](../g29/README.md) repeat their numerical checks in the full run, while the ten [G28](../g28/README.md) calculations use the explicit arithmetic command above. The [range comparison](ranges.py) only checks integer arithmetic. It does not replay anyone else's proof.
+
+
 ## One-file check of the finite extension
 
 To check just the final 24 intervals, use [the small ZIP](https://raw.githubusercontent.com/joewandy/open-math-agents/erdos287-verified/research/erdos287/day27/Erdos287-Day27.zip) and follow its [instructions](../day27/README.md). The proof needs only the pinned Lean and Mathlib versions. Its optional comparison with Sloan's H2 uses four upstream reductions. The supplement has its own [checksums](../day27/SHA256SUMS). The steps below cover the 500 modules in `lean/`.

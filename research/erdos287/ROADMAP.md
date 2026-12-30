@@ -4,7 +4,16 @@
 
 Start with one increasing list of denominators $1<A=s_1<\cdots<s_k=M$ whose reciprocals sum to 1. If all jumps have size 1 or 2, then for each $A\le j<M$ the list contains $j$ or $j+1$. Finding two consecutive omissions inside the interval rules the list out.
 
-## Follow the proof for the original problem
+## Reading order through G29
+
+1. **[G26](g26/README.md)** asks what separate prime tests lose. See the [Boolean cube calculation](g26/D.md) for a concrete obstruction to additive reconstruction.
+2. **[G27](g27/README.md)** continues the earlier finite proof with 38 more intervals. This fixes the historical denominator for the G29 comparison.
+3. **[G28](g28/README.md)** gives quantitative bounds on missed pairs. Its [written construction](g28/Optimal.md) is used in G29 to place a first term near the last one.
+4. **[G29](g29/Theorem.md)** combines overlapping exclusions and identifies four intervals starting at powers of two. The [existence argument](g29/Flexibility.md) and the [formal gap proof](g29/lean/G29Audit.lean) have separate hypotheses and checks.
+
+The [external comparison](README.md) explains which cases already lie within larger published cutoffs. The diagram below describes the earlier proof collection in isolation.
+
+## G21–G25 proof dependencies
 
 ~~~text
                      Read the last denominator M
@@ -18,7 +27,7 @@ Start with one increasing list of denominators $1<A=s_1<\cdots<s_k=M$ whose reci
          |                        |                       |
     Gap proved           Yes on [12196d,12220d]         Gap proved
                                   |
-                     Two open intervals remain
+                     Two intervals left by G24
                                   |
                   Three more closed subintervals
                     ruled out by the binary test

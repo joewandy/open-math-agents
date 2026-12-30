@@ -1,0 +1,13 @@
+X/width <= 10 exception fraction < 465793370033/106580000000000 < 219/50000
+X/width <= 1000 exception fraction < 20209589507/4263200000000 < 1/200
+X/width <= 10000 exception fraction < 6910744639/852640000000 < 41/5000
+Historical comparison interval, exclusion share in (0.49409,0.49410), joint share >0.4919 on paper
+lower bits of X, width, step, count of multiples 17489 17489 16448 1042
+upper bits of X, width, step, count of multiples 17490 17488 16448 1041
+19937 bits of X, width, step, count of multiples 19939 19926 18752 1174
+21701 bits of X, width, step, count of multiples 21703 21690 20410 1280
+23209 bits of X, width, step, count of multiples 23211 23198 21830 1368
+44497 bits of X, width, step, count of multiples 44498 44498 41852 2647
+earlier start 1680 top pattern and pins compatible, no two forced zeros adjacent
+earlier start 1728 top pattern and pins compatible, no two forced zeros adjacent
+PASS. Arithmetic only. Analytic realization and prime-count inequalities are separate paper inputs.

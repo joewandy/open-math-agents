@@ -1,0 +1,9 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+18c3362f7ecfec170683fc62d7d7e49ba1c24663dedf03bcbd911abe2a64c18f  G27Portable.lean
+'Gap287.G27.extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G27.endpoints' depends on axioms: [propext]
+'Gap287.G27.missing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G27.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G27.orderedGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying G27Portable
+PASS. Five axiom reports match on fresh import and kernel replay succeeded.

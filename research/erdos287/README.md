@@ -1,20 +1,48 @@
 # Erdős 287 · Gaps in Egyptian fractions
 
-**Partial results in Lean 4 · 29 December 2026 · [@joewandy](https://github.com/joewandy)**
+**Partial results through G29 · 30 December 2026 · [@joewandy](https://github.com/joewandy) with OpenAI Codex**
 
-Write 1 as a sum of distinct unit fractions with increasing integer denominators greater than 1. Must two successive denominators differ by at least 3? For example, $1/2+1/3+1/6=1$ and the jump from 3 to 6 has size 3.
+Write one as a sum of distinct unit fractions with denominators $1<n_1<\cdots<n_k=M$. Must two successive denominators differ by at least three? In $1/2+1/3+1/6=1$ the jump from 3 to 6 skips both 4 and 5. We ask whether **every** such list skips some pair of consecutive integers inside its span.
 
-**The conjecture remains open.** We prove the gap for every maximum denominator through the 5,118-digit number $U=5^{24}2^{16945}$, on several further intervals and above an explicit upper threshold. The uncovered region is still enormous.
+**The problem remains open.** We prove that some attainable maxima at every sufficiently large scale force many skipped pairs. We also rule out counterexamples throughout several explicit intervals. The missing step is a guarantee for every remaining maximum.
 
 [Roadmap](ROADMAP.md) · [Download the sources](https://raw.githubusercontent.com/joewandy/open-math-agents/erdos287-verified/research/erdos287/Erdos287-source.zip) · [Reproduce the checks](reproduction/README.md) · [Verification record](PROGRESS.md) · [Credits](CREDITS.md)
 
-## Check the last 24 intervals in one file
+## Two results to start with
+
+* **[G28 · Many missed pairs at every large scale](g28/README.md).** For every integer $X\ge 2^{17000}$ there is an $M$ with $X\le M<1181X$ that actually ends a sum of one. Every such sum ending at that $M$ misses more than $0.01033M$ consecutive pairs between its first and last terms. This guarantees at least one such $M$ in each window. The proof allows other maxima in the same window to behave differently.
+* **[G29 · An internal gap even with a late start](g29/README.md).** For example, every exact sum with $2^{44497}\le M\le\lfloor 2.718281828\cdot2^{44497}\rfloor$ has a gap of at least three. [Lean checks the gap](g29/lean/G29Audit.lean). A [separate written argument](g29/Flexibility.md) gives an exact sum beginning at or above $M/3$ for more than 99.562% of the integers in this particular interval. That existence argument remains open to review. It explains why a proof depending only on an early start would miss many cases.
+
+A proof for a selected interval can work even when there are unproved cases below it. The 13,396-digit upper end of the example is **not** a continuous cutoff.
+
+## What overlaps earlier work?
+
+The table compares ranges for the original unit-sum question. Each continuous cutoff is one particular integer. The number of digits alone never specifies that integer.
+
+| Result | What it covers |
+|---|---|
+| [G27](g27/README.md) | Adds 38 consecutive intervals to our 5,118-digit endpoint, reaching a 5,120-digit cutoff. |
+| [Sloan, 29 December](https://github.com/sloan111/open-math-agents/blob/b02d7595d7f590ced9a4f750cbacb2d162cdbc01/research/erdos287/day29/report.md) | Reports continuous coverage through a 6,064-digit cutoff, using an earlier finite result. Also revises the large-denominator bound. |
+| [Vasil Zakiev, v1.4.0](https://github.com/wargoblin/erdos-287-lean/blob/v1.4.0/Lean/Erdos287.lean) | Gives a continuous proof through $\lfloor16\cdot1650572839673^{541}/3\rfloor$, a 6,611-digit integer. |
+| [G29](g29/Theorem.md) | The wider G24 interval and the intervals beginning at $2^{19937}$ and $2^{21701}$ lie below Zakiev's endpoint. The intervals beginning at $2^{23209}$ and $2^{44497}$ lie above it. G23 already covered most of the former. |
+
+The **49.41%** figure in G29 compares an exclusion with the first interval left by **our G27 assembly**. That whole interval now lies below both external cutoffs. This percentage measures neither worldwide progress nor the fraction of the conjecture solved. These comparisons use the published statements. The external proof archives were not rebuilt for this release. We make no priority claim.
+
+## Limits of local tests
+
+[G26](g26/README.md) examines what is lost when prime tests are combined. It includes two formal obstructions to particular proof strategies, a small exhaustive enumeration and four stages of kernel replay. [G29's controls](g29/Tests.md) illustrate another pitfall. Two requirements that conflict for a fixed first term can become compatible when the list starts earlier.
+
+## Earlier finite proof and the day 27 supplement
+
+The original 500-module collection and the standalone day 27 proof remain available unchanged. Here $U=5^{24}2^{16945}$ is the historical 5,118-digit endpoint.
 
 [Download the small ZIP](https://raw.githubusercontent.com/joewandy/open-math-agents/erdos287-verified/research/erdos287/day27/Erdos287-Day27.zip) · [Read the guide](day27/README.md) · [View the Lean proof](day27/ExtendDay27.lean#L1019)
 
 The proof starts at Sloan's 5,109-digit cutoff and reaches the 5,118-digit bound $U$ above. It imports only Mathlib. `Gap287.Day27.gap` gives two consecutive denominators that differ by at least three. [The comparison with Sloan's bounded problem](day27/ExtendDay27.lean#L991) shows that raising its lower cutoff to $U$ leaves an equivalent problem. This file covers the final 24 intervals of the existing finite proof.
 
-## Where a counterexample could lie
+## Historical G24 bounds in the 500-module collection
+
+This table explains the inputs to the later proofs. See the comparisons above for newer exclusions.
 
 Write $M$ for the last denominator. Define
 
@@ -26,12 +54,12 @@ $$
 | Region | What the joined Lean proof establishes |
 |---|---|
 | $M\le U$ | The [finite proof](finite-proof/README.md) uses Sloan's day 27 data and a [new test for entire rows of multiples](new-ranges/README.md). |
-| $U<M<12196d$ | This is the first interval still to be settled. |
+| $U<M<12196d$ | First interval left by G24. |
 | $12196d\le M\le12220d$ | A chain of three [shared factors](new-ranges/Contacts.md) excludes the interval. Both endpoints have 5,265 digits. |
-| $12220d<M<T$ | This is the second interval still to be settled. [Three further intervals](middle-range/README.md) inside it are proved separately. |
+| $12220d<M<T$ | Second interval left by G24. [Three further intervals](middle-range/README.md) inside it are proved separately. |
 | $T\le M$ | The [upper proof](upper-proof/README.md) finds consecutive forbidden sites for every such maximum. |
 
-[`Final.actual`](lean/Remainder.lean#L45) proves that settling the original problem is equivalent to proving the gap on the two open intervals. [`Final.location`](lean/Remainder.lean#L54) applies directly to a hypothetical counterexample. These are the bounds of this assembly. [Sloan reports a stronger upper bound separately](https://github.com/sloan111/open-math-agents/blob/7fbeb53179d1302af6659661c4100a7bb89911c4/research/erdos287/day27/report.md).
+[`Final.actual`](lean/Remainder.lean#L45) proves that settling the original problem is equivalent to proving the gap on the two intervals left by G24. [`Final.location`](lean/Remainder.lean#L54) applies directly to a hypothetical counterexample. These are the bounds of this assembly. [Sloan reports a stronger upper bound separately](https://github.com/sloan111/open-math-agents/blob/7fbeb53179d1302af6659661c4100a7bb89911c4/research/erdos287/day27/report.md).
 
 ## What might bridge the gap?
 

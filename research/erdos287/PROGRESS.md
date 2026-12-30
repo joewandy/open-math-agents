@@ -1,5 +1,21 @@
 # Progress and verification record
 
+## 30 December 2026 · G26 through G29
+
+These supplements accompany the [existing collection](https://github.com/joewandy/open-math-agents/tree/3aed025906451f0923f2048fbb780d667c225023/research/erdos287). The original 500 modules and the day 27 archive are unchanged. The supplemental checks used Lean 4.33.1 and the same pinned Mathlib as the earlier release. See the [replay commands](reproduction/README.md).
+
+| Part | Check | Main limit |
+|---|---|---|
+| [G26](g26/README.md) | Four kernel replays, ten axiom reports, exhaustive small controls and stress tests | The tensor applications require additional mathematical hypotheses. |
+| [G27](g27/README.md) | 38 interval boundaries, standalone kernel replay and five matching axiom reports on fresh import | Extends this collection's previous cutoff. Both external results in the [comparison](README.md) reach further. |
+| [G28](g28/README.md) | 34 modules including the dependencies and audit, ten arithmetic checks | The quantified scale theorem is existential in the largest denominator. The written construction for late starts is separate. |
+| [G29](g29/README.md) | 12 kernel replays including a fresh import, arithmetic checks and regenerated Lean inputs | The ordered gap is formal. Existence with a late start uses the [written proof](g29/Flexibility.md). |
+
+Counts refer to the checks for each part separately. They include common dependencies. The [integer comparisons](reproduction/ranges.py) check which endpoints overlap. An interval extending beyond another author's continuous bound need not be new in the literature. No external peer review is claimed.
+
+## Earlier checks
+
+
 **29 December 2026.** These are partial results. The [original problem](README.md) and the [independent prime question](grid/README.md) remain open. The research branch is separate from the Left to Solve review process.
 
 ## Standalone check of the last 24 intervals

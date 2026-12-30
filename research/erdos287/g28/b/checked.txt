@@ -1,0 +1,11 @@
+{"M": 18, "edges": [13], "lower": 3, "path": [7, 0], "rows": [9, 7, 13], "separate": 0, "static": 0}
+{"M": 172, "edges": [46, 68, 94, 114, 118, 152, 170], "lower": 24, "path": [64, 46], "rows": [17, 19, 23, 47, 59], "separate": 64, "static": 46}
+{"M": 610, "edges": [281, 423, 477], "lower": 83, "path": [226, 188], "rows": [281, 47, 53, 239], "separate": 226, "static": 188}
+{"M": 1071, "edges": [534, 1068, 1069], "lower": 145, "path": [397, 267], "rows": [89, 107, 1069], "separate": 321, "static": 267}
+Sweep N=48..256, 4 to 13 sites on ordinary rows above the square root
+12284c43bf533fdf70c12431d935be21313ed31301f8ced3ab7b963f0ca4ef8c
+fixed 0 19 {"M": 48, "edges": [21], "lower": 7, "path": [18], "rows": [7, 11], "separate": 18, "static": 18}
+fixed 1 51 {"M": 65, "edges": [], "lower": 9, "path": [25, 13], "rows": [11, 13], "separate": 13, "static": 13}
+fixed 2 6 {"M": 155, "edges": [37, 38, 51, 57, 68, 91, 92, 114, 115, 116, 152], "lower": 21, "path": [58, 29, 23], "rows": [13, 17, 19, 23, 29, 31, 37], "separate": 29, "static": 23}
+reject 1 127 {"M": 68, "edges": [33, 51, 65], "lower": 10, "path": [26, 0], "rows": [11, 13, 17], "separate": 0, "static": 0}
+reject 2 6 {"M": 149, "edges": [37, 38, 51, 57, 68, 91, 92, 114, 115, 116], "lower": 21, "path": [56, 23, 0], "rows": [13, 17, 19, 23, 29, 31, 37], "separate": 23, "static": 0}
