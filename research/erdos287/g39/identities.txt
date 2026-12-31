@@ -1,0 +1,4 @@
+smooth CRT [('negative', 16740), ('nonunit', 12912), ('total', 33480), ('zero_class', 8160)]
+joint CRT [('negative_t', 28298), ('nontrivial_intersection', 16020), ('opposite_one', 8925), ('opposite_two', 7967), ('shared_q', 11829), ('total', 56866)] incompatible 54970
+determinant [('nonunit', 21028), ('nonzero', 77660), ('zero', 1828)]
+PASS

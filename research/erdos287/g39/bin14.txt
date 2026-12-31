@@ -1,0 +1,7 @@
+negative original profile (7, 12, 14, 32) signed millionths -9337 nonzero signed parts [-990663, -500000, -375000, 365663, 490663]
+interior slice ['31/272', '3/16', '59/272', '131/272'] slice volume 1/6 Jensen contribution at 1 >= 74696/33693609375
+decrease in reversed price on this profile in the model 33000/773647
+W endpoints 794199/4250000 468767/2125000 scaled 5559393/29728750 3281369/14864375
+checked g35-bin14-homogeneous-transfer 8
+checked g35-bin14-return-and-pay 7
+The packing transfer is conditional on the G35 cover. This calculation concerns continuous profiles.

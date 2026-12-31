@@ -1,0 +1,224 @@
+[
+  {
+    "name":"g35-bin14-at-old-window",
+    "purpose":"Determine whether the existing reversed-product cover already allows bin 14 to be distinguished uniformly at level .560.",
+    "source":"g35/Packing.md, Reversed count on a whole product, (2) and (3).",
+    "input":{
+      "version":1,
+      "unit":"log_x",
+      "expression":"Test the entire bin 14 against the third covered interval, including the stated two-sided allowance on the short length.",
+      "variables":[
+        {"name":"nu","quantifier":"forall","lower":{"1":"7/34","delta":-1},"upper":{"1":"15/68","delta":1}},
+        {"name":"theta","quantifier":"forall","lower":0,"upper":".019"},
+        {"name":"delta","quantifier":"fixed","lower":".00001","upper":".00001"}
+      ],
+      "steps":[{"name":"W","kind":"affine","value":{"nu":1,"theta":-1,"1":"-.000002"}}],
+      "goals":[
+        {"name":"above-first-two","left":{"W":1},"op":">","right":".1765"},
+        {"name":"inside-third-low","left":{"W":1},"op":">=","right":".187"},
+        {"name":"inside-third-high","left":{"W":1},"op":"<=","right":".241"}
+      ]
+    },
+    "expected":"mismatch",
+    "explanation":"The obstruction concerns a proposed extension only. Even the unperturbed lower edge at theta=.019 lies strictly between .1765 and .187. Only the third lower endpoint should fail. This says nothing about actual infeasibility of the packing."
+  },
+  {
+    "name":"g35-bin14-homogeneous-transfer",
+    "purpose":"Test a uniform new level .5596 for bin 14, without changing the level after observing the auxiliary length or splitting a labelled profile.",
+    "source":"g35/Packing.md, Reversed count on a whole product and its odd prefix test. g23/weighted/distribution.md, Distribution needed, product variant.",
+    "input":{
+      "version":1,
+      "unit":"dimensionless",
+      "expression":"Dilate each upper Rosser slot and W by 1400/1399. New level .5596 is .560 times 1399/1400. Check the resulting window and every local homogeneous support condition.",
+      "variables":[
+        {"name":"raw","quantifier":"forall","lower":"7/34","upper":"15/68"},
+        {"name":"shift","quantifier":"forall","lower":"-.00001","upper":".00001"},
+        {"name":"theta","quantifier":"forall","lower":0,"upper":".019"},
+        {"name":"prefix","quantifier":"forall","lower":0},
+        {"name":"p","quantifier":"forall","lower":".000000000001"},
+        {"name":"next","quantifier":"forall","lower":".000000000001","upper":{"p":1}}
+      ],
+      "domain":[{"name":"odd","left":{"prefix":1,"p":3},"op":"<=","right":".5596"}],
+      "steps":[
+        {"name":"nu","kind":"affine","value":{"raw":1,"shift":1}},
+        {"name":"W","kind":"affine","value":{"nu":1,"theta":-1,"1":"-.000002"}},
+        {"name":"oldW","kind":"affine","value":{"W":"1400/1399"}},
+        {"name":"oldP","kind":"affine","value":{"p":"1400/1399"}},
+        {"name":"oldNext","kind":"affine","value":{"next":"1400/1399"}},
+        {"name":"oldPrefix","kind":"affine","value":{"prefix":"1400/1399"}}
+      ],
+      "goals":[
+        {"name":"short-min","left":{"nu":1},"op":">","right":".055"},
+        {"name":"short-max","left":{"nu":1},"op":"<","right":".24"},
+        {"name":"window-min","left":{"oldW":1},"op":">=","right":".187"},
+        {"name":"window-max","left":{"oldW":1},"op":"<=","right":".241"},
+        {"name":"prefix-preserved","left":{"oldPrefix":1,"oldP":3},"op":"<=","right":".560"},
+        {"name":"order-preserved","left":{"oldNext":1},"op":"<=","right":{"oldP":1}},
+        {"name":"long-max","left":{"oldP":1},"op":"<","right":"1/4"},
+        {"name":"long-min","left":{"oldNext":1},"op":">=","right":".000000000001"}
+      ]
+    },
+    "expected":"checked",
+    "explanation":"The old certificate is a covering of real ordered slots. The enlarged values are only inputs to that covering. They need not represent primes. Every odd prefix scales, each even slot is bounded by the preceding one, and zero padding scales to zero. The local list variables refer to log_X slot exponents in the packing, a dimensionless numerical comparison with W just as in G35. There is no conversion of actual primes by dilation. The new level is fixed for the whole profile."
+  },
+  {
+    "name":"g35-bin14-return-and-pay",
+    "purpose":"Return any .560 packing from the dilated window to the original bins. Test the shared bound, the short divisor, the dyadic enlargement and all three G23 spectral budget tests at once.",
+    "source":"g35/Packing.md, (1) and (3), with u=.255668. g35/Theorem.md, section 2. g23/weighted/distribution.md, Type II.",
+    "input":{
+      "version":1,
+      "unit":"log_x",
+      "expression":"Upper envelope of the scaled packing. W is the original first capacity. The old middle and last bounds shrink by 1399/1400. Use joint enlargement only once for each affected sum.",
+      "variables":[
+        {"name":"w","quantifier":"forall","lower":".187","upper":".241"},
+        {"name":"s","quantifier":"forall","lower":0},
+        {"name":"d","quantifier":"forall","lower":0},
+        {"name":"f","quantifier":"forall","lower":0}
+      ],
+      "domain":[
+        {"name":"scaled-first","left":{"s":1},"op":"<=","right":{"w":"1399/1400","1":".000001"}},
+        {"name":"scaled-middle","left":{"d":1},"op":"<=","right":".255668"},
+        {"name":"scaled-last","left":{"f":1,"w":"1399/1400"},"op":"<=","right":".363605"},
+        {"name":"scaled-shared","left":{"d":1,"f":1,"w":"1399/1400"},"op":"<=","right":".559605"}
+      ],
+      "steps":[
+        {"name":"Wactual","kind":"affine","value":{"w":"1399/1400"}},
+        {"name":"gap","kind":"affine","value":{"Wactual":1,"1":".000002"}},
+        {"name":"xi","kind":"affine","value":{"s":1,"d":1,"f":1}},
+        {"name":"beta","kind":"affine","value":{"gap":1,"d":1,"f":1}}
+      ],
+      "goals":[
+        {"name":"first","left":{"s":1,"1":".000001"},"op":"<=","right":{"gap":1}},
+        {"name":"main","left":{"xi":1},"op":"<=","right":".591"},
+        {"name":"effective","left":{"beta":1},"op":"<=","right":".59031"},
+        {"name":"middle","left":{"d":1},"op":"<=","right":".342"},
+        {"name":"det","left":{"beta":2,"d":-1},"op":"<=","right":".92362"},
+        {"name":"ordinary","left":{"beta":2,"d":3},"op":"<=","right":"1.92362"},
+        {"name":"exceptional","left":{"beta":624,"d":551},"op":"<=","right":{"1":"490.31936"}}
+      ]
+    },
+    "expected":"checked",
+    "explanation":"Scale the same assignment back by 1399/1400. The old .3636 last capacity constant can conservatively remain .3636 before adding .000005. The old .255668 middle bound can also be retained after adding the .000001 enlargement to the scaled value, because .255668/1400 exceeds .000001. Base conversion can only decrease the slots. The shared constant becomes exactly .5596 before .000005. This licenses a candidate packing improvement over .553 for otherwise unselected bin 14 profiles, conditional on G35's cover. It does not identify a nonempty priced cell or prove a saving in the final score."
+  },
+  {
+    "name":"g38-no-choice-of-middle-bin",
+    "purpose":"Identify a region where moving the middle bin cannot make the classical signed-sum route replace Peng (22), even before paying constants.",
+    "source":"g38/Spectral.md, Shared Type II substitution. g38/Analysis.md, Dispersion. g23/weighted/distribution.md, Type II. g35/Theorem.md, section 2.",
+    "input":{
+      "version":1,
+      "unit":"log_x",
+      "expression":"Consider a proposed transfer to larger main boxes. Eliminate d between the zero-determinant payment Z and the second term E2. Test the obstruction uniformly inside the G23 length inequalities.",
+      "variables":[
+        {"name":"theta","quantifier":"forall","lower":".0189","upper":".019"},
+        {"name":"xi","quantifier":"forall","lower":".566","upper":".591"},
+        {"name":"beta","quantifier":"forall","lower":{"xi":1,"1":".000001"},"upper":".59031"},
+        {"name":"d","quantifier":"forall","lower":0,"upper":".342"}
+      ],
+      "domain":[
+        {"name":"det-input","left":{"beta":2,"d":-1},"op":"<=","right":".92362"},
+        {"name":"ordinary-input","left":{"beta":2,"d":3},"op":"<=","right":"1.92362"},
+        {"name":"exceptional-input","left":{"beta":624,"d":551},"op":"<=","right":"490.31936"}
+      ],
+      "steps":[
+        {"name":"Z","kind":"affine","value":{"beta":2,"d":-1,"theta":4,"1":-1}},
+        {"name":"E2","kind":"affine","value":{"theta":"5/2","d":"1/2","xi":"1/2","beta":1,"1":-1}},
+        {"name":"combined","kind":"affine","value":{"E2":2,"Z":1}},
+        {"name":"H","kind":"affine","value":{"xi":1,"beta":1,"theta":2,"1":-1}}
+      ],
+      "goals":[
+        {"name":"cancellation","left":{"combined":1},"op":"=","right":{"xi":1,"beta":4,"theta":9,"1":-3}},
+        {"name":"obstruction","left":{"combined":1},"op":">=","right":".000104"},
+        {"name":"dual-scale","left":{"H":1},"op":">","right":0},
+        {"name":"positive-E2","left":{"E2":1},"op":">=","right":".000242"}
+      ]
+    },
+    "expected":"checked",
+    "explanation":"Since beta minus xi is nu minus theta minus s, it is at least .000001. Thus 2E2+Z is at least .000104 while Z is at most -.00038. Even a different admissible middle allocation cannot fix the sign of E2 here. For example theta=.0189, xi=.566, beta=.566001, d=.23 satisfy the relaxed inputs. This is a necessary limitation of these particular upper bounds. G38 uses shorter boxes. No actual G35 support, nonzero frequency, or failure of the underlying estimate is inferred."
+  },
+  {
+    "name":"g38-projected-coefficient-energy",
+    "purpose":"Quantify one sufficient way to handle residual dependence on the two free variables after projection. Distinguish the affordable arithmetic from the unproved availability of such a separation.",
+    "source":"g38/Analysis.md, Dispersion and What remains conditional. g38/Spectral.md, Which input and which threshold, (S) and Shared Type II substitution.",
+    "input":{
+      "version":1,
+      "unit":"log_x",
+      "expression":"If residual masks can be separated into at most x^.0002 eligible complete sums with total squared coefficient norm at most the original squared allowance, price Cauchy across the sums before the final roots.",
+      "variables":[
+        {"name":"theta","quantifier":"forall","lower":0,"upper":".019"},
+        {"name":"xi","quantifier":"forall","lower":0,"upper":".553006"},
+        {"name":"beta","quantifier":"forall","lower":0,"upper":".553007"},
+        {"name":"d","quantifier":"forall","lower":".037","upper":"2212009/9000000"},
+        {"name":"t","quantifier":"forall","upper":{"d":2,"1":"-.038"}},
+        {"name":"pieces","quantifier":"forall","lower":0,"upper":".0002"},
+        {"name":"energy","quantifier":"forall","upper":0}
+      ],
+      "premises":[
+        {"name":"eligible","source":"g38/Spectral.md, signed theorem requires permitted cutoffs and coefficients independent of c,z. Eligibility of a new decomposition has not been established.","revision":"candidate-v1","expected":"candidate-v1","status":"open","requires":[]},
+        {"name":"joint","source":"New sufficient hypothesis on the number and aggregate squared norms of separated pieces, not supplied by G38.","revision":"candidate-v1","expected":"candidate-v1","status":"open","requires":[]},
+        {"name":"triangle","source":"Cauchy on the norms of eligible pieces. The two analytic antecedents remain open.","revision":"conditional-v1","expected":"conditional-v1","status":"inspected","requires":["eligible","joint"]}
+      ],
+      "steps":[
+        {"name":"sumSquare","kind":"product","args":[{"pieces":1},{"energy":1}]},
+        {"name":"normLoss","kind":"power","args":[{"sumSquare":1}],"factor":"1/2"},
+        {"name":"paid","kind":"affine","value":{"normLoss":1,"1":".000000010001"}},
+        {"name":"E1","kind":"affine","value":{"theta":2,"d":"3/2","xi":"1/2","beta":"1/2","1":-1}},
+        {"name":"E2","kind":"affine","value":{"theta":"5/2","d":"1/2","xi":"1/2","beta":1,"1":-1}},
+        {"name":"E3","kind":"affine","value":{"E1":1,"t":"1/2","d":"-3/2"}}
+      ],
+      "budgets":[
+        {"name":"after-separation","ceiling":"-.0000005","limit":3,"terms":[
+          {"cost":{"E1":1,"paid":1},"count":0,"constant":1},
+          {"cost":{"E2":1,"paid":1},"count":0,"constant":1},
+          {"cost":{"E3":1,"paid":1},"count":0,"constant":1}
+        ]}
+      ]
+    },
+    "expected":"inconclusive",
+    "explanation":"Each exponent should pass even after the extra norm cost plus 10^-8 and 10^-12. The count is paid once inside the square root, leaving three terms rather than three times the piece count. This is a possible replacement criterion for the nonzero determinant step only. No such decomposition is asserted or required in the original proof. The inspected Cauchy implication inherits both open premises."
+  },
+  {
+    "name":"software-strict-duplicate",
+    "purpose":"Ensure collapsing proportional constraints keeps strictness and that an empty scope cannot prove an arbitrary goal.",
+    "source":"g39/estimate/affine.py, solve and replay. g39/estimate/model.py, calculate.",
+    "input":{
+      "version":1,"unit":"linear","expression":"Duplicate normalized boundaries isolate a point that the strict copy removes.",
+      "variables":[{"name":"x","quantifier":"forall"},{"name":"y","quantifier":"forall"}],
+      "domain":[
+        {"name":"closed","left":{"x":2,"y":-4},"op":"<=","right":6},
+        {"name":"strict","left":{"x":"1/3","y":"-2/3"},"op":"<","right":1},
+        {"name":"same","left":{"x":-5,"y":10},"op":"=","right":-15}
+      ],
+      "goals":[{"name":"absurd","left":1,"op":"<","right":0}]
+    },
+    "expected":"inconclusive",
+    "explanation":"The equality forces x-2y=3 and the strict row forbids it. Require an empty-domain certificate. A checked implication by vacuity would be misleading."
+  },
+  {
+    "name":"software-charge-at-one",
+    "purpose":"Check that a tiny rational excess survives exact addition of constants even when every power test is sharp.",
+    "source":"g39/estimate/model.py, budgets and charges.",
+    "input":{
+      "version":1,"unit":"log_x","expression":"Two saturated terms exceed a unit budget only in their exact prefactors.",
+      "variables":[{"name":"a","quantifier":"forall","lower":0,"upper":1}],
+      "budgets":[{"name":"tight","ceiling":0,"limit":1,"terms":[
+        {"cost":{"a":-1},"count":{"a":1},"constant":"1/3"},
+        {"cost":0,"count":0,"constant":"200000000000000000001/300000000000000000000"}
+      ]}]
+    },
+    "expected":"inconclusive",
+    "explanation":"Both exponent tests pass. The constants sum to one plus 1/300000000000000000000, so this sufficient budget cannot be signed off. Double rounding can erase the excess."
+  },
+  {
+    "name":"software-generated-row-collision",
+    "purpose":"Ensure a declared domain row cannot overwrite the automatic lower-bound certificate row.",
+    "source":"g39/estimate/model.py, calculate constraint naming.",
+    "input":{
+      "version":1,"unit":"linear","expression":"Explicit row attempts to reuse the implicit lower-bound name.",
+      "variables":[{"name":"z","quantifier":"forall","lower":0}],
+      "domain":[{"name":"z-lo","left":{"z":1},"op":">=","right":-2}],
+      "goals":[{"name":"positive","left":{"z":1},"op":">=","right":0}]
+    },
+    "expected":"invalid",
+    "explanation":"Two distinct restrictions have the same proof key. Reject the input before elimination."
+  }
+]

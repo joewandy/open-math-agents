@@ -1,0 +1,16 @@
+b d slack in millionths 560000 255668 59268
+36000 83500 boxes 95 nodes 31027 max 517
+98500 176500 boxes 156 nodes 30668 max 415
+187000 241000 boxes 108 nodes 17562 max 223
+w1900.json c671dc5a417477952c29fd991447435c612fba68aa9cbaaf1d5081e74be92fa5
+nonempty keys 497 by length [(1, 14), (2, 77), (3, 187), (4, 163), (5, 56)]
+negative profiles by designated bin, None uses old bound Counter({4: 32815, 8: 7327, 9: 3705, None: 2187, 10: 2165, 11: 1426, 15: 646})
+eligible mass at total 1, lower bound scaled by 1e18 38778067151655046
+uniform lower scaled by 1e18 allowing 43e-10 38778062851655046
+log k in units 1e-15 3929076673144886794 3929076673144892463
+ln ln ln cutoff in units 1e-15 7875639941755492401 7875639941755503767
+T in units 1e-15 36712471868299897 36750066228704560
+new rate upper in units 1e-15 3414015040000000 3414015040000000
+old ideal price lower in units 1e-15 3416824504025479 3416824504025480
+new margin lower in units 1e-15 158660373204 158660373205
+old ideal margin upper in units 1e-15 -425850450772 -425850450771

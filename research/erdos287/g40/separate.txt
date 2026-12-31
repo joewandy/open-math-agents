@@ -1,0 +1,5 @@
+N 103 cuts 64 masses 318 minimum 0 false covers with uncoordinated cuts 214
+N 172 cuts 64 masses 72 minimum 1 false covers with uncoordinated cuts 72
+N 9900 edges 2785 factor cuts 652 ball cuts 387 path steps 4347940 max ball 1038 max part 729
+N 40000 edges 10727 factor cuts 1485 ball cuts 739 path steps 66921518 max ball 3638 max part 2991
+N 80000 edges 22459 factor cuts 4952 ball cuts 1921 path steps 235451104 max ball 6757 max part 5227

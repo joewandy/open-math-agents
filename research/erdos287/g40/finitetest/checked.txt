@@ -1,0 +1,19 @@
+Grid identity passed for 393140 subsets over 40 cap and threshold choices.
+Power row at 160 passed. Splitting layers rejects a legal mask. Ignoring higher powers accepts an illegal mask.
+N m | grid lists | exact lists | minimal misses on grid / at mass one | equal
+6 2 | 1 | 1 | 1 / 1 | True
+15 3 | 4 | 1 | 1 / 1 | True
+16 3 | 0 | 0 | 0 / 0 | True
+18 3 | 16 | 2 | 1 / 2 | False
+24 5 | 16 | 1 | 1 / 1 | True
+28 5 | 256 | 5 | 2 / 2 | False
+30 5 | 384 | 4 | 2 / 2 | False
+36 7 | 128 | 1 | 1 / 1 | True
+40 6 | 1920 | 25 | 5 / 14 | False
+42 6 | 3840 | 99 | 4 / 59 | False
+Projection passed for 6565 grid lists and 329169 reduced edge queries.
+At (30, 5) edges 13 and 21 can each be hit but cannot both be hit.
+At (24048, 4727) safe pool sizes [12, 10, 9] cover all residues for (163, 167, 173).
+All 23 choices on row 1301 extend with 20 minimal miss sets. Unsafe deletion at 4890 creates a new miss.
+At (24048, 5204) safe pool sizes [12, 10, 9] cover all residues for (163, 167, 173).
+All 13 choices on row 1301 extend with 12 minimal miss sets. Unsafe deletion at 5379 creates a new miss.

@@ -1,0 +1,13 @@
+a = 8200 four-group onset True eleven-group onset False
+common short rate below 2701/100
+arc capacity 1  0 < 1/2
+arc capacity 2  2320159/3500000 < 3/2
+arc capacity 3  20465477/11000000 < 5/2
+arc capacity 4 or higher 8262359/3720000 < 7/2
+a = 434 four-group onset False eleven-group onset False
+common short rate below 143/100
+arc capacity 1  0 < 1/2
+arc capacity 2  122837/3500000 < 3/2
+arc capacity 3  98501/1000000 < 5/2
+arc capacity 4 or higher 437437/3720000 < 7/2
+Only the stated moment tests and cutoffs were compared.

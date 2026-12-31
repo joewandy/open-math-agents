@@ -4,6 +4,17 @@
 
 This independent project by [@joewandy](https://github.com/joewandy) used OpenAI Codex for mathematical exploration, Lean proofs, checking and exposition. This directory records partial results. The cited researchers have not been asked to endorse this package.
 
+## G30 through G41
+
+The [mathematical history](g41/HISTORY.md) separates family results, conditional analytic arguments and finite checks. The writing and verification used AI assistance throughout, including separate readings under the same operator. These readings can share errors.
+
+* Xuyang Peng's [finite reduction, version 1](https://hexagonmath.org/2612.00039v1) and [public Lean development](https://github.com/Galuisss/erdos-287-lean/tree/5c8d4de04cfcc78f4fe458a526186930c3f3a6ef) supply important background and specified analytic inputs. See [the exact spectral statement used](g39/Spectral.md).
+* The second trace uses normalizations from Alexandru Pascadi's [large sieve paper, version 2](https://arxiv.org/abs/2404.04239v2). The [G39 sources](g39/Sources.md) discuss a separate paper by Pascadi.
+* The [direct expectation bound](g39/Sieve.md) explains precisely how the proof uses the linear sieve and why it avoids relying on the numerical table in [Bordignon, Johnston and Starichkova, version 6](https://arxiv.org/abs/2207.09452v6).
+* [G32 sources](g32/Inputs.md) and [G39 evidence](g39/Evidence.md) give the character and progression estimates. [Zakiev's v1.7.0 release](https://github.com/wargoblin/erdos-287-lean/releases/tag/v1.7.0) supplies the later finite-range comparison.
+
+The presentation integrates the mathematical corrections, adapts references and scripts to this directory structure and preserves the selected Lean sources. References to earlier work describe the assumptions used in that work. We make no claim to have reverified those external libraries or established priority for the bound.
+
 ## Statement and reductions
 
 * [Formal Conjectures, Erdős 287](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/287.lean#L33-L47), copyright The Formal Conjectures Authors. [Sequence287](lean/Sequence287.lean) copies the gap definition and reuses the statement as a named proposition. The range proof imports the official definitions. It refers to the open declaration only to obtain its type.

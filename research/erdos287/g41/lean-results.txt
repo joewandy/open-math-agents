@@ -1,0 +1,77 @@
+PASS 67 Lean inputs, inventory SHA-256 375a8269309270cd1d592d254031abfcae8bb5b2864c3b2a13c1d74f60e7b8ad
+PASS 24 modules in local import order
+PASS 67 modules in local import order
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+PASS G41Modular, 14 axiom reports and kernel replay
+PASS G41Spacing, 18 axiom reports and kernel replay
+PASS G41Projection, 18 axiom reports and kernel replay
+PASS G41Bridge, 10 axiom reports and kernel replay
+PASS G41Trace, 5 axiom reports and kernel replay
+PASS Exclusion, 2 axiom reports and kernel replay
+PASS G32Core, 6 axiom reports and kernel replay
+PASS G41Score, 3 axiom reports and kernel replay
+PASS G33Count, 2 axiom reports and kernel replay
+PASS G41Main, 3 axiom reports and kernel replay
+PASS G40Core, 10 axiom reports and kernel replay
+PASS G40Starts, 18 axiom reports and kernel replay
+PASS G38End, 13 axiom reports and kernel replay
+PASS G38Score, 3 axiom reports and kernel replay
+PASS G38Bridge, 6 axiom reports and kernel replay
+PASS G38Primes, 3 axiom reports and kernel replay
+PASS G38Defect, 4 axiom reports and kernel replay
+PASS G41Compare, 6 axiom reports and kernel replay
+PASS G41Family, 11 axiom reports and kernel replay
+PASS G41Pack, 2 axiom reports and kernel replay
+PASS G41Charge, 3 axiom reports and kernel replay
+PASS Surplus, 4 axiom reports and kernel replay
+PASS Repeated, 3 axiom reports and kernel replay
+PASS G41Many, 4 axiom reports and kernel replay
+PASS G41Read, 171 axiom reports and kernel replay
+PASS 171 matching reports after fresh import and 25 kernel replays in total
+Observed axioms: Classical.choice, Quot.sound, propext
+PASS MassWindow, 1 axiom reports and kernel replay
+PASS G30Margin, 2 axiom reports and kernel replay
+PASS G30Panel, 3 axiom reports and kernel replay
+PASS G30Spacing, 4 axiom reports and kernel replay
+PASS G30Word, 5 axiom reports and kernel replay
+PASS G30Rows, 3 axiom reports and kernel replay
+PASS G31Core, 17 axiom reports and kernel replay
+PASS G32Moments, 2 axiom reports and kernel replay
+PASS G32Packets, 4 axiom reports and kernel replay
+PASS G32Bridge, 5 axiom reports and kernel replay
+PASS G33Attain, 2 axiom reports and kernel replay
+PASS G33Block, 3 axiom reports and kernel replay
+PASS G33Moments, 2 axiom reports and kernel replay
+PASS G33Centres, 2 axiom reports and kernel replay
+PASS G33Bridge, 4 axiom reports and kernel replay
+PASS G33Main, 1 axiom reports and kernel replay
+PASS G34End, 8 axiom reports and kernel replay
+PASS G34Score, 3 axiom reports and kernel replay
+PASS G34Bridge, 3 axiom reports and kernel replay
+PASS G34Main, 2 axiom reports and kernel replay
+PASS G35Score, 3 axiom reports and kernel replay
+PASS G35Main, 3 axiom reports and kernel replay
+PASS G35Pack, 4 axiom reports and kernel replay
+PASS G36End, 13 axiom reports and kernel replay
+PASS G36Score, 3 axiom reports and kernel replay
+PASS G36Bridge, 3 axiom reports and kernel replay
+PASS G36Main, 2 axiom reports and kernel replay
+PASS G38Lengths, 3 axiom reports and kernel replay
+PASS G38Top, 2 axiom reports and kernel replay
+PASS G38Main, 2 axiom reports and kernel replay
+PASS G39Costs, 4 axiom reports and kernel replay
+PASS G39One, 3 axiom reports and kernel replay
+PASS Marks, 3 axiom reports and kernel replay
+PASS SieveCosts, 3 axiom reports and kernel replay
+PASS WindowSteps, 5 axiom reports and kernel replay
+PASS Windows, 7 axiom reports and kernel replay
+PASS G40Pools, 6 axiom reports and kernel replay
+PASS G40Refill, 5 axiom reports and kernel replay
+PASS G40Rows, 4 axiom reports and kernel replay
+PASS G40Sparse, 8 axiom reports and kernel replay
+PASS G40Lower, 3 axiom reports and kernel replay
+PASS G40Support, 4 axiom reports and kernel replay
+PASS G40Decision, 3 axiom reports and kernel replay
+PASS G30To41Read, 343 axiom reports and kernel replay
+PASS 343 matching reports after fresh import and 69 kernel replays in total
+Observed axioms: Classical.choice, Quot.sound, propext

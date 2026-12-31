@@ -1,0 +1,15 @@
+cells 3653461 retained 3653461 omitted 0
+4ca636cd08f55478c0e4625696f05a0bf368b4fa0630710038edd1c4101e4483  /tmp/levels.bin
+source signed.json 72d2434ccad118bf6b0f1a9fc40df77836e2181b30c1e6c70eb4ef7b0acbd809
+coefficient counts [(0, 1), (1, 13), (2, 73), (3, 190), (4, 203), (5, 60)]
+fit parameters only 1149/2000 179/50
+curve steps per unit 400000, quadrature ticks per unit 8000, scale 100000000000000000
+maximum normalized curve bracket widths at knots (scale units) 65222880720 85786895487
+cells 3653461 direct placements 767 dropped by degree []
+retained by level in 1/100000 units [(55280, 554), (55450, 537), (55700, 932), (55950, 358), (56200, 267), (56450, 184), (56700, 123), (56950, 81), (57158, 3650425)]
+upper by degree 9.544816739900713 -11.088708019910820 6.162417828016491 -1.678944165987618 0.339797506321258 -0.006018396189605
+mu <= 3.273361492150417494 volume <= 3.020824650940826
+full profiles at lower face/interior [31498, 120290] negative [8891, 35034]
+largest loss in table units 312302848295 highest smallest bin 14
+nu(1) upper 0.03525382227028884767 variation allowance 0.00000000124859248367 nu(t) upper 0.03525382351888133134
+full price with .00050 allowance 3.397637666525209848

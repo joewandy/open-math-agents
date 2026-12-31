@@ -1,0 +1,4 @@
+b u tau threshold eta w_min w_max (millionths)
+569860 253360 13440 63420 24990 33000 225020
+nodes empty covered
+2971 36 1450

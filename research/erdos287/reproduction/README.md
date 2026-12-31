@@ -4,6 +4,10 @@
 
 The downloadable bundle contains the same Lean and Python sources as this directory. Generated Lean certificate modules are included as text. No private server, external witness generator, precompiled local proof or author account is needed.
 
+## G30–G41 supplement
+
+For the latest results start with [G41 reproduction](../g41/REPRODUCE.md). This covers the exact arithmetic, a pinned container for finite computations, and a [combined Lean checker](../g41/LEAN.md). The original `sources.tsv` applies to the 500 files in `lean/`. The new checker has its own inventory digest, and `SHA256SUMS` covers the combined distribution.
+
 ## G26–G29 supplements
 
 The four new directories can be checked independently of the original 500 modules. Obtain the archive or sparse checkout as in step 1. For an initial check, run the following from the extracted project root with Python 3.12 on Linux.

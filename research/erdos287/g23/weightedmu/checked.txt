@@ -1,0 +1,7 @@
+negative 1.33510071639997731720 1.33510071639997731721
+nonempty 1.99455451001453128901 1.99455451001453128902
+absolute change per level perturbation at most 1730.852506788400
+independent mu lower 3.263488723836966526
+independent mu upper 3.264671040536403091
+C++ reconstruction mu upper 3.266297859085227440
+PASS: all supported levels and all available prices verified

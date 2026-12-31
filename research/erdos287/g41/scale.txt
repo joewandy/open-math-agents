@@ -1,0 +1,11 @@
+bits in 10000 J k^2 8191 strictly between 2^8190 and 2^8192
+42 * 30^r with r=2^(2^a) lies strictly between 2^r and 2^(8r) for r>2
+a=8200 above. a=434 below.
+log k in units 1e-15 2829745244776814024 2829745244776818107
+third natural log at internal cutoff in units 1e-15 5676648904296342133 5676648904296350327
+third natural log at simple cutoff in units 1e-15 5677895190226487774 5677895190226495969
+T in units 1e-15 35081207572799227 35106233090777577
+tail cost in units 1e-15 0 554087
+rounded upper rate in units 1e-15 3397638794000000 3397638794000000
+margin lower in units 1e-15 1019584415584 1019584415585
+PASS

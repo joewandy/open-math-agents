@@ -4,6 +4,32 @@
 
 Start with one increasing list of denominators $1<A=s_1<\cdots<s_k=M$ whose reciprocals sum to 1. If all jumps have size 1 or 2, then for each $A\le j<M$ the list contains $j$ or $j+1$. Finding two consecutive omissions inside the interval rules the list out.
 
+## The current proof and what is missing
+
+```text
+Does every exact list have a jump of at least three?
+                          │
+        Find two compulsory omissions z, z+1
+                          │
+        Are they inside the span of the list?
+                ┌─────────┴─────────┐
+         Bound the start       Move the pair
+         using the last row    beyond M/e
+                │                   │
+         G38 and G39             G41
+         special maxima          every M ≥ M₀
+                └─────────┬─────────┘
+                          │
+              Gap on the stated inputs
+                          │
+           Still open below the G41 cutoff
+             outside the covered ranges
+```
+
+[G39](g39/README.md) illustrates the left branch. [G41](g41/README.md) explains the right branch and the analytic estimates still relying on paper. [G40](g40/README.md) also allows the missing pair to depend on the list, a possible way to handle maxima where no common pair has been established.
+
+[Follow the stages from G30 to G41](g41/HISTORY.md) or [check the precise cutoff](g41/family/README.md). The comparison involves natural logarithms taken three times. It supplies no fraction of the full conjecture solved.
+
 ## Reading order through G29
 
 1. **[G26](g26/README.md)** asks what separate prime tests lose. See the [Boolean cube calculation](g26/D.md) for a concrete obstruction to additive reconstruction.

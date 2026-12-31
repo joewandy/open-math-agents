@@ -1,0 +1,19 @@
+cells 3653461 retained 3653461 omitted 0
+4ca636cd08f55478c0e4625696f05a0bf368b4fa0630710038edd1c4101e4483  /tmp/levels.bin
+rows by degree [(0, 1), (1, 13), (2, 73), (3, 190), (4, 203), (5, 60)]
+cells 3653461 distinct levels 9 extremes 75180800 77734880
+absolute volume upper 3.020824650940825262
+grid 50000 max knot width in 1e-18 177314877
+degree 0 signed upper 9.544811227560386664
+degree 1 signed upper -11.088714947513618682
+degree 2 signed upper 6.162414636237279836
+degree 3 signed upper -1.678945412608537706
+degree 4 signed upper 0.339387334049567638
+degree 5 signed upper -0.006076667259739590
+mu upper 3.272876170465338159
+using nu <= .035254, joint upper 3.397152964465338159
+profiles on face and in interior (31498, 120290) negative (8891, 35034)
+max loss in table units 312302848295 max first negative bin 14
+nu(1) upper 0.035253822270288673 upward allowance on vertex envelope 0.000000000134345235
+nu(t) upper 0.035253822404633908
+joint upper 3.397152340928007806

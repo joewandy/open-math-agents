@@ -1,0 +1,9 @@
+Tuples by exact products [neither, first only, second only, both]
+base [9286, 652, 652, 170]
+split [358, 22, 22, 14]
+lifts [1832, 8, 8, 120]
+composite [692, 8, 8, 68]
+fractional [48, 8, 8, 16]
+tight [0, 0, 0, 24]
+mixed [32, 0, 0, 40]
+PASS [12248, 698, 698, 452] 14096 {'restriction_keys': 13052, 'factor_pairs': 54, 'exact_keys': 8532, 'equal_factors': 3536, 'distinct_shared_factor': 2852, 'negative_product': 8528, 'negative_E': 928, 'zero_offsets': 2828, 'principal_both': 11104, 'nonzero_nonunit_i': 264, 'nonzero_nonunit_j': 272, 'split_fails': 1, 'repeated_lifts': 12}

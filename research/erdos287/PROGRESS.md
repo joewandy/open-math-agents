@@ -1,5 +1,18 @@
 # Progress and verification record
 
+## 31 December 2026 · G30 through G41
+
+[The prior edition](https://github.com/joewandy/open-math-agents/tree/d6b3137aa11a5d3a12f56441d4303fbdf15326fe/research/erdos287) ended at G29. This edition adds selected mathematical notes and source files, with the G41 paper proof and corrections, formal deductions and reproducible calculations. The earlier 500 modules, earlier supplements and day 27 archive retain their original contents.
+
+| Evidence | Scope of the check |
+|---|---|
+| [Cutoff arithmetic](g41/bounds.py) | Exact comparisons at the first covered index for each tower, plus bounds on the two triple logarithms, the location and the surplus. |
+| [Finite calculations](g41/REPRODUCE.md) | Eight G41 outputs and twelve earlier comparison outputs reproduced in offline non-root containers. The two integrations share the fixed table and level trace. |
+| [Lean 4.33.1](g41/lean-results.txt) | The 24-module G41 proof and dependency set had 171 matching axiom reports and 25 kernel replays. The inclusive run had 67 proof modules, 343 reports and 69 replays including both fresh imports. |
+| [Written proof](g41/Theorem.md) | Read with the [corrections](g41/Review.md) and [arithmetic supplement](g41/Additional.md). Analytic estimates and their use in the full sum remain paper arguments. |
+
+The [verification guide](g41/LEAN.md) specifies the hypotheses. This release does not repeat the entire earlier proof library or third-party builds. The reviews were AI-assisted. Independent human review and mathematical priority remain unestablished. Erdős 287 remains open here.
+
 ## 30 December 2026 · G26 through G29
 
 These supplements accompany the [existing collection](https://github.com/joewandy/open-math-agents/tree/3aed025906451f0923f2048fbb780d667c225023/research/erdos287). The original 500 modules and the day 27 archive are unchanged. The supplemental checks used Lean 4.33.1 and the same pinned Mathlib as the earlier release. See the [replay commands](reproduction/README.md).

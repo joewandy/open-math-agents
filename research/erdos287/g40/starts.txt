@@ -1,0 +1,5 @@
+threshold trials 292 whole-mask combinations 3961 T and all V values agree
+full site enumeration 42 exact covers 0 positive U and T > U 20
+ignoring first selected retained site 43 (20, 3, 5, 20, 18)
+stepping only one site 225 (6, 2, 3, 6, 5)
+grid masses with a cover across those trials 103 with an earlier start 61

@@ -1,14 +1,24 @@
 # Erdős 287 · Gaps in Egyptian fractions
 
-**Partial results through G29 · 30 December 2026 · [@joewandy](https://github.com/joewandy) with OpenAI Codex**
+**Partial results through G41 · 31 December 2026 · [@joewandy](https://github.com/joewandy) with OpenAI Codex**
 
 Write one as a sum of distinct unit fractions with denominators $1<n_1<\cdots<n_k=M$. Must two successive denominators differ by at least three? In $1/2+1/3+1/6=1$ the jump from 3 to 6 skips both 4 and 5. We ask whether **every** such list skips some pair of consecutive integers inside its span.
 
-**The problem remains open.** We prove that some attainable maxima at every sufficiently large scale force many skipped pairs. We also rule out counterexamples throughout several explicit intervals. The missing step is a guarantee for every remaining maximum.
+**The full problem remains open.** Our [G41 argument](g41/README.md) lowers the cutoff above which every maximum is covered, subject to the stated analytic estimates. A large interval between the finite exclusions and that cutoff remains unresolved.
 
 [Roadmap](ROADMAP.md) · [Download the sources](https://raw.githubusercontent.com/joewandy/open-math-agents/erdos287-verified/research/erdos287/Erdos287-source.zip) · [Reproduce the checks](reproduction/README.md) · [Verification record](PROGRESS.md) · [Credits](CREDITS.md)
 
-## Two results to start with
+## A pair beyond the last possible start
+
+An exact list can start surprisingly late. For one of the test maxima it can begin at $0.36M$. A pair missing below the first term gives no gap. [G41](g41/README.md) puts the missing pair beyond $M/e$ for all sufficiently large $M$. Even the sum of **every** reciprocal after the pair is then less than one. The list must cross the pair.
+
+The [corrected written argument](g41/Theorem.md) applies to every integer $M\ge 2^{2^R}$ with $R=10000\cdot4083\cdot(11\cdot2^{4079})^2$. This reduces the third natural logarithm of the sufficient cutoff from **7,875.64 to 5,676.65** in this project. For [one family of attainable maxima](g41/family/README.md) it brings in exactly 3,172 more integer indices. The smaller test at index 434 remains open here.
+
+[Corrections and assumptions](g41/Review.md) · [Arithmetic proofs](g41/Additional.md) · [Lean coverage](g41/LEAN.md) · [Reproduce G41](g41/REPRODUCE.md) · [G30 through G40](g41/HISTORY.md)
+
+Lean checks the conclusion given a suitable sample and six inequalities, among other results. Establishing those inputs uniformly uses analytic arguments on paper. Independent human review and a complete formal proof of this bound remain outstanding.
+
+## Two earlier results
 
 * **[G28 · Many missed pairs at every large scale](g28/README.md).** For every integer $X\ge 2^{17000}$ there is an $M$ with $X\le M<1181X$ that actually ends a sum of one. Every such sum ending at that $M$ misses more than $0.01033M$ consecutive pairs between its first and last terms. This guarantees at least one such $M$ in each window. The proof allows other maxima in the same window to behave differently.
 * **[G29 · An internal gap even with a late start](g29/README.md).** For example, every exact sum with $2^{44497}\le M\le\lfloor 2.718281828\cdot2^{44497}\rfloor$ has a gap of at least three. [Lean checks the gap](g29/lean/G29Audit.lean). A [separate written argument](g29/Flexibility.md) gives an exact sum beginning at or above $M/3$ for more than 99.562% of the integers in this particular interval. That existence argument remains open to review. It explains why a proof depending only on an early start would miss many cases.
@@ -24,9 +34,10 @@ The table compares ranges for the original unit-sum question. Each continuous cu
 | [G27](g27/README.md) | Adds 38 consecutive intervals to our 5,118-digit endpoint, reaching a 5,120-digit cutoff. |
 | [Sloan, 29 December](https://github.com/sloan111/open-math-agents/blob/b02d7595d7f590ced9a4f750cbacb2d162cdbc01/research/erdos287/day29/report.md) | Reports continuous coverage through a 6,064-digit cutoff, using an earlier finite result. Also revises the large-denominator bound. |
 | [Vasil Zakiev, v1.4.0](https://github.com/wargoblin/erdos-287-lean/blob/v1.4.0/Lean/Erdos287.lean) | Gives a continuous proof through $\lfloor16\cdot1650572839673^{541}/3\rfloor$, a 6,611-digit integer. |
+| [Zakiev, v1.7.0](https://github.com/wargoblin/erdos-287-lean/releases/tag/v1.7.0) | Reports a later 6,622-digit continuous bound. This concerns the finite lower range. |
 | [G29](g29/Theorem.md) | The wider G24 interval and the intervals beginning at $2^{19937}$ and $2^{21701}$ lie below Zakiev's endpoint. The intervals beginning at $2^{23209}$ and $2^{44497}$ lie above it. G23 already covered most of the former. |
 
-The **49.41%** figure in G29 compares an exclusion with the first interval left by **our G27 assembly**. That whole interval now lies below both external cutoffs. This percentage measures neither worldwide progress nor the fraction of the conjecture solved. These comparisons use the published statements. The external proof archives were not rebuilt for this release. We make no priority claim.
+The **49.41%** figure in G29 compares an exclusion with the first interval left by **our G27 assembly**. That whole interval now lies below the cited external cutoffs. This percentage measures neither worldwide progress nor the fraction of the conjecture solved. These comparisons use the published statements. The external proof archives were not rebuilt for this release. We make no priority claim.
 
 ## Limits of local tests
 
@@ -69,6 +80,6 @@ $$
 
 ## How to check or reuse this work
 
-Start with [Recheck.lean](lean/Recheck.lean) for the statements or the [small example at 50](finite-proof/README.md) for the method. The proof uses the **type** of the [Formal Conjectures statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/287.lean#L33-L47). No proof of the conjecture is assumed.
+For G41 start with the [arithmetic and replay instructions](g41/REPRODUCE.md). For the earlier collection start with [Recheck.lean](lean/Recheck.lean) for the statements or the [small example at 50](finite-proof/README.md) for the method. The proof uses the **type** of the [Formal Conjectures statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/287.lean#L33-L47). No proof of the conjecture is assumed.
 
 Run `python3 reproduction/check.py --sources-only` here to check the [500 main Lean sources](reproduction/sources.tsv). See the [instructions](reproduction/README.md) for kernel replay and independent arithmetic checks. The research used OpenAI Codex. [Credits](CREDITS.md) identify the earlier results, numerical witnesses and adapted code.

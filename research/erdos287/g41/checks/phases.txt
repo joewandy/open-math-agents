@@ -1,0 +1,16 @@
+combined 7734
+crossed unit failure 3000
+missing D detected 5336
+missing G detected 4622
+nonunit frequency 2208
+shared inside on both sides 2454
+two Delta targets 6024
+wrong sign detected 6810
+zero 880
+both products exact 40
+failure with independent unit 2132
+one product exact 192
+paired trace representatives 59740
+reduced level 59738
+shared auxiliary and trace factor 56528
+unit lift maximum 12

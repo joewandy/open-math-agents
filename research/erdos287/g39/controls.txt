@@ -1,0 +1,21 @@
+match mismatch ['support/fixed', 'main', 'aux'] []
+projected Peng compatibility [('main', {'q': '19/2000', 't': '273251/500000'}), ('aux', {'q': '157/16000', 't': '138251/500000'})]
+explain checked [] []
+explain mismatch ['dependencies/lam'] []
+bound checked [] []
+exact error trace {'group': 'budget', 'name': 'total/1', 'left': {'1': '-173/320', 'q': '1', 't': '1'}, 'op': '<=', 'right': 0, 'status': 'checked', 'certificate': {'!goal': '1', 'q-hi': '1', 't-hi': '1'}}
+bound inconclusive ['total'] []
+bound mismatch ['identity'] []
+explain inconclusive ['identity', 'domain'] []
+explain inconclusive ['identity', 'domain'] []
+transform inconclusive ['discard', 'identity', 'domain'] []
+transform inconclusive ['unsupported', 'identity', 'domain'] []
+explain inconclusive [] ['block', 'transfer']
+invalid Stale premise block.
+invalid Use an acyclic order of distinct premises.
+match mismatch ['quantifier order', 'dependencies/witness'] []
+order control only, no reciprocal condition [{3}, {6}]
+match mismatch ['support/direct', 'main', 'aux'] []
+strict interval controls 196
+one-pair lower margin, T>=15 3/50
+control suite passed
