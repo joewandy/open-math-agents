@@ -1,6 +1,6 @@
 # A guide to the proofs and the open cases
 
-> **1 January 2027 update.** The [original G41 Lean development](original/README.md) includes the subsequent proofs of the upper estimates and the lower interval certificates. This page records the earlier stage of 31 December.
+> **1 January 2027 update.** The [original G41 Lean development](original/README.md) includes the subsequent proofs of the upper estimates and the lower interval certificates. The [joint check](original/replay/README.md) passed all 33 targets. The diagram below records the earlier stage of 31 December.
 
 [Overview](README.md) · [Verification record](PROGRESS.md) · [Reproduction](reproduction/README.md) · [Credits](CREDITS.md)
 

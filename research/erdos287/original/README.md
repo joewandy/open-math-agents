@@ -30,7 +30,9 @@ For the list problem, the [ordered theorem](g41/formal/analytic/G41ClosedReadout
 |---|---|
 | [Upper replay](evidence/checked.log) | 617 local modules, 155 additional upstream modules and [38 target declarations](g41/formal/analytic/targets.txt) |
 | [Lower replay](evidence/windows35.txt) | All 3,850 rows from 241 inputs, with 965 builds and 965 kernel replays |
-| Joint replay | Pending independent check |
+| [Joint replay](replay/README.md) | All [33 named targets](g41/formal/analytic/joint-targets.txt) passed together in a fresh Lean 4.35.0 kernel. [Full log](evidence/joint.log) · [Input checks and results](replay/replay.txt) |
+
+The joint check covers both endpoints, the equivalence with the remaining H2 interval, and the consequence for ordered lists. It used the pinned external library and the [repaired driver](replay/README.md#what-changed-for-this-replay). The run restored missing module files and used a symbolic expansion of the cutoff in a temporary proof body. The theorem statements are unchanged. The middle interval remains open.
 
 The producer seals record digests of build artifacts. Rebuild those archives locally with [the pinned scripts](REBUILD.md). The source distribution includes the receipts and omits compiled objects. The standalone upper and lower checks and the joint check have different targets. The exercise checks the Lean statements under their pinned definitions. A separate human review of the mathematics and its interpretation would be valuable.
 

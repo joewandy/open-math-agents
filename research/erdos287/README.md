@@ -4,7 +4,7 @@
 
 Write one as a sum of distinct unit fractions with denominators $1<n_1<\cdots<n_k=M$. Must two successive denominators differ by at least three? In $1/2+1/3+1/6=1$ the jump from 3 to 6 skips both 4 and 5. We ask whether **every** such list skips some pair of consecutive integers inside its span.
 
-**Erdős 287 remains open.** The [original G41 Lean development](original/README.md) rules out every maximum above an explicit threshold, including the threshold itself. For Sloan’s interval problem the lower endpoint now reaches 6,634 digits. A large middle interval remains.
+**Erdős 287 remains open.** The [original G41 Lean development](original/README.md) rules out every maximum above an explicit threshold, including the threshold itself. For Sloan’s interval problem the lower endpoint now reaches 6,634 digits. A [fresh Lean kernel check](original/replay/README.md) passed all 33 joint targets, including the reduction to the remaining middle interval. That interval is still open.
 
 [Roadmap](ROADMAP.md) · [Download the sources](https://raw.githubusercontent.com/joewandy/open-math-agents/erdos287-g41-original/research/erdos287/Erdos287-source.zip) · [Reproduce the checks](reproduction/README.md) · [Verification record](PROGRESS.md) · [Credits](CREDITS.md)
 

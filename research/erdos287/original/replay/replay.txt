@@ -1,0 +1,72 @@
+Joint replay of 33 G41 targets in Lean 4.35.0
+
+SHA-256 of the input manifest and complete joint log
+0857f2f92a1f0021fcc1241f27b5b67f44f2999974a002ae4a9d90a84ffc29ea  g41/formal/analytic/joint.sha256
+1be7fec0b9edf40b7e8ac6cc9776af0853afda3a2aab76a571a8eb48571f18dd  joint.log
+
+Input archives (selected launcher output)
+Matched all 330 archived upper inputs against the checkout
+checked.tar 772 members, inventory SHA-256 2a5cc5eab6ecf7087a3a37c8326c7347fabc9dafd520bee73fc02db2d6d1a148
+windows.tar 1931 members, inventory SHA-256 5a4fb4296b39c1135f3dc8c920c3a520d3f93b3db35062311b71da978ca8b7cd
+Sources d4235dd58b6da3d06b72e2007ba71f6d8c0221d12e581aa0d77e58d96e8bad7e
+
+Joint log (sandbox user and site receipt lines omitted)
+Verified 155 source hashes. Only Counting uses the Lean module system.
+Pinned Counting.lean 21f4c990aa7cf4c825b96d0f3477da74b096dc4042e941d05343c25a3a473e6d
+Archived Counting.olean 9a2dc945d8f66173733fc1179cb2f952d50256abc66bc9e072000c556ee2319c
+Rebuilt  Counting.olean 9a2dc945d8f66173733fc1179cb2f952d50256abc66bc9e072000c556ee2319c
+Restored Erdos287/RootDistributionReduction/ModerateTypeI/FirstMellin/SecondPoisson/RoundedWindow/Counting.olean.server 576 9c8a2c2e440e3c2c38758c5e637e966ee5a074c4963490dc6280c90dcdc39012
+Restored Erdos287/RootDistributionReduction/ModerateTypeI/FirstMellin/SecondPoisson/RoundedWindow/Counting.olean.private 122512 88d0d6f7d2a44a16b04118aa88612509858d65d4bc265fd9a7966657840bca19
+Restored Erdos287/RootDistributionReduction/ModerateTypeI/FirstMellin/SecondPoisson/RoundedWindow/Counting.ir 2208 047882803c1673052298eda3280b198838b378ffcfee7158e631b9f0d38b2fd0
+PASS rebuilt Counting.olean identical to sealed object
+G41Joint.same proof only, original then temporary SHA-256 d5b152408ab92428917def55273737e07bbd3d0f3eb6302b72fc14ff4081a1d6 7229c3f828aebb9b30ac12285cede73c96874bf8660ddb8395fdd6c95979a72f
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+Pinned external files match 1062e73b355998143a05e40fc2e677cc4d4fcbc381b4d7f7f1ca0447636f823d
+Local lean -j1 -s65536 -DautoImplicit=false -DrelaxedAutoImplicit=false -DElab.async=false -DwarningAsError=true
+965 lower module hashes and 967 declarations match the independently checked source ledger
+G41SloanRows e01852ca260b6a809242ce24121cc0dd82bddbef586ead03bcbc29eaa790e78b 11
+G41PowerWindow a176ad5176291ce2ba692af94752cc3b8a9bc4dc272ebeef2e9d41b380380c0a 7
+G41PowerFinish 5ca6ef417f89631b753259a4ef5164cd0977cac58f68381b69eb875db4a86e84 4
+G41H2Positions 93ff7330d0f61727ebf2942fde5e29a3597e9a5cff4e07996225a9636b47392f 3
+G41ExactCover 061624f2fd52dab5752ec660ed5dcfdb012583dd339410a6e0b2a27a15d07161 6
+G42Greatest d54ec169d8bba3f5fbe044d81aafa160ed7583424c9e1e4eb4171602ea5d8ada 3
+G41Joint 7229c3f828aebb9b30ac12285cede73c96874bf8660ddb8395fdd6c95979a72f 6
+G41PowerJoin 4ef4465fb5cb65c111899a07ebe3cfcec89348c221b46c6380ed9b7926eb112b 5
+G41BothEnds 50338da4553c944f2707d5347653d090a37b2513e17308f5de85936c8bbf4f3c 5
+Gap287.G41.Closed.tails ['Classical.choice', 'Quot.sound', 'propext']
+Gap287.G41.Closed.receipt ['Classical.choice', 'Quot.sound', 'propext']
+Gap287.G41.Readout.ordered ['Classical.choice', 'Quot.sound', 'propext']
+Gap287.G41.Readout.assigned ['Classical.choice', 'Quot.sound', 'propext']
+Gap287.G41.Receipt.exactTarget ['Classical.choice', 'Quot.sound', 'propext']
+Gap287.G41.Receipt.beforeCut ['Quot.sound', 'propext']
+Gap287.G41.Receipt.day8200 ['Classical.choice', 'Quot.sound', 'propext']
+Gap287.G41.Exact.Cover.full ['Classical.choice', 'Quot.sound', 'propext']
+Gap287.G41.Exact.Cover.site ['Classical.choice', 'Quot.sound', 'propext']
+Gap287.G41.Exact.Cover.candidate ['Classical.choice', 'Quot.sound', 'propext']
+Gap287.G41.Exact.Cover.fails ['Classical.choice', 'Quot.sound', 'propext']
+Gap287.G41.Exact.exists_cover ['Classical.choice', 'Quot.sound', 'propext']
+Gap287.G41.Exact.clear_safe ['Classical.choice', 'Quot.sound', 'propext']
+Gap287.G42.greatest ['Classical.choice', 'Quot.sound', 'propext']
+Gap287.G42.assigned ['Classical.choice', 'Quot.sound', 'propext']
+Gap287.G42.advance ['Classical.choice', 'Quot.sound', 'propext']
+Gap287.G41.Power.digits ['propext']
+Gap287.G41.Power.comparison ['Classical.choice', 'Quot.sound', 'propext']
+Gap287.G41.Power.complete ['Classical.choice', 'Quot.sound', 'propext']
+Gap287.G41.Power.noCandidate ['Classical.choice', 'Quot.sound', 'propext']
+Gap287.G41.Power.narrowed ['Classical.choice', 'Quot.sound', 'propext']
+Gap287.G41.Power.afterUpper ['Classical.choice', 'Quot.sound', 'propext']
+Gap287.G41.Joint.same ['Classical.choice', 'Quot.sound', 'propext']
+Gap287.G41.Joint.upper ['Classical.choice', 'Quot.sound', 'propext']
+Gap287.G41.Joint.transfer ['Classical.choice', 'Quot.sound', 'propext']
+Gap287.G41.Joint.locate ['Classical.choice', 'Quot.sound', 'propext']
+Gap287.G41.Joint.exact_middle ['Classical.choice', 'Quot.sound', 'propext']
+Gap287.G41.Joint.assigned ['Classical.choice', 'Quot.sound', 'propext']
+Gap287.G41.Joint.receipt ['Classical.choice', 'Quot.sound', 'propext']
+Gap287.G41.Joint.original ['Classical.choice', 'Quot.sound', 'propext']
+Gap287.G41.Joint.strict ['Classical.choice', 'Quot.sound', 'propext']
+Gap287.G41.Joint.outside ['Classical.choice', 'Quot.sound', 'propext']
+Gap287.G41.Joint.lists ['Classical.choice', 'Quot.sound', 'propext']
+Closure of [Gap287.G41.Closed.tails, Gap287.G41.Closed.receipt, Gap287.G41.Readout.ordered, Gap287.G41.Readout.assigned, Gap287.G41.Receipt.exactTarget, Gap287.G41.Receipt.beforeCut, Gap287.G41.Receipt.day8200, Gap287.G41.Exact.Cover.full, Gap287.G41.Exact.Cover.site, Gap287.G41.Exact.Cover.candidate, Gap287.G41.Exact.Cover.fails, Gap287.G41.Exact.exists_cover, Gap287.G41.Exact.clear_safe, Gap287.G42.greatest, Gap287.G42.assigned, Gap287.G42.advance, Gap287.G41.Power.digits, Gap287.G41.Power.comparison, Gap287.G41.Power.complete, Gap287.G41.Power.noCandidate, Gap287.G41.Power.narrowed, Gap287.G41.Power.afterUpper, Gap287.G41.Joint.same, Gap287.G41.Joint.upper, Gap287.G41.Joint.transfer, Gap287.G41.Joint.locate, Gap287.G41.Joint.exact_middle, Gap287.G41.Joint.assigned, Gap287.G41.Joint.receipt, Gap287.G41.Joint.original, Gap287.G41.Joint.strict, Gap287.G41.Joint.outside, Gap287.G41.Joint.lists] has 235906 constants including 188440 theorems
+Axioms encountered: [Classical.choice, Quot.sound, propext]
+Fresh kernel replay succeeded for 33 named theorems
+PASS both original signed estimates, both H2 endpoints and the extremal list consequence

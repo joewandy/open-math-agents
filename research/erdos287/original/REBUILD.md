@@ -8,7 +8,7 @@ Run the blocks below in a **single Bash shell** from the `original` directory co
 
 Each proof container uses two CPUs with a 9 or 12 GiB memory limit and swap disabled. Run the stages sequentially. Docker needs enough memory for its largest container plus headroom. Allow network access on the host for the pinned public downloads. The proof containers require no network. Their checks cover non-root execution, a read-only root filesystem, resource limits and other isolation settings.
 
-Check the scripts against the release before running them. The first manifest covers the setup files and the eight proof manifests. Together they name 674 distinct local inputs. The repaired final driver is separate.
+Check the scripts against the release before running them. The first manifest covers the setup files and the eight proof manifests. Together they name 674 distinct local inputs. The repaired driver and its [verification record](replay/README.md) have a separate manifest. The final command in the first block of checks verifies the saved joint log against its seal. The other seal entry describes a generated source archive from the run.
 
 ```bash
 set -euo pipefail
@@ -20,6 +20,8 @@ for m in rebuild-inputs.sha256 "$a"/{joint,tools,base,lower,inspection,sources}.
          g41/formal/tail/{tools,sources}.sha256; do
   sha256sum --check --strict --quiet "$m"
 done
+(cd replay && sha256sum --check --strict --quiet SHA256SUMS)
+(cd evidence && grep -E '  joint[.]log$' join.seal | sha256sum --check --strict)
 
 # Choose an existing parent outside the checkout with enough free space.
 work=$(mktemp -d "$HOME/g41-rebuild.XXXXXXXX")
@@ -91,9 +93,7 @@ The upper totals already include the base modules. The lower driver adapts the g
 Use the supplied repaired driver. The historical `g41/formal/analytic/join.sh` omits a module sidecar needed to load the upper archive. The repaired driver checks the input inventories and recompiles the affected upstream module in isolation, requiring byte identity with the archived object. In the disposable copy it also expands the cutoff symbolically in the proof of `G41Joint.same` to avoid evaluating its enormous power tower. The statement stays unchanged. If the inventories differ, investigate before trusting the result.
 
 ```bash
-mapfile -t joins < <(find . -type f -name join-repaired.sh -print)
-test "${#joins[@]}" -eq 1
-bash "${joins[0]}" "$L" "$work/upper" "$work/lower" "$work/joint"
+bash replay/join-repaired.sh "$L" "$work/upper" "$work/lower" "$work/joint"
 (cd "$work/joint" && sha256sum --strict --check join.seal)
 grep -Fx 'Fresh kernel replay succeeded for 33 named theorems' "$work/joint/joint.log"
 ```
