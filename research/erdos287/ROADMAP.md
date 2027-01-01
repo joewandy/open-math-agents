@@ -1,5 +1,7 @@
 # A guide to the proofs and the open cases
 
+> **1 January 2027 update.** The [original G41 Lean development](original/README.md) includes the subsequent proofs of the upper estimates and the lower interval certificates. This page records the earlier stage of 31 December.
+
 [Overview](README.md) · [Verification record](PROGRESS.md) · [Reproduction](reproduction/README.md) · [Credits](CREDITS.md)
 
 Start with one increasing list of denominators $1<A=s_1<\cdots<s_k=M$ whose reciprocals sum to 1. If all jumps have size 1 or 2, then for each $A\le j<M$ the list contains $j$ or $j+1$. Finding two consecutive omissions inside the interval rules the list out.

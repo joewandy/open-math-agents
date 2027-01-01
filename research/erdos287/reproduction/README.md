@@ -4,9 +4,13 @@
 
 The downloadable bundle contains the same Lean and Python sources as this directory. Generated Lean certificate modules are included as text. No private server, external witness generator, precompiled local proof or author account is needed.
 
-## G30–G41 supplement
+## Original G41 proof · 1 January 2027
 
-For the latest results start with [G41 reproduction](../g41/REPRODUCE.md). This covers the exact arithmetic, a pinned container for finite computations, and a [combined Lean checker](../g41/LEAN.md). The original `sources.tsv` applies to the 500 files in `lean/`. The new checker has its own inventory digest, and `SHA256SUMS` covers the combined distribution.
+Start with the [result](../original/README.md) and the [separate Lean 4.35.0 instructions](../original/REBUILD.md). This stage requires public witness files and pinned upstream sources. Its proof scripts check their digests. The original 500-source check below covers only the earlier collection.
+
+## G30–G41 supplement · 31 December 2026
+
+For the 31 December results start with [G41 reproduction](../g41/REPRODUCE.md). This covers the exact arithmetic, a pinned container for finite computations, and a [combined Lean checker](../g41/LEAN.md). The original `sources.tsv` applies to the 500 files in `lean/`. The new checker has its own inventory digest, and `SHA256SUMS` covers the combined distribution.
 
 ## G26–G29 supplements
 
@@ -36,15 +40,15 @@ Each checker uses a new working directory. The Lean replays cover the formal sta
 
 ## One-file check of the finite extension
 
-To check just the final 24 intervals, use [the small ZIP](https://raw.githubusercontent.com/joewandy/open-math-agents/erdos287-verified/research/erdos287/day27/Erdos287-Day27.zip) and follow its [instructions](../day27/README.md). The proof needs only the pinned Lean and Mathlib versions. Its optional comparison with Sloan's H2 uses four upstream reductions. The supplement has its own [checksums](../day27/SHA256SUMS). The steps below cover the 500 modules in `lean/`.
+To check just the final 24 intervals, use [the small ZIP](https://raw.githubusercontent.com/joewandy/open-math-agents/erdos287-g41-original/research/erdos287/day27/Erdos287-Day27.zip) and follow its [instructions](../day27/README.md). The proof needs only the pinned Lean and Mathlib versions. Its optional comparison with Sloan's H2 uses four upstream reductions. The supplement has its own [checksums](../day27/SHA256SUMS). The steps below cover the 500 modules in `lean/`.
 
 ## 1. Obtain just this project
 
-[Download the ZIP](https://raw.githubusercontent.com/joewandy/open-math-agents/erdos287-verified/research/erdos287/Erdos287-source.zip), extract it and enter the `erdos287` directory. Alternatively use a sparse checkout.
+[Download the ZIP](https://raw.githubusercontent.com/joewandy/open-math-agents/erdos287-g41-original/research/erdos287/Erdos287-source.zip), extract it and enter the `erdos287` directory. Alternatively use a sparse checkout.
 
 ```bash
 git clone --depth 1 --filter=blob:none --sparse --single-branch \
-  --branch erdos287-verified https://github.com/joewandy/open-math-agents.git
+  --branch erdos287-g41-original https://github.com/joewandy/open-math-agents.git
 cd open-math-agents
 git sparse-checkout set research/erdos287
 cd research/erdos287

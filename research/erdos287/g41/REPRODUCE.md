@@ -1,5 +1,7 @@
 # Reproduce G41
 
+> **1 January 2027 update.** The [original G41 Lean development](../original/README.md) includes the subsequent proofs of the upper estimates and the lower interval certificates. This page records the earlier stage of 31 December.
+
 [Main result](README.md) · [Proof](Theorem.md) · [Corrections](Review.md) · [Lean instructions](LEAN.md)
 
 Start in the extracted `erdos287` directory, or in `research/erdos287` in the repository. The [collection instructions](../reproduction/README.md) describe how to obtain it. The source archive excludes generated build products. The collection manifest covers its contents except the manifest itself.

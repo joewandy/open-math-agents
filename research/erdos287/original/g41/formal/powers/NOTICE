@@ -1,0 +1,51 @@
+Private modification of Sloan and Zakiev materials for H2 receipt 164637, 1 January 2027.
+The witness conclusion, joining code, imports, names and upper bounds were adapted.
+No endorsement by the original authors is implied. Apache 2.0 license in LICENSE.
+
+Erdős 287 | Endpoint proofs and simultaneous prime tests
+Local research accompanying the work of GitHub user sloan111, December 2026
+
+The supplied files adapt earlier research on the same problem by sloan111.
+The problem statement and max_gap follow Formal Conjectures, copyright 2026
+The Formal Conjectures Authors, and the LeftToSolve public reductions.
+The new stand-alone statements are restricted as described in the report.
+https://github.com/google-deepmind/formal-conjectures
+https://github.com/lefttosolve2/open-math-agents
+
+PBertrand.lean adapts Mathlib.NumberTheory.Bertrand to count primes.
+Copyright (c) 2020 Patrick Stevens. Authors Patrick Stevens and Bolton Bailey.
+The Apache 2.0 license is supplied in LICENSE.
+
+The lower suffix generator adapts the output of Vasil Zakiev's JoinWindows
+and uses his tabulated witnesses and primality checks, under Apache 2.0.
+The original notice is reproduced in NOTICE-Zakiev.
+
+The analytic development and its original parameter choices belong to
+DCYYSOFT. The scripts operate on a separate checkout of that work. Changes
+to its constants and proofs are described in Sections 6 and 7 of the report.
+Third-party inputs remain subject to their original terms. No endorsement
+by the cited authors is implied.
+
+Erdős problem 287 for a bounded largest denominator
+
+The statement and definition of the maximum gap in Lean/LocalGap.lean
+and Lean/Erdos287.lean adapt the formulation in Formal Conjectures,
+Copyright 2026 The Formal Conjectures Authors.
+https://github.com/google-deepmind/formal-conjectures/blob/072572e53e08a232a06d93b08999e79c6414cb0e/FormalConjectures/ErdosProblems/287.lean
+
+Changes include stand-alone definitions, an explicit upper bound on the
+last denominator, and proofs for that bounded statement. This package
+does not import the Formal Conjectures project. The upstream authors
+have not been asked to endorse this work.
+
+Erdős problem 287 for a bounded largest denominator
+
+The statement and definition of the maximum gap in Lean/LocalGap.lean
+and Lean/Erdos287.lean adapt the formulation in Formal Conjectures,
+Copyright 2026 The Formal Conjectures Authors.
+https://github.com/google-deepmind/formal-conjectures/blob/072572e53e08a232a06d93b08999e79c6414cb0e/FormalConjectures/ErdosProblems/287.lean
+
+Changes include stand-alone definitions, an explicit upper bound on the
+last denominator, and proofs for that bounded statement. This package
+does not import the Formal Conjectures project. The upstream authors
+have not been asked to endorse this work.

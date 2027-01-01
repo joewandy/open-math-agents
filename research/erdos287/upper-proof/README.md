@@ -32,4 +32,4 @@ The combined source [PriorUpper.lean](../lean/PriorUpper.lean) contains the full
 | [`upper`](../lean/PriorUpper.lean#L27409) | Establishes the original gap assertion for $M\ge T$. |
 | [`sloan_of_middle`](../lean/PriorUpper.lean#L27420) | Combines this proof with the remaining independent-choice hypothesis if supplied. |
 
-This source is large. If GitHub limits the preview, [download the raw Lean file](https://raw.githubusercontent.com/joewandy/open-math-agents/erdos287-verified/research/erdos287/lean/PriorUpper.lean) and search for `namespace Gap287.G21`. Use the complete package for compilation.
+This source is large. If GitHub limits the preview, [download the raw Lean file](https://raw.githubusercontent.com/joewandy/open-math-agents/erdos287-g41-original/research/erdos287/lean/PriorUpper.lean) and search for `namespace Gap287.G21`. Use the complete package for compilation.

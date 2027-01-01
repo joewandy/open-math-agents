@@ -1,0 +1,23 @@
+Erdős 287 | Endpoint proofs and simultaneous prime tests
+Local research accompanying the work of GitHub user sloan111, December 2026
+
+The supplied files adapt earlier research on the same problem by sloan111.
+The problem statement and max_gap follow Formal Conjectures, copyright 2026
+The Formal Conjectures Authors, and the LeftToSolve public reductions.
+The new stand-alone statements are restricted as described in the report.
+https://github.com/google-deepmind/formal-conjectures
+https://github.com/lefttosolve2/open-math-agents
+
+PBertrand.lean adapts Mathlib.NumberTheory.Bertrand to count primes.
+Copyright (c) 2020 Patrick Stevens. Authors Patrick Stevens and Bolton Bailey.
+The Apache 2.0 license is supplied in LICENSE.
+
+The lower suffix generator adapts the output of Vasil Zakiev's JoinWindows
+and uses his tabulated witnesses and primality checks, under Apache 2.0.
+The original notice is reproduced in NOTICE-Zakiev.
+
+The analytic development and its original parameter choices belong to
+DCYYSOFT. The scripts operate on a separate checkout of that work. Changes
+to its constants and proofs are described in Sections 6 and 7 of the report.
+Third-party inputs remain subject to their original terms. No endorsement
+by the cited authors is implied.

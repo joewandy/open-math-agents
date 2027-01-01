@@ -1,12 +1,12 @@
 # Erdős 287 · Gaps in Egyptian fractions
 
-**Partial results through G41 · 31 December 2026 · [@joewandy](https://github.com/joewandy) with OpenAI Codex**
+**Partial results through G41 · 1 January 2027 · [@joewandy](https://github.com/joewandy) with OpenAI Codex**
 
 Write one as a sum of distinct unit fractions with denominators $1<n_1<\cdots<n_k=M$. Must two successive denominators differ by at least three? In $1/2+1/3+1/6=1$ the jump from 3 to 6 skips both 4 and 5. We ask whether **every** such list skips some pair of consecutive integers inside its span.
 
-**The full problem remains open.** Our [G41 argument](g41/README.md) lowers the cutoff above which every maximum is covered, subject to the stated analytic estimates. A large interval between the finite exclusions and that cutoff remains unresolved.
+**Erdős 287 remains open.** The [original G41 Lean development](original/README.md) rules out every maximum above an explicit threshold, including the threshold itself. For Sloan’s interval problem the lower endpoint now reaches 6,634 digits. A large middle interval remains.
 
-[Roadmap](ROADMAP.md) · [Download the sources](https://raw.githubusercontent.com/joewandy/open-math-agents/erdos287-verified/research/erdos287/Erdos287-source.zip) · [Reproduce the checks](reproduction/README.md) · [Verification record](PROGRESS.md) · [Credits](CREDITS.md)
+[Roadmap](ROADMAP.md) · [Download the sources](https://raw.githubusercontent.com/joewandy/open-math-agents/erdos287-g41-original/research/erdos287/Erdos287-source.zip) · [Reproduce the checks](reproduction/README.md) · [Verification record](PROGRESS.md) · [Credits](CREDITS.md)
 
 ## A pair beyond the last possible start
 
@@ -16,7 +16,7 @@ The [corrected written argument](g41/Theorem.md) applies to every integer $M\ge 
 
 [Corrections and assumptions](g41/Review.md) · [Arithmetic proofs](g41/Additional.md) · [Lean coverage](g41/LEAN.md) · [Reproduce G41](g41/REPRODUCE.md) · [G30 through G40](g41/HISTORY.md)
 
-Lean checks the conclusion given a suitable sample and six inequalities, among other results. Establishing those inputs uniformly uses analytic arguments on paper. Independent human review and a complete formal proof of this bound remain outstanding.
+The [earlier conditional proof](g41/LEAN.md) used a sample and six inequalities. The [subsequent proof](original/g41/formal/analytic/G41ClosedReadout.lean) supplies the upper result using a pinned external library. It relies on spectral estimates and a proof chain through Dirichlet GRH. See [the verification record](original/README.md) and [instructions for the original proof](original/REBUILD.md).
 
 ## Two earlier results
 
@@ -47,7 +47,7 @@ The **49.41%** figure in G29 compares an exclusion with the first interval left 
 
 The original 500-module collection and the standalone day 27 proof remain available unchanged. Here $U=5^{24}2^{16945}$ is the historical 5,118-digit endpoint.
 
-[Download the small ZIP](https://raw.githubusercontent.com/joewandy/open-math-agents/erdos287-verified/research/erdos287/day27/Erdos287-Day27.zip) · [Read the guide](day27/README.md) · [View the Lean proof](day27/ExtendDay27.lean#L1019)
+[Download the small ZIP](https://raw.githubusercontent.com/joewandy/open-math-agents/erdos287-g41-original/research/erdos287/day27/Erdos287-Day27.zip) · [Read the guide](day27/README.md) · [View the Lean proof](day27/ExtendDay27.lean#L1019)
 
 The proof starts at Sloan's 5,109-digit cutoff and reaches the 5,118-digit bound $U$ above. It imports only Mathlib. `Gap287.Day27.gap` gives two consecutive denominators that differ by at least three. [The comparison with Sloan's bounded problem](day27/ExtendDay27.lean#L991) shows that raising its lower cutoff to $U$ leaves an equivalent problem. This file covers the final 24 intervals of the existing finite proof.
 

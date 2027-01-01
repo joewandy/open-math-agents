@@ -1,5 +1,7 @@
 # What Lean checks in G41
 
+> **1 January 2027 update.** The [original G41 Lean development](../original/README.md) includes the subsequent proofs of the upper estimates and the lower interval certificates. This page records the earlier stage of 31 December.
+
 **Lean verifies a conditional gap theorem.** For a given maximum $N$, [`uniform`](lean/G41Main.lean#L70-L83) requires a finite sample with [the stated geometry](lean/G41Main.lean#L9-L18), nonnegative weights, $t\ge35$ and six inequalities on that same sample. It concludes [`G33.Safe N`](../g33/lean/G33Count.lean#L14-L18), meaning that every strictly increasing list of integers greater than one ending at $N$ with reciprocal sum one has two successive entries differing by at least three.
 
 The [paper argument](Theorem.md) uses its stated analytic inputs to supply the sample and inequalities for every maximum at or above the proposed threshold. That construction, the analytic estimates, the numerical integrations and their application at the stated scale remain outside the Lean proof. The full conjecture remains open.

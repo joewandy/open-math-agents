@@ -1,5 +1,7 @@
 # G41 · A gap for every starting point above an explicit cutoff
 
+> **1 January 2027 update.** The [original G41 Lean development](../original/README.md) includes the subsequent proofs of the upper estimates and the lower interval certificates. This page records the earlier stage of 31 December.
+
 [Collection](../README.md) · [Corrected proof](Theorem.md) · [Corrections](Review.md) · [Reproduce the calculations](REPRODUCE.md) · [Lean coverage](LEAN.md)
 
 **The result is conditional on the stated analytic estimates.** It reduces the upper end of the range we still need to understand. Erdős 287 remains open here.

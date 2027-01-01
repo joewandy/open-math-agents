@@ -4,6 +4,10 @@
 
 This independent project by [@joewandy](https://github.com/joewandy) used OpenAI Codex for mathematical exploration, Lean proofs, checking and exposition. This directory records partial results. The cited researchers have not been asked to endorse this package.
 
+## Original G41 development · 1 January 2027
+
+The [replay](original/REBUILD.md) identifies the exact sources and versions. See the additional [analytic notice](original/g41/formal/analytic/NOTICE), [Sloan H2 notice](original/g41/formal/h2/NOTICE) and [prime-power notice](original/g41/formal/powers/NOTICE). They describe the development before release. This collection adds the joint replay repair and documentation.
+
 ## G30 through G41
 
 The [mathematical history](g41/HISTORY.md) separates family results, conditional analytic arguments and finite checks. The writing and verification used AI assistance throughout, including separate readings under the same operator. These readings can share errors.

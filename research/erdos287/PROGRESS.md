@@ -1,5 +1,9 @@
 # Progress and verification record
 
+## 1 January 2027 · The two ends of the interval
+
+The [G41 snapshot](original/README.md) includes a kernel replay of 38 upper targets and a separate replay of 3,850 prime-power witness rows. The [remaining interval](original/g41/formal/analytic/G41Joint.lean) retains the original subset and full-interval mass conditions of Sloan’s H2. The external library used here places this result outside the standard Left to Solve submission format.
+
 ## 31 December 2026 · G30 through G41
 
 [The prior edition](https://github.com/joewandy/open-math-agents/tree/d6b3137aa11a5d3a12f56441d4303fbdf15326fe/research/erdos287) ended at G29. This edition adds selected mathematical notes and source files, with the G41 paper proof and corrections, formal deductions and reproducible calculations. The earlier 500 modules, earlier supplements and day 27 archive retain their original contents.
