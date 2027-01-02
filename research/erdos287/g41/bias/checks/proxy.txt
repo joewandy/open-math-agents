@@ -1,0 +1,15 @@
+patterns, nonzero 46 40
+mean 967520972110 967520972111 units of 1e-12
+square 241350575028 241350575029 units of 1e-12
+overpayment 106574376193 106574376194 units of 1e-12
+variation 800512040 800512041 units of 1e-12
+survives 7860432769936 7860432769937 units of 1e-12
+signed_survives 1094988 1094989 units of 1e-12
+cycle 967520972109 967520972112 units of 1e-12
+prime mixed error before allowances 91102644674 91102644675 units of 1e-12
+two-label error before allowances 23978811877 23978811878 units of 1e-12
+mixed multiplier 1058761175117 1058761175118 units of 1e-12
+joint multiplier 960252856561 960252856562 units of 1e-12
+upper on second moment 122419574315 122419574316 units of 1e-12
+full upper 275408168361 275408168362 units of 1e-12
+joint normalization upper 275367054980 275367054981 units of 1e-12

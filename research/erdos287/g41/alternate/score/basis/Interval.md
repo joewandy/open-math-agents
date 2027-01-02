@@ -1,0 +1,3 @@
+# The common arithmetic sample
+
+For each $i$, the values $x=T_i$ on the actual sample are exactly one reduced class modulo $F=(D/c_i)W$ in an interval $J_i$ of length $N_0 F$. Its endpoints are between $X$ and $10DX\le X^{1+.000001/k}$. All prime factors of $F$ divide $W$, and $\varphi(F)=\rho F$. Outside $W$, the tested root at each other label is a nonzero residue of $x$ distinct from all the others. This calculation applies to the [reserved sample](../../reserve/Removal.md) on primes outside the wheel and the reservation. For the present block sieve use $Y_0=X^{10^{-8}}$, well above the prime support $X^{10^{-14}}$ of the short polynomial. Keep the chosen prime out of the blocks even when it exceeds the wheel cutoff.

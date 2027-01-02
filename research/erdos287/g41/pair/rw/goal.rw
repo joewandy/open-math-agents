@@ -1,0 +1,236 @@
+{
+  "action": "convert",
+  "method": null,
+  "parameters": {
+    "auto": false,
+    "candidate": null,
+    "claims": [],
+    "max_nodes": 100000,
+    "max_steps": 32,
+    "options": {}
+  },
+  "result": {
+    "claims": [],
+    "next_tools": [
+      "convert --method estimate-explain",
+      "board"
+    ],
+    "outcome": "conditional",
+    "reconstructed": false,
+    "summary": "The requested checks pass under the declared assumptions.",
+    "supporting_claims": [],
+    "trace": [
+      {
+        "method": "estimate-bound",
+        "summary": "The requested checks pass under the declared assumptions."
+      }
+    ],
+    "validated": false,
+    "view": {
+      "blockers": [],
+      "bounds": [
+        {
+          "certificate": {
+            "!goal": "595704379023705829329/100000000000000000000",
+            "oldcost-hi": "1"
+          },
+          "group": "goal",
+          "left": {
+            "1": "-539/500",
+            "oldcost": "100000000000000000000/595704379023705829329"
+          },
+          "name": "costToRelative",
+          "negation": {
+            "left": {
+              "1": "539/500",
+              "oldcost": "-100000000000000000000/595704379023705829329"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "op": "<",
+          "right": 0,
+          "status": "checked"
+        },
+        {
+          "certificate": {
+            "!goal": "152587890625000000/911470319132945209",
+            "relative-hi": "1"
+          },
+          "group": "goal",
+          "left": {
+            "1": "-161/25",
+            "relative": "911470319132945209/152587890625000000"
+          },
+          "name": "relativeToOldRate",
+          "negation": {
+            "left": {
+              "1": "161/25",
+              "relative": "-911470319132945209/152587890625000000"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "op": "<",
+          "right": 0,
+          "status": "checked"
+        },
+        {
+          "certificate": {
+            "!goal": "152587890625000000/911470319132945209",
+            "relaxed-hi": "1"
+          },
+          "group": "goal",
+          "left": {
+            "1": "-71/10",
+            "relaxed": "911470319132945209/152587890625000000"
+          },
+          "name": "newRelativeToRate",
+          "negation": {
+            "left": {
+              "1": "71/10",
+              "relaxed": "-911470319132945209/152587890625000000"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "op": "<",
+          "right": 0,
+          "status": "checked"
+        },
+        {
+          "certificate": {
+            "!goal": "877076871643575/2797379109009584",
+            "rate-hi": "1"
+          },
+          "group": "goal",
+          "left": {
+            "1": "-566421737/25000000",
+            "rate": "2797379109009584/877076871643575"
+          },
+          "name": "newMoment",
+          "negation": {
+            "left": {
+              "1": "566421737/25000000",
+              "rate": "-2797379109009584/877076871643575"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "op": "<",
+          "right": 0,
+          "status": "checked"
+        }
+      ],
+      "budgets": [],
+      "domain": {
+        "point": {
+          "oldcost": "642169/200000",
+          "rate": "71/20",
+          "relative": "539/1000",
+          "relaxed": "297/500"
+        },
+        "rows": {
+          "oldcost-hi": {
+            "left": {
+              "1": "-642169/100000",
+              "oldcost": "1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "oldcost-lo": {
+            "left": {
+              "oldcost": "-1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "rate-hi": {
+            "left": {
+              "1": "-71/10",
+              "rate": "1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "rate-lo": {
+            "left": {
+              "rate": "-1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "relative-hi": {
+            "left": {
+              "1": "-539/500",
+              "relative": "1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "relative-lo": {
+            "left": {
+              "relative": "-1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "relaxed-hi": {
+            "left": {
+              "1": "-297/250",
+              "relaxed": "1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "relaxed-lo": {
+            "left": {
+              "relaxed": "-1"
+            },
+            "op": "<=",
+            "right": 0
+          }
+        },
+        "status": "nonempty"
+      },
+      "evidence": [],
+      "expression": "Four separate sufficient tests. In each comparison W includes both orders at distinct labels in the same group. The absolute rates are 11 W divided by T squared. Relative rates use the squared observed composite mass instead. Evaluate each displayed implication with its own hypothetical input.",
+      "matches": [],
+      "operation": "bound",
+      "quantifiers": [
+        [
+          "oldcost",
+          "forall"
+        ],
+        [
+          "relative",
+          "forall"
+        ],
+        [
+          "relaxed",
+          "forall"
+        ],
+        [
+          "rate",
+          "forall"
+        ]
+      ],
+      "remaining": 14871,
+      "scope": "Conditional algebra over the declared real domain. The original expression is descriptive text. Bounds and counterexamples concern affine expressions over all assignments in that domain. Forward projections and sum estimates assume upper bounds. Gaps track their possible excess. Logarithms assume positive inputs and a common base greater than one. Quantifiers and source revisions are declarations. External assumptions, support and existential witnesses need separate review.",
+      "status": "checked",
+      "steps": [],
+      "trace": [],
+      "unit": "dimensionless",
+      "unresolved": []
+    }
+  },
+  "source": {
+    "id": "g41-pair-goal-v1",
+    "version": 1
+  },
+  "source_digest": "2d83b44b05486f8e9bdcfbaef108162f53219f21031be90e196c1175a9b8742d",
+  "source_type": "math-estimate",
+  "status": "checked",
+  "warnings": []
+}

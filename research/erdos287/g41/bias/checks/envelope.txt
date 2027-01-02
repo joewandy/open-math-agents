@@ -1,0 +1,5 @@
+t 3187/1000 intervals 3 max depth 2 slack times 10^9 rounded down 901009
+t 1597/500 intervals 3 max depth 2 slack times 10^9 rounded down 712523
+statistical error times 10^9 rounded up 104882
+affine lower bound 1107/25000 + 17/200 times t minus lambda
+Reference quadratic upper comparison passed.

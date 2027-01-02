@@ -1,0 +1,33 @@
+polynomials 5064e7c52370f0d4168aef804804bb788fece16bfe9307c5ea04b935edc1378d
+nonzero terms [141, 142, 156, 142]
+lower.jsonl ec32a3b92cf77d4f2c1b71f37a7144016b5e66b077a9732447e5aaef5046539f
+joint.jsonl 49fa9ba23e57bd6dd96d386b0bcfdfb2860ed2f54991090a0a048ae449dcdbf3
+contrast.jsonl 2c3d89e1a9cf932db3e75b928ee138a216b9f806985b07a4bcd91b9c8495bdbd
+cap.json 67f351462eeb2c5db5da0f3c09e33d7f23016a19e20416ff96754ffe42685393
+finite witness 13199 profiles 515 keys margin lower and price upper in 1e-10 488 27452914716
+profiles 101287 cover spare in 1e-8 88
+peak correction in 1e-8 [3079382321, 5135971294, 32650626610, 71190483888, 194609011688, 32484120032, 12991491439, 0, 65716047033, 11013603431, 0]
+I/11 + F prime 9090909/100000000 preliminary lower, excess upper in 1e-10 3421828248 123055930
+2I/11 + F prime 9090909/50000000 preliminary lower, excess upper in 1e-10 6777193637 232554876
+I + F prime 1 preliminary lower, excess upper in 1e-10 30009371128 619354423
+B_F prime 1 preliminary lower, excess upper in 1e-10 33837939645 2430045821
+B_D prime 1 preliminary lower, excess upper in 1e-10 41040108861 7651952036
+-U_D prime -1 preliminary lower, excess upper in 1e-10 -30031744526 5925098242
+-U_F prime -1 preliminary lower, excess upper in 1e-10 -34913238080 2501039181
+cover cost upper in 1e-10 42310449507
+far lower prime 86285397/100000000 preliminary lower, excess upper in 1e-10 31423087929 2045091272
+minus far upper prime -11993337/12500000 preliminary lower, excess upper in 1e-10 -34297805462 2560504416
+I + F_all prime 1 preliminary lower, excess upper in 1e-10 32981508377 0
+Paid lower bounds in 1e-10. A negative row corresponds to an upper bound.
+I/11 + F 2902521805 7830885744 11252713992
+2I/11 + F 5795801640 15557027170 22334220807
+I + F 27395685044 70623564055 100632935183
+B_F 23583135860 72305220094 106143159740
+B_D 8748860848 67784663462 108824772324
+-U_D -55035669529 -98473660821 -128505405346
+-U_F -45467633844 -95913569326 -130826807406
+far lower 22792792340 68040346717 99463434646
+minus far upper -45103144517 -94661089187 -128958894648
+I + F_all 32981497955 80498856519 113480364897
+Contrast with prime pairs lower, upper in 1e-10 32404029072 68375916138
+PASS for the finite certificates and the conditional price implications

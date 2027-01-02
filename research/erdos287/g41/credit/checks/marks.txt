@@ -1,0 +1,7 @@
+no separation 45 of 2048 maximal triples 11
+share ceiling in stress law at rate 35 11/140
+required 43/500
+cycles 40 budget 18 moments per law 1597 hit multiplier 4 half-parts 81/80 vs 1/20
+cycles 44 budget 20 moments per law 2714 hit multiplier 4 half-parts 89/88 vs 1/22
+cycles 48 budget 22 moments per law 4508 hit multiplier 4 half-parts 97/96 vs 1/24
+cycles 52 budget 24 moments per law 7338 hit multiplier 4 half-parts 105/104 vs 1/26

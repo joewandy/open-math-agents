@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "unit": "dimensionless",
+  "expression": "G41 conditional eleven-group cost divided by T, using nonnegative upper bounds on the positive parts of signed sums. The intervals are disjoint. Central is a required input with no proof so far.",
+  "variables": [
+    {
+      "name": "mu",
+      "quantifier": "forall",
+      "lower": 0,
+      "upper": "2491/1000"
+    },
+    {
+      "name": "diagonal",
+      "quantifier": "forall",
+      "lower": 0,
+      "upper": "1875/1000"
+    },
+    {
+      "name": "mixed",
+      "quantifier": "forall",
+      "lower": 0,
+      "upper": "1/10000"
+    },
+    {
+      "name": "largefour",
+      "quantifier": "forall",
+      "lower": 0,
+      "upper": "354/1000"
+    },
+    {
+      "name": "tail",
+      "quantifier": "forall",
+      "lower": 0,
+      "upper": "1/1000"
+    },
+    {
+      "name": "central",
+      "quantifier": "forall",
+      "lower": 0,
+      "upper": "325/1000"
+    }
+  ],
+  "actual": {},
+  "theorem": {
+    "unit": "dimensionless",
+    "quantifiers": [
+      [
+        "mu",
+        "forall"
+      ],
+      [
+        "diagonal",
+        "forall"
+      ],
+      [
+        "mixed",
+        "forall"
+      ],
+      [
+        "largefour",
+        "forall"
+      ],
+      [
+        "tail",
+        "forall"
+      ],
+      [
+        "central",
+        "forall"
+      ]
+    ],
+    "requires": [],
+    "inequalities": []
+  },
+  "goals": [
+    {
+      "name": "cost",
+      "left": {
+        "mu": "3/11",
+        "diagonal": "1/16",
+        "mixed": "1/16",
+        "largefour": "1/16",
+        "tail": "1/16",
+        "central": "1/16"
+      },
+      "op": "<",
+      "right": "8391/10000"
+    },
+    {
+      "name": "pairbound",
+      "left": {
+        "largefour": 1,
+        "tail": 1,
+        "central": 1
+      },
+      "op": "<=",
+      "right": "68/100"
+    }
+  ],
+  "steps": []
+}

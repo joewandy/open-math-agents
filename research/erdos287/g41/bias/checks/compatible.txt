@@ -1,0 +1,5 @@
+conservative switched lower bound, before exponentially small changes 0.0433455572
+lower bound on the stopped sum, units of 10^-9 rounded down 8769597
+couplings checked with no lost marginal 720 max total variation / bad mass 19/12
+Repaired comparison laws only, occupancy / hits exceeds 0.1353.
+Two to eight factors in the comparison laws, below .025 and above .04379.

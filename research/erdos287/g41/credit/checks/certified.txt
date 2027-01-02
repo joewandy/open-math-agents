@@ -1,0 +1,5 @@
+size-10 tests 6 column error units 786 exact p >= 8339354533499816707226860187/30411275101354244985422895360 floor 2742191 / 10000000
+score squared 2203090 prime 2887425 negative 126587 floored in units of 1/10000000
+size-10 tests 42 column error units 119 exact p >= 487792162140322906069257667/1621934672154332092583330304 floor 3007471 / 10000000
+score squared 2660613 prime 3162426 negative 149794 floored in units of 1/10000000
+model singleton fraction < 1/20000, sufficient threshold 101/5200

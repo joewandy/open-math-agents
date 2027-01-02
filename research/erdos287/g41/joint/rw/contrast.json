@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "unit": "dimensionless",
+  "expression": "Tests in T units for actual ordered pairs under confinement. A second row gives the unweighted difference using the earlier switching bound. The matrix, normalization and comparison estimates are separate inputs.",
+  "variables": [
+    {
+      "name": "leading",
+      "quantifier": "forall",
+      "lower": "25113/10000"
+    },
+    {
+      "name": "second",
+      "quantifier": "forall",
+      "lower": "23757/10000"
+    },
+    {
+      "name": "same",
+      "quantifier": "forall",
+      "lower": 0,
+      "upper": "9345704/1000000"
+    },
+    {
+      "name": "masssq",
+      "quantifier": "forall",
+      "lower": 0,
+      "upper": "59735/10000"
+    },
+    {
+      "name": "tilt",
+      "quantifier": "forall",
+      "lower": 0,
+      "upper": "41589/100000"
+    }
+  ],
+  "goals": [
+    {
+      "name": "weighted",
+      "left": {
+        "leading": 1,
+        "masssq": "-4203/10000"
+      },
+      "op": ">",
+      "right": 0
+    },
+    {
+      "name": "plain",
+      "left": {
+        "second": 1,
+        "same": "-142/1000",
+        "masssq": "-175461/1000000"
+      },
+      "op": ">",
+      "right": 0
+    },
+    {
+      "name": "signedlaw",
+      "left": {
+        "tilt": 1
+      },
+      "op": "<",
+      "right": "4203/10000"
+    }
+  ]
+}

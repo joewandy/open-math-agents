@@ -1,0 +1,176 @@
+{
+  "action": "convert",
+  "method": null,
+  "parameters": {
+    "auto": false,
+    "candidate": null,
+    "claims": [],
+    "max_nodes": 100000,
+    "max_steps": 32,
+    "options": {}
+  },
+  "result": {
+    "claims": [],
+    "next_tools": [
+      "convert --method estimate-explain",
+      "board"
+    ],
+    "outcome": "conditional",
+    "reconstructed": false,
+    "summary": "The requested checks pass under the declared assumptions.",
+    "supporting_claims": [],
+    "trace": [
+      {
+        "method": "estimate-bound",
+        "summary": "The requested checks pass under the declared assumptions."
+      }
+    ],
+    "validated": false,
+    "view": {
+      "blockers": [],
+      "bounds": [
+        {
+          "certificate": {
+            "!goal": "500/43",
+            "H-hi": "1",
+            "bias-hi": "5500/43",
+            "net-lo": "5500/43",
+            "p-lo": "5500/43"
+          },
+          "group": "goal",
+          "left": {
+            "H": "43/500",
+            "p": "-11"
+          },
+          "name": "full",
+          "negation": {
+            "left": {
+              "H": "-43/500",
+              "p": "11"
+            },
+            "op": "<",
+            "right": 0
+          },
+          "op": "<=",
+          "right": 0,
+          "status": "checked"
+        },
+        {
+          "certificate": {
+            "!goal": "1/11",
+            "bias-hi": "1",
+            "net-lo": "1",
+            "p-lo": "1"
+          },
+          "group": "goal",
+          "left": {
+            "1": "300003/100000",
+            "p": "-11"
+          },
+          "name": "strict",
+          "negation": {
+            "left": {
+              "1": "-300003/100000",
+              "p": "11"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "op": "<",
+          "right": 0,
+          "status": "checked"
+        }
+      ],
+      "budgets": [],
+      "domain": {
+        "point": {
+          "H": "3506100061/100000000",
+          "bias": "-487/500",
+          "net": "13007471/10000000",
+          "p": "32747471/10000000"
+        },
+        "rows": {
+          "H-hi": {
+            "left": {
+              "1": "-1756117561/50000000",
+              "H": "1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "H-lo": {
+            "left": {
+              "1": "699993/20000",
+              "H": "-1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "bias-hi": {
+            "left": {
+              "1": "-13/500",
+              "bias": "1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "net-lo": {
+            "left": {
+              "1": "3007471/10000000",
+              "net": "-1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "p-lo": {
+            "left": {
+              "bias": "-1",
+              "net": "1",
+              "p": "-1"
+            },
+            "op": "<=",
+            "right": 0
+          }
+        },
+        "status": "nonempty"
+      },
+      "evidence": [],
+      "expression": "On the true progression f is a score on each label. Let H be prime mass, p occupied mass divided by 11. Per H, debt is the negative part of f, bias the excess score in occupied groups above their baseline H/11 each, and value a lower bound for f at every prime. Pointwise comparison implies p >= value - debt - bias. The net value and bias limits below are targets on the true sample. The finite model does not supply them.",
+      "matches": [],
+      "operation": "bound",
+      "quantifiers": [
+        [
+          "H",
+          "forall"
+        ],
+        [
+          "net",
+          "forall"
+        ],
+        [
+          "bias",
+          "forall"
+        ],
+        [
+          "p",
+          "forall"
+        ]
+      ],
+      "remaining": 14934,
+      "scope": "Conditional algebra over the declared real domain. The original expression is descriptive text. Bounds and counterexamples concern affine expressions over all assignments in that domain. Forward projections and sum estimates assume upper bounds. Gaps track their possible excess. Logarithms assume positive inputs and a common base greater than one. Quantifiers and source revisions are declarations. External assumptions, support and existential witnesses need separate review.",
+      "status": "checked",
+      "steps": [],
+      "trace": [],
+      "unit": "dimensionless",
+      "unresolved": []
+    }
+  },
+  "source": {
+    "id": "g41-share-bias-v1",
+    "version": 1
+  },
+  "source_digest": "92054585166aae258b88315f27664e11dd027a0340006fbe42bfad90c41f2253",
+  "source_type": "math-estimate",
+  "status": "checked",
+  "warnings": []
+}

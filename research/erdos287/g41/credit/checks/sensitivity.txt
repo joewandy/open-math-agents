@@ -1,0 +1,12 @@
+units 20 short 97 step 0 0 p 0.284171884 max error 7.11e-15
+units 20 short 97 step 4 123 p 0.284320996 max error 3.78e-13
+units 20 short 97 step 5 226 p 0.288533467 max error 6.08e-14
+units 22 short 139 step 0 0 p 0.283254719 max error 3.55e-15
+units 22 short 139 step 4 147 p 0.283296962 max error 2.54e-13
+units 22 short 139 step 5 316 p 0.287356599 max error 4.06e-13
+units 24 short 195 step 0 0 p 0.280034318 max error 7.11e-15
+units 24 short 195 step 4 174 p 0.280114687 max error 4.37e-13
+units 24 short 195 step 5 445 p 0.285298027 max error 2.22e-13
+units 26 short 272 step 0 0 p 0.279058125 max error 9.41e-14
+units 26 short 272 step 4 202 p 0.279147004 max error 3.99e-13
+units 26 short 272 step 5 623 p 0.284387185 max error 6.83e-13

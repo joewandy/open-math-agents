@@ -1,0 +1,46 @@
+{
+  "action": "backwards",
+  "items": [
+    {
+      "claims": [],
+      "consequence": "Kernel dimension equals the dimension of the domain minus the rank.",
+      "goal": "Kernel dimension equals the dimension of the domain minus the rank.",
+      "missing_structure": "linear-map",
+      "path": [],
+      "prerequisites": [
+        {
+          "statement": "The map is linear over one field.",
+          "status": "open"
+        },
+        {
+          "statement": "The domain has finite dimension.",
+          "status": "open"
+        }
+      ],
+      "status": "candidate",
+      "structure": "linear-map",
+      "summary": "Find a forward map into linear-map and show how the conclusion returns.",
+      "theorem": {
+        "branch": "linear algebra",
+        "conclusion": "Kernel dimension equals the dimension of the domain minus the rank.",
+        "digest": "c3da746737049691fcce88151a72274e42809aef392e2c9ecc24188a3221a463",
+        "goal": "nullity",
+        "hypotheses": [
+          "The map is linear over one field.",
+          "The domain has finite dimension."
+        ],
+        "id": "rank-nullity",
+        "origin": "builtin",
+        "reference": "Rank–nullity theorem",
+        "status": "schema",
+        "structure": "linear-map",
+        "title": "Rank–nullity",
+        "version": 1
+      },
+      "title": "Rank–nullity"
+    }
+  ],
+  "summary": "Candidate routes only. Verify each map, hypothesis and return implication.",
+  "total": 1,
+  "warnings": []
+}

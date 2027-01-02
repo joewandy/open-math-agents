@@ -1,0 +1,82 @@
+{
+  "action": "refine",
+  "method": null,
+  "parameters": {
+    "auto": false,
+    "candidate": {
+      "g0": 1,
+      "g1": 1,
+      "g9": 1
+    },
+    "claims": [],
+    "max_nodes": 100000,
+    "max_steps": 32,
+    "options": {
+      "project": [
+        "g9",
+        "g0",
+        "g1"
+      ]
+    }
+  },
+  "result": {
+    "assumptions": {},
+    "candidate": {
+      "g0": 1,
+      "g1": 1,
+      "g9": 1
+    },
+    "claims": [
+      {
+        "kind": "forbidden",
+        "values": {
+          "g1": 1,
+          "g9": 1
+        }
+      }
+    ],
+    "next_tools": [
+      "refine",
+      "board"
+    ],
+    "nodes": 41,
+    "outcome": "refined",
+    "reconstructed": false,
+    "stop": "single_step",
+    "summary": "Only spurious candidates were excluded. The question remains open.",
+    "supporting_claims": [],
+    "trace": [
+      {
+        "candidate": {
+          "g0": 1,
+          "g1": 1,
+          "g9": 1
+        },
+        "exclusion": {
+          "kind": "forbidden",
+          "values": {
+            "g1": 1,
+            "g9": 1
+          }
+        },
+        "method": "refine",
+        "step": 1,
+        "summary": "No allowed row remains in relation 12."
+      },
+      {
+        "method": "refine",
+        "nodes": 41,
+        "summary": "Only spurious candidates were excluded. The question remains open."
+      }
+    ],
+    "validated": true
+  },
+  "source": {
+    "id": "g41-share-groups-v1",
+    "version": 1
+  },
+  "source_digest": "112f1699429280892924a2ace4cf34f4fce74718ee61ab367bf519e25ec756a0",
+  "source_type": "math-selection",
+  "status": "checked",
+  "warnings": []
+}

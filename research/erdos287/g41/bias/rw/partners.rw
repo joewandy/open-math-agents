@@ -1,0 +1,206 @@
+{
+  "action": "convert",
+  "method": null,
+  "parameters": {
+    "auto": false,
+    "candidate": null,
+    "claims": [],
+    "max_nodes": 100000,
+    "max_steps": 32,
+    "options": {}
+  },
+  "result": {
+    "claims": [],
+    "next_tools": [
+      "convert --method estimate-explain",
+      "board"
+    ],
+    "outcome": "conditional",
+    "reconstructed": false,
+    "summary": "The requested checks pass under the declared assumptions.",
+    "supporting_claims": [],
+    "trace": [
+      {
+        "method": "estimate-bound",
+        "summary": "The requested checks pass under the declared assumptions."
+      }
+    ],
+    "validated": false,
+    "view": {
+      "blockers": [],
+      "bounds": [
+        {
+          "certificate": {
+            "!goal": "1",
+            "EBminusER-hi": "1",
+            "R-hi": "1",
+            "contrast-hi": "1"
+          },
+          "group": "goal",
+          "left": {
+            "1": "-857/100000",
+            "contrast": "1"
+          },
+          "name": "contrastSufficient",
+          "negation": {
+            "left": {
+              "1": "857/100000",
+              "contrast": "-1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "op": "<",
+          "right": 0,
+          "status": "checked"
+        },
+        {
+          "certificate": {
+            "!goal": "1000/3187",
+            "EBminusER-hi": "1",
+            "R-hi": "1",
+            "contrast-hi": "1",
+            "offset-hi": "1000/3187"
+          },
+          "group": "goal",
+          "left": {
+            "1": "-21/500",
+            "contrast": "3187/1000",
+            "offset": "1"
+          },
+          "name": "suffices3187",
+          "negation": {
+            "left": {
+              "1": "21/500",
+              "contrast": "-3187/1000",
+              "offset": "-1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "op": "<",
+          "right": 0,
+          "status": "checked"
+        },
+        {
+          "certificate": {
+            "!goal": "500/1597",
+            "EBminusER-hi": "1",
+            "R-hi": "1",
+            "contrast-hi": "1",
+            "offset-hi": "500/1597"
+          },
+          "group": "goal",
+          "left": {
+            "1": "-21/500",
+            "contrast": "1597/500",
+            "offset": "1"
+          },
+          "name": "suffices3194",
+          "negation": {
+            "left": {
+              "1": "21/500",
+              "contrast": "-1597/500",
+              "offset": "-1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "op": "<",
+          "right": 0,
+          "status": "checked"
+        }
+      ],
+      "budgets": [],
+      "domain": {
+        "point": {
+          "EBminusER": "0",
+          "R": "-19833/20000",
+          "contrast": "-39833/20000",
+          "offset": "-4927/5000"
+        },
+        "rows": {
+          "EBminusER-hi": {
+            "left": {
+              "1": "-27/125000",
+              "EBminusER": "1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "EBminusER-lo": {
+            "left": {
+              "1": "-27/125000",
+              "EBminusER": "-1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "R-hi": {
+            "left": {
+              "1": "-167/20000",
+              "R": "1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "contrast-hi": {
+            "left": {
+              "EBminusER": "-1",
+              "R": "-1",
+              "contrast": "1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "offset-hi": {
+            "left": {
+              "1": "-73/5000",
+              "offset": "1"
+            },
+            "op": "<=",
+            "right": 0
+          }
+        },
+        "status": "nonempty"
+      },
+      "evidence": [],
+      "expression": "Select a prime hit, an eligible label weighted by its true conditional prime rate, or a uniform label. All partners keep their actual integer values. R is the difference between the first two expectations of the same test, and is explicitly unproved. EBminusER is the analytic bound from the untouched partner argument. The probability offset converts the contrast to the original excess with observed rate t, whose two endpoints cover both signs.",
+      "matches": [],
+      "operation": "bound",
+      "quantifiers": [
+        [
+          "R",
+          "forall"
+        ],
+        [
+          "EBminusER",
+          "forall"
+        ],
+        [
+          "contrast",
+          "forall"
+        ],
+        [
+          "offset",
+          "forall"
+        ]
+      ],
+      "remaining": 14908,
+      "scope": "Conditional algebra over the declared real domain. The original expression is descriptive text. Bounds and counterexamples concern affine expressions over all assignments in that domain. Forward projections and sum estimates assume upper bounds. Gaps track their possible excess. Logarithms assume positive inputs and a common base greater than one. Quantifiers and source revisions are declarations. External assumptions, support and existential witnesses need separate review.",
+      "status": "checked",
+      "steps": [],
+      "trace": [],
+      "unit": "dimensionless",
+      "unresolved": []
+    }
+  },
+  "source": {
+    "id": "g41-bias-partners-v1",
+    "version": 1
+  },
+  "source_digest": "4a2ce439d16461603a8a6424a603373e1cf0756a0ab5d8c85feedb25201dd074",
+  "source_type": "math-estimate",
+  "status": "checked",
+  "warnings": []
+}

@@ -1,0 +1,288 @@
+{
+  "action": "convert",
+  "method": null,
+  "parameters": {
+    "auto": false,
+    "candidate": null,
+    "claims": [],
+    "max_nodes": 100000,
+    "max_steps": 32,
+    "options": {}
+  },
+  "result": {
+    "claims": [],
+    "next_tools": [
+      "convert --method estimate-explain",
+      "board"
+    ],
+    "outcome": "conditional",
+    "reconstructed": false,
+    "summary": "The requested checks pass under the declared assumptions.",
+    "supporting_claims": [],
+    "trace": [
+      {
+        "method": "estimate-bound",
+        "summary": "The requested checks pass under the declared assumptions."
+      }
+    ],
+    "validated": false,
+    "view": {
+      "blockers": [],
+      "bounds": [
+        {
+          "certificate": {
+            "!goal": "2499975/7973506",
+            "U-hi": "1"
+          },
+          "group": "goal",
+          "left": {
+            "1": "-658627/50000",
+            "U": "7973506/2499975"
+          },
+          "name": "J",
+          "negation": {
+            "left": {
+              "1": "658627/50000",
+              "U": "-7973506/2499975"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "op": "<",
+          "right": 0,
+          "status": "checked"
+        },
+        {
+          "certificate": {
+            "!goal": "2499975/7973506",
+            "U-hi": "1"
+          },
+          "group": "goal",
+          "left": {
+            "1": "-13172551/1000000",
+            "U": "7973506/2499975"
+          },
+          "name": "occupancy14",
+          "negation": {
+            "left": {
+              "1": "13172551/1000000",
+              "U": "-7973506/2499975"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "op": "<",
+          "right": 0,
+          "status": "checked"
+        },
+        {
+          "certificate": {
+            "!goal": "2499975/7973506",
+            "U-hi": "1",
+            "short-lo": "11899881/39867530"
+          },
+          "group": "goal",
+          "left": {
+            "1": "-169557/15625",
+            "U": "7973506/2499975",
+            "short": "-119/125"
+          },
+          "name": "shortTest",
+          "negation": {
+            "left": {
+              "1": "169557/15625",
+              "U": "-7973506/2499975",
+              "short": "119/125"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "op": "<",
+          "right": 0,
+          "status": "checked"
+        },
+        {
+          "certificate": {
+            "!goal": "2499975/7973506",
+            "U-hi": "1",
+            "full-lo": "87099129/318940240"
+          },
+          "group": "goal",
+          "left": {
+            "1": "-169557/15625",
+            "U": "7973506/2499975",
+            "full": "-871/1000"
+          },
+          "name": "fullTest",
+          "negation": {
+            "left": {
+              "1": "169557/15625",
+              "U": "-7973506/2499975",
+              "full": "871/1000"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "op": "<",
+          "right": 0,
+          "status": "checked"
+        },
+        {
+          "certificate": {
+            "!goal": "1/300",
+            "H-lo": "591373/15000000",
+            "d-hi": "253/600",
+            "m-hi": "1"
+          },
+          "group": "goal",
+          "left": {
+            "H": "-591373/50000",
+            "d": "253/2",
+            "m": "300"
+          },
+          "name": "shortage",
+          "negation": {
+            "left": {
+              "H": "591373/50000",
+              "d": "-253/2",
+              "m": "-300"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "op": "<",
+          "right": 0,
+          "status": "checked"
+        }
+      ],
+      "budgets": [],
+      "domain": {
+        "point": {
+          "H": "36083074865743/1000000000000",
+          "U": "4130053/2000000",
+          "d": "227/500",
+          "full": "366619/100000",
+          "m": "100001/200000",
+          "short": "344073/100000"
+        },
+        "rows": {
+          "H-lo": {
+            "left": {
+              "1": "35083074865743/1000000000000",
+              "H": "-1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "U-hi": {
+            "left": {
+              "1": "-4130053/1000000",
+              "U": "1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "U-lo": {
+            "left": {
+              "U": "-1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "d-hi": {
+            "left": {
+              "1": "-227/250",
+              "d": "1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "d-lo": {
+            "left": {
+              "d": "-1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "full-lo": {
+            "left": {
+              "1": "266619/100000",
+              "full": "-1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "m-hi": {
+            "left": {
+              "1": "-100001/100000",
+              "m": "1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "m-lo": {
+            "left": {
+              "m": "-1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "short-lo": {
+            "left": {
+              "1": "244073/100000",
+              "short": "-1"
+            },
+            "op": "<=",
+            "right": 0
+          }
+        },
+        "status": "nonempty"
+      },
+      "evidence": [],
+      "expression": "Separate sufficient conditions on one common G41 progression. U bounds the two signed terms in units T^2/11. short and full bound composite masses divided by H. Each corresponding mean is hypothetical. d is the proposed mean shortage below six over all eleven groups. Prime projections and all analytic inputs require separate proof.",
+      "matches": [],
+      "operation": "bound",
+      "quantifiers": [
+        [
+          "U",
+          "forall"
+        ],
+        [
+          "short",
+          "forall"
+        ],
+        [
+          "full",
+          "forall"
+        ],
+        [
+          "m",
+          "forall"
+        ],
+        [
+          "H",
+          "forall"
+        ],
+        [
+          "d",
+          "forall"
+        ]
+      ],
+      "remaining": 14722,
+      "scope": "Conditional algebra over the declared real domain. The original expression is descriptive text. Bounds and counterexamples concern affine expressions over all assignments in that domain. Forward projections and sum estimates assume upper bounds. Gaps track their possible excess. Logarithms assume positive inputs and a common base greater than one. Quantifiers and source revisions are declarations. External assumptions, support and existential witnesses need separate review.",
+      "status": "checked",
+      "steps": [],
+      "trace": [],
+      "unit": "dimensionless",
+      "unresolved": []
+    }
+  },
+  "source": {
+    "id": "g41-direct-combined-v1",
+    "version": 1
+  },
+  "source_digest": "10a698a8397c476eda4a6d32d63ca76588d6bba7cf54849696c594f5d7d3c957",
+  "source_type": "math-estimate",
+  "status": "checked",
+  "warnings": []
+}

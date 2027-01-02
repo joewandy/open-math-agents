@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "unit": "dimensionless",
+  "expression": "Hypothetical upper tests on group second moments of composite scores. All totals are divided by H, the weighted mass of every prime hit on this progression. Failure of separation gives J >= 11.851648 by projection. For each choice, the affine upper estimate on its square moment would be smaller than the lower bound obtained from failure and nonnegative squares. Each test has its own open assumption on off-diagonal products.",
+  "variables": [
+    {
+      "name": "j",
+      "quantifier": "forall",
+      "lower": "11851648/1000000"
+    },
+    {
+      "name": "col",
+      "quantifier": "forall",
+      "upper": "1417254/100000"
+    },
+    {
+      "name": "m",
+      "quantifier": "forall",
+      "lower": 0,
+      "upper": "1000010000000/35083074865743"
+    },
+    {
+      "name": "short",
+      "quantifier": "forall",
+      "lower": "244073/100000"
+    },
+    {
+      "name": "full",
+      "quantifier": "forall",
+      "lower": "266619/100000"
+    },
+    {
+      "name": "Q23",
+      "quantifier": "forall",
+      "lower": 0,
+      "upper": "22445/1000"
+    },
+    {
+      "name": "Qall",
+      "quantifier": "forall",
+      "lower": 0,
+      "upper": "27084/1000"
+    }
+  ],
+  "goals": [
+    {
+      "name": "contradiction23",
+      "left": {
+        "1": "123354/10000",
+        "j": "8631/10000",
+        "col": "-126/100",
+        "m": "-10542851/10000",
+        "short": "1958/100",
+        "Q23": -1
+      },
+      "op": ">",
+      "right": 0
+    },
+    {
+      "name": "contradictionAll",
+      "left": {
+        "1": "152934/10000",
+        "j": "9159/10000",
+        "col": "-142/100",
+        "m": "-12759219/10000",
+        "full": "2154/100",
+        "Qall": -1
+      },
+      "op": ">",
+      "right": 0
+    }
+  ]
+}

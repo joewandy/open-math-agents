@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "unit": "dimensionless",
+  "expression": "Comparison laws only. The flags and repair estimates justify upper bounds on the early and long terms on paper. This calculation tests the consequences for the part with two through eight factors, and makes no claim that either list uses one common integer.",
+  "variables": [
+    {
+      "name": "mu",
+      "quantifier": "forall",
+      "upper": "999132/1000000",
+      "lower": "999131/1000000"
+    },
+    {
+      "name": "mass",
+      "quantifier": "forall",
+      "upper": "100001/100000",
+      "lower": "99999/100000"
+    },
+    {
+      "name": "early",
+      "quantifier": "forall",
+      "upper": "3/1000000",
+      "lower": 0
+    },
+    {
+      "name": "long",
+      "quantifier": "forall",
+      "upper": "36/100000",
+      "lower": "-65/10000"
+    },
+    {
+      "name": "product",
+      "quantifier": "forall",
+      "upper": "17/1000"
+    },
+    {
+      "name": "switched",
+      "quantifier": "forall",
+      "lower": "433/10000"
+    }
+  ],
+  "goals": [
+    {
+      "name": "switchedPivot",
+      "left": "4379/100000",
+      "op": "<",
+      "right": {
+        "switched": 1,
+        "mu": -1,
+        "mass": 1,
+        "early": -1,
+        "long": -1
+      }
+    },
+    {
+      "name": "productPivot",
+      "left": {
+        "product": 1,
+        "mu": -1,
+        "mass": 1,
+        "early": -1,
+        "long": -1
+      },
+      "op": "<",
+      "right": "25/1000"
+    }
+  ]
+}

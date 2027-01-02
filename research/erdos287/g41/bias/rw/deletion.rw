@@ -1,0 +1,288 @@
+{
+  "action": "convert",
+  "method": null,
+  "parameters": {
+    "auto": false,
+    "candidate": null,
+    "claims": [],
+    "max_nodes": 100000,
+    "max_steps": 32,
+    "options": {}
+  },
+  "result": {
+    "claims": [],
+    "next_tools": [
+      "convert --method estimate-explain",
+      "board"
+    ],
+    "outcome": "conditional",
+    "reconstructed": false,
+    "summary": "The requested checks pass under the declared assumptions.",
+    "supporting_claims": [],
+    "trace": [
+      {
+        "method": "estimate-bound",
+        "summary": "The requested checks pass under the declared assumptions."
+      }
+    ],
+    "validated": false,
+    "view": {
+      "blockers": [],
+      "bounds": [
+        {
+          "certificate": {
+            "!goal": "1",
+            "D-hi": "1",
+            "directTheta-hi": "1",
+            "offset-hi": "1"
+          },
+          "group": "goal",
+          "left": {
+            "1": "-21/500",
+            "directTheta": "1"
+          },
+          "name": "direct",
+          "negation": {
+            "left": {
+              "1": "21/500",
+              "directTheta": "-1"
+            },
+            "op": "<",
+            "right": 0
+          },
+          "op": "<=",
+          "right": 0,
+          "status": "checked"
+        },
+        {
+          "certificate": {
+            "!goal": "1",
+            "contrast-hi": "3187/1000",
+            "probOffset-hi": "1"
+          },
+          "group": "goal",
+          "left": {
+            "1": "-21/500",
+            "contrast": "3187/1000",
+            "probOffset": "1"
+          },
+          "name": "suffices3187",
+          "negation": {
+            "left": {
+              "1": "21/500",
+              "contrast": "-3187/1000",
+              "probOffset": "-1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "op": "<",
+          "right": 0,
+          "status": "checked"
+        },
+        {
+          "certificate": {
+            "!goal": "1",
+            "badContrast-lo": "3187/1000",
+            "probOffset-lo": "1"
+          },
+          "group": "goal",
+          "left": {
+            "1": "21/500",
+            "badContrast": "-3187/1000",
+            "probOffset": "-1"
+          },
+          "name": "fails3187",
+          "negation": {
+            "left": {
+              "1": "-21/500",
+              "badContrast": "3187/1000",
+              "probOffset": "1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "op": "<",
+          "right": 0,
+          "status": "checked"
+        },
+        {
+          "certificate": {
+            "!goal": "1",
+            "contrast-hi": "1597/500",
+            "probOffset-hi": "1"
+          },
+          "group": "goal",
+          "left": {
+            "1": "-21/500",
+            "contrast": "1597/500",
+            "probOffset": "1"
+          },
+          "name": "suffices3194",
+          "negation": {
+            "left": {
+              "1": "21/500",
+              "contrast": "-1597/500",
+              "probOffset": "-1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "op": "<",
+          "right": 0,
+          "status": "checked"
+        },
+        {
+          "certificate": {
+            "!goal": "1",
+            "badContrast-lo": "1597/500",
+            "probOffset-lo": "1"
+          },
+          "group": "goal",
+          "left": {
+            "1": "21/500",
+            "badContrast": "-1597/500",
+            "probOffset": "-1"
+          },
+          "name": "fails3194",
+          "negation": {
+            "left": {
+              "1": "-21/500",
+              "badContrast": "1597/500",
+              "probOffset": "1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "op": "<",
+          "right": 0,
+          "status": "checked"
+        }
+      ],
+      "budgets": [],
+      "domain": {
+        "point": {
+          "D": "-19451/20000",
+          "badContrast": "100983/100000",
+          "contrast": "-99143/100000",
+          "directTheta": "-391977/200000",
+          "offset": "2533/200000",
+          "probOffset": "253/20000"
+        },
+        "rows": {
+          "D-hi": {
+            "left": {
+              "1": "-549/20000",
+              "D": "1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "badContrast-lo": {
+            "left": {
+              "1": "983/100000",
+              "badContrast": "-1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "contrast-hi": {
+            "left": {
+              "1": "-857/100000",
+              "contrast": "1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "directTheta-hi": {
+            "left": {
+              "D": "-1",
+              "directTheta": "1",
+              "offset": "-1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "offset-hi": {
+            "left": {
+              "1": "-291/20000",
+              "offset": "1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "offset-lo": {
+            "left": {
+              "1": "539/50000",
+              "offset": "-1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "probOffset-hi": {
+            "left": {
+              "1": "-73/5000",
+              "probOffset": "1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "probOffset-lo": {
+            "left": {
+              "1": "107/10000",
+              "probOffset": "-1"
+            },
+            "op": "<=",
+            "right": 0
+          }
+        },
+        "status": "nonempty"
+      },
+      "evidence": [],
+      "expression": "G41 on the actual progression. D is the unnormalized signed error from the weighted deletion identity. The upper limit 0.02745 on that error is the missing joint estimate. Offset bounds use a uniform polynomial check on all integer counts and the single-label paper estimates. For a separate probability comparison, contrast is the difference after deleting a weighted prime or a random label. Testing each endpoint in t suffices by affinity even for a negative contrast. All implication tests are conditional.",
+      "matches": [],
+      "operation": "bound",
+      "quantifiers": [
+        [
+          "offset",
+          "forall"
+        ],
+        [
+          "D",
+          "forall"
+        ],
+        [
+          "directTheta",
+          "forall"
+        ],
+        [
+          "probOffset",
+          "forall"
+        ],
+        [
+          "contrast",
+          "forall"
+        ],
+        [
+          "badContrast",
+          "forall"
+        ]
+      ],
+      "remaining": 14731,
+      "scope": "Conditional algebra over the declared real domain. The original expression is descriptive text. Bounds and counterexamples concern affine expressions over all assignments in that domain. Forward projections and sum estimates assume upper bounds. Gaps track their possible excess. Logarithms assume positive inputs and a common base greater than one. Quantifiers and source revisions are declarations. External assumptions, support and existential witnesses need separate review.",
+      "status": "checked",
+      "steps": [],
+      "trace": [],
+      "unit": "dimensionless",
+      "unresolved": []
+    }
+  },
+  "source": {
+    "id": "g41-bias-deletion-v1",
+    "version": 1
+  },
+  "source_digest": "e383c019b1d84aadbf9bb00b12d67d24fa7e9db98702df0da0e8a272e05ffc39",
+  "source_type": "math-estimate",
+  "status": "checked",
+  "warnings": []
+}

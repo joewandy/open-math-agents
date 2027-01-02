@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "unit": "dimensionless",
+  "expression": "True sample target. Let H count weighted primes and p be weighted occupied groups divided by eleven. At every hit the profile score is 1/3. Negative scores over all labels cost at most debt times H. Bias is the excess of the scores summed over the occupied groups above (H/11) times occupied mass, in units of H. The 0.042 bias estimate is open. A one-site paper bound for debt uses additional analytic inputs.",
+  "variables": [
+    {
+      "name": "H",
+      "quantifier": "forall",
+      "lower": "3499965/100000",
+      "upper": "3512235122/100000000"
+    },
+    {
+      "name": "debt",
+      "quantifier": "forall",
+      "lower": 0,
+      "upper": "165/10000"
+    },
+    {
+      "name": "bias",
+      "quantifier": "forall",
+      "upper": "42/1000"
+    },
+    {
+      "name": "p",
+      "quantifier": "forall",
+      "lower": {
+        "1": "1/3",
+        "debt": -1,
+        "bias": -1
+      }
+    }
+  ],
+  "goals": [
+    {
+      "name": "full",
+      "left": {
+        "H": "43/500"
+      },
+      "op": "<=",
+      "right": {
+        "p": 11
+      }
+    },
+    {
+      "name": "strict",
+      "left": {
+        "1": "300003/100000"
+      },
+      "op": "<",
+      "right": {
+        "p": 11
+      }
+    }
+  ]
+}

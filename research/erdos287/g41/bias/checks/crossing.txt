@@ -1,0 +1,6 @@
+short and first-crossing exponents 237/500 974001/1000000
+high-bin sliver volume times 10^65, rounded up 1
+exact marked-set identities 2430
+short sets, crossing sets, crossings with untouched smaller marks 29646 8748 6804
+complete monotonicity and binomial sum identities checked to 24
+A crossing can skip another owner's least mark above the pivot.

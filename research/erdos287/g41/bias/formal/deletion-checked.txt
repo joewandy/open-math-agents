@@ -1,0 +1,8 @@
+5b131ac3a4dba5967b024e35d09ad6f7363418f7c56ab014396e30bd74f9be2f  BiasDeletion.lean
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+'Gap287.G41.Deletion.h_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Deletion.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Deletion.Sample.identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Deletion.Sample.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Deletion.Sample.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Deletion.Sample.sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "unit": "dimensionless",
+  "expression": "Upper bound on all eleven groups at the same argument, using Proxy.md. The affine majorant for positive parts is X/2+5(X^2+0.35^2)/7. The component moment bounds are paper inputs, with beta sieve and single-label calculations. Use the same observed rate and mass throughout. No joint prime distribution assumption is used. This checks arithmetic and cannot establish the required 0.042 bound.",
+  "variables": [
+    {
+      "name": "mu",
+      "quantifier": "forall",
+      "upper": "999132/1000000"
+    },
+    {
+      "name": "pay",
+      "quantifier": "forall",
+      "upper": "10659/100000"
+    },
+    {
+      "name": "u",
+      "quantifier": "forall",
+      "lower": "96752/100000"
+    },
+    {
+      "name": "m",
+      "quantifier": "forall",
+      "upper": "100001/100000",
+      "lower": "99999/100000"
+    },
+    {
+      "name": "t",
+      "quantifier": "forall",
+      "upper": "3194/1000",
+      "lower": "3187/1000"
+    },
+    {
+      "name": "gg1",
+      "quantifier": "forall",
+      "upper": "24136/318700"
+    },
+    {
+      "name": "gg2",
+      "quantifier": "forall",
+      "upper": "960252856562/1000000000000"
+    },
+    {
+      "name": "cg0",
+      "quantifier": "forall",
+      "upper": "295208/1000000"
+    },
+    {
+      "name": "cg",
+      "quantifier": "forall",
+      "upper": {
+        "cg0": 1,
+        "t": "1058761175118/1000000000000"
+      }
+    },
+    {
+      "name": "cc",
+      "quantifier": "forall",
+      "upper": {
+        "t": "14475/1000"
+      }
+    },
+    {
+      "name": "second",
+      "quantifier": "forall",
+      "upper": {
+        "m": 1,
+        "u": -2,
+        "gg1": 1,
+        "gg2": 1,
+        "cg": "27/1000",
+        "t": "-27/1000",
+        "cc": "729/4000000"
+      }
+    },
+    {
+      "name": "theta",
+      "quantifier": "forall",
+      "upper": {
+        "mu": 1,
+        "m": "-33/80",
+        "pay": 1,
+        "u": "-1/2",
+        "t": "-27/4000",
+        "second": "5/7"
+      }
+    }
+  ],
+  "goals": [
+    {
+      "name": "secondBound",
+      "left": {
+        "second": 1
+      },
+      "op": "<=",
+      "right": "122419574317/1000000000000"
+    },
+    {
+      "name": "fullBound",
+      "left": {
+        "theta": 1
+      },
+      "op": "<=",
+      "right": "275368/1000000"
+    }
+  ]
+}

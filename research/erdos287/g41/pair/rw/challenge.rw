@@ -1,0 +1,84 @@
+{
+  "action": "test",
+  "examined": 1,
+  "items": [
+    {
+      "assumptions": [
+        "Cases remain distinct and use the same question and features."
+      ],
+      "claims": [],
+      "complexity": 3,
+      "connections": [
+        {
+          "consequence": "Conflicting answers in the same class refute sufficiency of that representation.",
+          "path": [],
+          "theorem": "collision"
+        }
+      ],
+      "direction": "projection",
+      "evidence": {
+        "challenge": {
+          "conflicting_pairs": 0,
+          "equal_pairs": 0,
+          "examples": [],
+          "pairs": 0,
+          "population": 1
+        },
+        "cross": {
+          "conflicting_pairs": 2,
+          "equal_pairs": 2,
+          "examples": [
+            {
+              "left": "mixture75",
+              "right": "tilted"
+            }
+          ],
+          "pairs": 4,
+          "population": 5
+        },
+        "observed": {
+          "conflicting_pairs": 0,
+          "equal_pairs": 2,
+          "examples": [],
+          "pairs": 6,
+          "population": 4
+        }
+      },
+      "expression": {
+        "args": [
+          {
+            "name": "shortData",
+            "op": "representation"
+          },
+          {
+            "name": "majorityShared",
+            "op": "feature"
+          }
+        ],
+        "op": "tuple"
+      },
+      "id": "expr-956f75b37e9df594",
+      "losses": [
+        "A conflict refutes sufficiency. Agreement on finite cases cannot establish a universal result."
+      ],
+      "mapping": "Equal expression values define classes. Compare answers inside each class.",
+      "options": {
+        "question": "below1188"
+      },
+      "scope": "Only this finite input. General applicability remains a separate obligation.",
+      "status": "refuted",
+      "structure": "partition",
+      "summary": "2 conflicting pairs for below1188 across 5 cases.",
+      "title": "Partition by projected values"
+    }
+  ],
+  "source": {
+    "digest": "247cee12ac20aed80ede5c2b572b506d74e0085ea62f3fd18179873e6fdedae9",
+    "source_type": "comparison-cases"
+  },
+  "stop": "exhausted",
+  "summary": "Examined 1 definitions and returned 1 applicable views.",
+  "tested": 1,
+  "total": 1,
+  "warnings": []
+}

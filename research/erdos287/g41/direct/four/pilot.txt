@@ -1,0 +1,11 @@
+Exploratory floating calculations only. Omit residuals with any size below .0003.
+bin tests, profiles, approximate grid mass 54 3256 0.279259
+sieve costs included True approximate saving before T/11 0.000000
+sieve costs included False approximate saving before T/11 0.072457
+s, mean, four-factor cost, sum through four, five, six, seven
+0.012000 2.490089 1.169984 3.660073 0.311417 0.559216 0.957781
+0.025000 2.459531 0.903541 3.363072 0.318137 0.849729 1.620229
+0.055000 2.420348 0.541910 2.962257 0.505654 1.456291 2.693607
+0.085000 2.399029 0.349001 2.748030 0.717647 1.904336 3.393606
+0.150000 2.376826 0.190255 2.567081 0.962054 2.443821 4.292272
+0.200000 2.370335 0.169802 2.540137 1.010759 2.655890 4.659672

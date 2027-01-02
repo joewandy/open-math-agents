@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "unit": "dimensionless",
+  "expression": "Countercheck for the whole progression. With H and m positive use all the coarse estimates except for the new joint tests. Allow a net of three in each remaining term. A failing scalar implication does not supply actual simultaneous integers.",
+  "variables": [
+    {
+      "name": "base",
+      "quantifier": "forall",
+      "upper": "8954/1000"
+    },
+    {
+      "name": "edge",
+      "quantifier": "forall",
+      "upper": "477/1000"
+    },
+    {
+      "name": "tail",
+      "quantifier": "forall",
+      "upper": "41/100000"
+    },
+    {
+      "name": "massOverH",
+      "quantifier": "forall",
+      "lower": 0,
+      "upper": "100001/3499965"
+    },
+    {
+      "name": "directNet",
+      "quantifier": "forall",
+      "lower": 0,
+      "upper": 3
+    },
+    {
+      "name": "payNet",
+      "quantifier": "forall",
+      "lower": 0,
+      "upper": 3
+    },
+    {
+      "name": "projectNet",
+      "quantifier": "forall",
+      "lower": 0,
+      "upper": 3
+    }
+  ],
+  "goals": [
+    {
+      "name": "surplus",
+      "left": {
+        "base": 1,
+        "edge": 1,
+        "tail": 1,
+        "directNet": 1,
+        "massOverH": 396
+      },
+      "op": "<",
+      "right": 23
+    },
+    {
+      "name": "payment",
+      "left": {
+        "base": 1,
+        "edge": 1,
+        "tail": 1,
+        "payNet": 1
+      },
+      "op": "<",
+      "right": "11648/1000"
+    },
+    {
+      "name": "projection",
+      "left": {
+        "base": 1,
+        "edge": 1,
+        "tail": 1,
+        "projectNet": 1
+      },
+      "op": "<",
+      "right": "1182/100"
+    }
+  ]
+}

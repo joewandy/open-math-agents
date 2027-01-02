@@ -1,0 +1,4 @@
+size 21 new tests 0 p 0.27149776 max error 2.75e-14
+size 21 new tests 1 p 0.2726845731 max error 5.45e-13
+size 21 new tests 6 p 0.274219183 max error 5.06e-14
+size 21 new tests 42 p 0.3007471105 max error 4.11e-12

@@ -1,0 +1,5 @@
+up in billionths, shift bound, mean-score variance, loss factor 1085501166 482803 346036794
+far multiplier 21/25 upper in billionths, arbitrary signs, independent groups 415882286 358387802
+far multiplier 429/500 upper in billionths, arbitrary signs, independent groups 399067001 340340492
+far multiplier 1 upper in billionths, arbitrary signs, independent groups 266413082 197967267
+PASS for signed models only

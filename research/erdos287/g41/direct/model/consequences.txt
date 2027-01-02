@@ -1,0 +1,5 @@
+J/H lower and (J+off)/H upper in 1e-9 12694475333 13319169135
+23 mean upper, cross ratio lower in 1e-9 255945476 1173331913
+all mean upper, cross ratio lower in 1e-9 234302057 1188850319
+deficit lower in 1e-9 1145351709
+PASS for the comparison only

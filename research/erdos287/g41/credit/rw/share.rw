@@ -1,0 +1,185 @@
+{
+  "action": "convert",
+  "method": null,
+  "parameters": {
+    "auto": false,
+    "candidate": null,
+    "claims": [],
+    "max_nodes": 100000,
+    "max_steps": 32,
+    "options": {}
+  },
+  "result": {
+    "claims": [],
+    "next_tools": [
+      "convert --method estimate-explain",
+      "board"
+    ],
+    "outcome": "conditional",
+    "reconstructed": false,
+    "summary": "The requested checks pass under the declared assumptions.",
+    "supporting_claims": [],
+    "trace": [
+      {
+        "method": "estimate-bound",
+        "summary": "The requested checks pass under the declared assumptions."
+      }
+    ],
+    "validated": false,
+    "view": {
+      "blockers": [],
+      "bounds": [
+        {
+          "certificate": {
+            "!goal": "50000000/4299957",
+            "H-lo": "100000/99999",
+            "M-hi": "50000000/1433319",
+            "T-lo": "1",
+            "pay-lo": "50000000/4299957"
+          },
+          "group": "goal",
+          "left": {
+            "M": "3",
+            "pay": "-1"
+          },
+          "name": "forced",
+          "negation": {
+            "left": {
+              "M": "-3",
+              "pay": "1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "op": "<",
+          "right": 0,
+          "status": "checked"
+        },
+        {
+          "certificate": {
+            "!goal": "50000000/4299957",
+            "H-lo": "100000/99999",
+            "M-hi": "50000000/1433319",
+            "T-lo": "1",
+            "pay-lo": "50000000/4299957"
+          },
+          "group": "goal",
+          "left": {
+            "1": "99399/10000000",
+            "M": "3",
+            "pay": "-1"
+          },
+          "name": "margin",
+          "negation": {
+            "left": {
+              "1": "-99399/10000000",
+              "M": "-3",
+              "pay": "1"
+            },
+            "op": "<",
+            "right": 0
+          },
+          "op": "<=",
+          "right": 0,
+          "status": "checked"
+        }
+      ],
+      "budgets": [],
+      "domain": {
+        "point": {
+          "H": "7299929/200000",
+          "M": "100001/200000",
+          "T": "71/2",
+          "pay": "413896947/100000000"
+        },
+        "rows": {
+          "H-lo": {
+            "left": {
+              "H": "-1",
+              "T": "99999/100000"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "M-hi": {
+            "left": {
+              "1": "-100001/100000",
+              "M": "1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "M-lo": {
+            "left": {
+              "M": "-1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "T-hi": {
+            "left": {
+              "1": "-36",
+              "T": "1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "T-lo": {
+            "left": {
+              "1": "35",
+              "T": "-1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "pay-lo": {
+            "left": {
+              "H": "43/500",
+              "pay": "-1"
+            },
+            "op": "<=",
+            "right": 0
+          }
+        },
+        "status": "nonempty"
+      },
+      "evidence": [],
+      "expression": "At every high maximum, on one G41 progression, suppose mass M <= 1.00001 and weighted number H of prime hits >= 0.99999 T. Each occupied group pays at most one per argument and empty groups pay zero. The assigned total >= 0.086 H is a target. The cycle excludes four occupied groups in the absence of a separated pair. A payoff above 3 M is sufficient.",
+      "matches": [],
+      "operation": "bound",
+      "quantifiers": [
+        [
+          "T",
+          "forall"
+        ],
+        [
+          "M",
+          "forall"
+        ],
+        [
+          "H",
+          "forall"
+        ],
+        [
+          "pay",
+          "forall"
+        ]
+      ],
+      "remaining": 14920,
+      "scope": "Conditional algebra over the declared real domain. The original expression is descriptive text. Bounds and counterexamples concern affine expressions over all assignments in that domain. Forward projections and sum estimates assume upper bounds. Gaps track their possible excess. Logarithms assume positive inputs and a common base greater than one. Quantifiers and source revisions are declarations. External assumptions, support and existential witnesses need separate review.",
+      "status": "checked",
+      "steps": [],
+      "trace": [],
+      "unit": "dimensionless",
+      "unresolved": []
+    }
+  },
+  "source": {
+    "id": "g41-share-required-v1",
+    "version": 1
+  },
+  "source_digest": "3eb6cb658ec3027ab3ca34948cd2a1a3f3aa2b69293f9bdb68646c8663f3abed",
+  "source_type": "math-estimate",
+  "status": "checked",
+  "warnings": []
+}

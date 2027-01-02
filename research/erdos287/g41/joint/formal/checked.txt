@@ -1,0 +1,211 @@
+49492a4fdcdfe6d74816c7a034ef8363e8bbeb96a8dc8323b25c7afa3ac1d27f  Base.txt
+e282619df1d804fa9d77bb760335e08fe478422d69639621fc640b2ef4ff11da  source.py
+d5c4ad64e099517eb6a59bcaf3188c150887afa79f8d4d3d8b17cd8d944e1980  Bridge.lean
+baa91c6cf6c6324a39d290563d2fa505d8a7df32a3e82702287581e19cef6b8c  Circle.lean
+71cb61d8ca7eb48dd4890d8137752251b911bfe3dbac68e550a63d50c09dbc97  Composite.lean
+c2fea6f9843436041d8a7cfff3aea13be6898ed7068d4f187e4dbb04025f60fa  CompositeMoment.lean
+0aa502e42c754c39e85804d2ef7eed3efd7ce51042d3afd652e866d42c53c022  DirectGap.lean
+9b0570c4ece4d921a0851b2a428f6a91d207ca71c6ac23efdcab1ed26bc56fd3  DirectTest.lean
+1ba6c8244d194fddcbc297baa780379ba492f444eaac76746cc6aaf3f5f70f53  Dispersion.lean
+232900e03acaaf056fddc6721ffa8f7bba1a8a2e7d4658b9e3726ac31eb4879b  G41Credit.lean
+0ad11b703ccbc68f05e7439441dce5b573f495b76b0ccd606e739dfdc9f33f7c  Joint.lean
+be75c26c2a0f1c4ffebca927f7b00a0a62c9a468b36a865b26cbfd149acc9537  JointAudit.lean
+9ab6d7afbd3517527e006cc983715fa4378eb267e373b8d4655f7fa770a84d3a  JointGap.lean
+9fa6e0b66300ffc146fb3f886d53ad093d70a2e77ff9c56d4a570f25ea3f621e  JointWitness.lean
+3a8631760df561571f03a3e010926c3f3a6724b5290ceac48042e00abc440cc2  Occupancy.lean
+ac0da8c7f31db8d8d4049c28dbd21abfe13da079657e2c86f4aae956f622bade  PairProduct.lean
+35bf9445009ae3cad9f60c074b177d2511ff94df8df4cf22db940b99b2a5ee83  SignedTest.lean
+4e0dfa356cceb33f765aa5c550925dc80459dafe24cfca1e5d32510fec6938a6  Switching.lean
+bfc1ff4f89047fdd67f63e5d56ae216e8b7da86a5666573db6277b2b31cac38b  TightRate.lean
+103f13f28914f88e234a63d050e40c05a435f4ccf695807c89dcf09d96a19bb3  TightTest.lean
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Original inputs 93 49492a4fdcdfe6d74816c7a034ef8363e8bbeb96a8dc8323b25c7afa3ac1d27f
+Build Exclusion
+Build G41Moment
+Build G41Pack
+Build G41Trace
+Build G41Rate
+Build G41Divisors
+Build G32Core
+Build G33Count
+Build Circle
+'Gap287.G41.Moment.Arc.separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Moment.Arc.cost_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Moment.Arc.dual_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Moment.Arc.dual_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Moment.Arc.pay_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build G41Slots
+Build G41Polynomial
+Build TightRate
+'Gap287.G41.Direct.group_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.tight_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build G41Forms
+Build G41Score
+Build G41Family
+Build G41Bands
+Build G41Main
+Build G41Sloan
+Build G41Size
+Build G41Cells
+Build G41Receipt
+Build G41Raw
+Build G41Scale
+Build G41Table
+Build G41RowMass
+Build G41Profiles
+Build G41Price
+Build G41Return
+Build Bridge
+'Gap287.G41.Grouped.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Grouped.actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Grouped.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Grouped.assigned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Grouped.sustainable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Grouped.h2' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build G41Credit
+'Gap287.G41.Credit.byLabel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Credit.ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Credit.fromMinorant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Credit.surplus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Credit.covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Credit.noTriple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Credit.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Credit.h2' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build Occupancy
+'Gap287.G41.Credit.best' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Credit.wins_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Credit.D_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Credit.count_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Credit.wins_iff_corrected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Credit.wins_iff_eleven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Credit.from_J' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Credit.from_J_decimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build Switching
+'Gap287.G41.Direct.split_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.grouped' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.corrected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.spare_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build DirectTest
+'Gap287.G41.Direct.payment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.surplus_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.direct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.projection_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.flexible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.projection_sep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.projected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.payment_plain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.direct_plain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.projected_plain' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build TightTest
+'Gap287.G41.Direct.tighter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.projection_118516' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.full_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.edge_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.full_projected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.full_direct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.full_payment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.edge_projected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.edge_direct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.edge_payment' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build Dispersion
+'Gap287.G41.Direct.loss_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.dispersion_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.dispersion_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.exact_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.projected_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.corrected_projected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.corrected_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build SignedTest
+'Gap287.G41.Direct.Signed.switched' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.Signed.priced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.Signed.price_to_J' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.Signed.J_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.Signed.occupancy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.Signed.projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.Signed.direct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.Signed.direct_780' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.Signed.projection_with_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build Composite
+'Gap287.G41.Direct.Signed.with_composites' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.Signed.restricted_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.Signed.all_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.Signed.off_grouped' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.Signed.penalty_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.Signed.penalty_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.Signed.domination' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.Signed.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.Signed.lower_simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.Signed.by_penalty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.Signed.by_deficiency' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build CompositeMoment
+'Gap287.G41.Direct.Signed.composite_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.Signed.restricted_U₂' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.Signed.all_U₂' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build Joint
+'Gap287.G41.Direct.Joint.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.Joint.cost_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.Joint.charged_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.Joint.budget_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.Joint.under_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.Joint.point_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.Joint.group_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.Joint.triple_le_group' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.Joint.triple_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.Joint.least_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.Joint.cap6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.Joint.cap85' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.Joint.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.Joint.separate6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.Joint.separate85' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build DirectGap
+'Gap287.G41.Direct.actual_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.actual_moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.actual_by_J' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.actual_inputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.certify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.from_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.h2' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build PairProduct
+'Gap287.G41.Direct.Pair.expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.Pair.symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.Pair.second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.Pair.W_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.Pair.signed_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.Pair.signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.Pair.signed_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.Pair.value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.Pair.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.Pair.lengths' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build JointWitness
+'Gap287.G41.Direct.Joint.low_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.Joint.occupied' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.Joint.many' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.Joint.light' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.Joint.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build JointGap
+'Gap287.G41.Direct.Joint.consequences' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.Joint.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Direct.Joint.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiled 43 modules from source including the cyclic triple costs, witness and conditional gap tests.
+Imported 3784 modules, no Erdos287 or G41Loaded
+Rejected [Gap287.G41.Loaded.single, Gap287.G41.PrimeReturn.single, Gap287.G41.BV.Input, Gap287.G41.Endpoint.Input, Gap287.KimSarnak, Gap287.G41.ClassicalTransfer.physical_power, Gap287.Signed.complete_classical, Gap287.G41.Moment.Pairs, Gap287.G41.Main.Pair, Gap287.G41.Grouped.Works, Gap287.G41.Grouped.Transfer, Gap287.G41.Grouped.Joint, Gap287.G41.Moment.Local, Gap287.G41.Main.Single, Gap287.G41.Moment.long, Gap287.G41.Direct.Projection, Gap287.G41.Direct.Pair.cross, Gap287.G41.Direct.Signed.U₂, Gap287.G41.Credit.D, Gap287.G41.Credit.surplus, Gap287.G41.Moment.Arc.separated, Gap287.G41.Moment.Arc.energy, sorryAx]
+Composite test expressions also reject [Gap287.G41.Moment.one, Gap287.G41.Moment.count, Gap287.G41.Credit.primeMass, Gap287.G41.Credit.J, Gap287.G41.Credit.occupiedMass, Gap287.G41.Direct.Signed.off, Gap287.G41.Direct.Signed.Estimates, Gap287.G41.Direct.Joint.Fits, Gap287.G41.Direct.Separated]
+Passed Gap287.G41.Direct.Joint.perGroup, 6553 constants, axioms [Classical.choice, Quot.sound, propext]
+Passed Gap287.G41.Direct.Joint.perTriple, 6553 constants, axioms [Classical.choice, Quot.sound, propext]
+Passed Gap287.G41.Direct.Joint.least, 7174 constants, axioms [Classical.choice, Quot.sound, propext]
+Passed Gap287.G41.Direct.Joint.Six, 16449 constants, axioms [Classical.choice, Quot.sound, propext]
+Passed Gap287.G41.Direct.Joint.EightHalf, 16448 constants, axioms [Classical.choice, Quot.sound, propext]
+Passed Gap287.G41.Direct.Joint.charged_eq, 7951 constants, axioms [Classical.choice, Quot.sound, propext]
+Passed Gap287.G41.Direct.Joint.under_failure, 9103 constants, axioms [Classical.choice, Quot.sound, propext]
+Passed Gap287.G41.Direct.Joint.cap6, 9566 constants, axioms [Classical.choice, Quot.sound, propext]
+Passed Gap287.G41.Direct.Joint.cap85, 9583 constants, axioms [Classical.choice, Quot.sound, propext]
+Passed Gap287.G41.Direct.Joint.necessary, 9627 constants, axioms [Classical.choice, Quot.sound, propext]
+Passed Gap287.G41.Direct.Joint.witness, 9534 constants, axioms [Classical.choice, Quot.sound, propext]
+Passed Gap287.G41.Direct.Joint.consequences, 16727 constants, axioms [Classical.choice, Quot.sound, propext]
+Passed Gap287.G41.Direct.Joint.separate, 16707 constants, axioms [Classical.choice, Quot.sound, propext]
+Passed Gap287.G41.Direct.Joint.gap, 27556 constants, axioms [Classical.choice, Quot.sound, propext]

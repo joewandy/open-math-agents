@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "unit": "dimensionless",
+  "expression": "Model-only Cauchy estimate. The prior bound t+2(1.00003)t^2+1e-10 includes the exceptional cells. Repair adds less than 1e-100. Divide by t before rounding. The other tests concern sufficient conditions on the simultaneous integers. The middle part of B in Switch section 6 is open. The projection test also assumes the extra G41 moments (14).",
+  "variables": [
+    {
+      "name": "t",
+      "quantifier": "forall",
+      "lower": "3187/1000",
+      "upper": "3194/1000"
+    },
+    {
+      "name": "afterErrors",
+      "upper": "1000000001/1000000000",
+      "quantifier": "forall"
+    },
+    {
+      "name": "modelRatio",
+      "upper": {
+        "t": "200006/100000",
+        "afterErrors": 1
+      },
+      "quantifier": "forall"
+    },
+    {
+      "name": "edge",
+      "upper": "477/1000",
+      "quantifier": "forall"
+    },
+    {
+      "name": "tail",
+      "upper": "41/100000",
+      "quantifier": "forall"
+    },
+    {
+      "name": "base",
+      "upper": "8954/1000",
+      "quantifier": "forall"
+    },
+    {
+      "name": "separationCandidate",
+      "upper": "238/100",
+      "quantifier": "forall"
+    },
+    {
+      "name": "allocationCandidate",
+      "upper": "221/100",
+      "quantifier": "forall"
+    }
+  ],
+  "goals": [
+    {
+      "name": "modelPayment",
+      "left": {
+        "modelRatio": "1353/10000"
+      },
+      "op": "<",
+      "right": 1
+    },
+    {
+      "name": "ifSeparationAssumed",
+      "left": {
+        "base": 1,
+        "edge": 1,
+        "tail": 1,
+        "separationCandidate": 1
+      },
+      "op": "<",
+      "right": "1182/100"
+    },
+    {
+      "name": "ifAllocationAssumed",
+      "left": {
+        "base": 1,
+        "edge": 1,
+        "tail": 1,
+        "allocationCandidate": 1
+      },
+      "op": "<",
+      "right": "11648/1000"
+    }
+  ]
+}

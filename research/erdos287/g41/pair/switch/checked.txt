@@ -1,0 +1,30 @@
+polynomials 5064e7c52370f0d4168aef804804bb788fece16bfe9307c5ea04b935edc1378d
+nonzero terms [141, 142, 156, 142]
+positivity check 101287 [9991, 9993, 8104, 9985] in 1e-10 and min on target 657954583/5000000000
+M2, M3 integral ceil 1e-12 1697021021720 747010344043
+cell 4 mass(2), mass(3), short price ceil 1e-12 21591526099 22406951901 182002237630
+cell 5 mass(2), mass(3), short price ceil 1e-12 23447973618 24666694339 156142502027
+cell 6 mass(2), mass(3), short price ceil 1e-12 24619184166 25949996674 136931984253
+cell 7 mass(2), mass(3), short price ceil 1e-12 28567021218 30440735368 143845986481
+cell 8 mass(2), mass(3), short price ceil 1e-12 35955379909 39290804377 182004572739
+cell 9 mass(2), mass(3), short price ceil 1e-12 1562839936713 604255161385 4369794499547
+cell minima 22,23,33 ceil 1e-12 8098410396882 3830584008596 3685848067827
+cell minima joint ceil 1e-12 12088129813562
+partner price joint, 22, 33, cover2 ceil 1e-12 4402430809602 4325689603381 6736611601698 4231044951515
+F^2/G integral joint, 22, 33 ceil 1e-12 2122850626010 1574844284982 349934701687
+separate bounds 22, 23, 33 ceil 1e-12 6812287555813 3160634350120 2357374178957
+joint AM-GM bound ceil 1e-12 9345703005528
+relative joint AM-GM bound ceil 1e-12 1568849136353
+hidden threshold 237/500
+hidden semiprime mass per hit floor 1e-12 104093890942
+AM-GM product charge in T units floor 1e-12 7158880345454
+AM-GM product charge in F units floor 1e-12 1201465411959
+restricted hidden-hidden square price ceil 1e-12 439276263400
+hidden threshold 2/5
+hidden semiprime mass per hit floor 1e-12 405465108008
+AM-GM product charge in T units floor 1e-12 7784760896748
+AM-GM product charge in F units floor 1e-12 1306373937001
+hidden threshold 17/65
+hidden semiprime mass per hit floor 1e-12 1037987666751
+AM-GM product charge in T units floor 1e-12 8163266314431
+AM-GM product charge in F units floor 1e-12 1369815602685

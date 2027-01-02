@@ -1,0 +1,367 @@
+{
+  "action": "convert",
+  "method": null,
+  "parameters": {
+    "auto": false,
+    "candidate": null,
+    "claims": [],
+    "max_nodes": 100000,
+    "max_steps": 32,
+    "options": {}
+  },
+  "result": {
+    "claims": [],
+    "next_tools": [
+      "convert --method estimate-explain",
+      "board"
+    ],
+    "outcome": "conditional",
+    "reconstructed": false,
+    "summary": "The requested checks pass under the declared assumptions.",
+    "supporting_claims": [],
+    "trace": [
+      {
+        "method": "estimate-bound",
+        "summary": "The requested checks pass under the declared assumptions."
+      }
+    ],
+    "validated": false,
+    "view": {
+      "blockers": [],
+      "bounds": [
+        {
+          "certificate": {
+            "!goal": "1000/3187",
+            "contrast-hi": "1",
+            "eligibleError-hi": "1",
+            "offset-hi": "1000/3187",
+            "smallError-hi": "1",
+            "stop-hi": "1"
+          },
+          "group": "goal",
+          "left": {
+            "1": "-21/500",
+            "contrast": "3187/1000",
+            "offset": "1"
+          },
+          "name": "realIfAssumed3187",
+          "negation": {
+            "left": {
+              "1": "21/500",
+              "contrast": "-3187/1000",
+              "offset": "-1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "op": "<",
+          "right": 0,
+          "status": "checked"
+        },
+        {
+          "certificate": {
+            "!goal": "1000/3187",
+            "eligibleError-hi": "1",
+            "offset-hi": "1000/3187",
+            "smallError-hi": "1",
+            "switchCandidate-hi": "1"
+          },
+          "group": "goal",
+          "left": {
+            "1": "-433/10000",
+            "eligibleError": "3187/1000",
+            "offset": "1",
+            "smallError": "3187/1000",
+            "switchCandidate": "3187/1000"
+          },
+          "name": "switchedExclusion3187",
+          "negation": {
+            "left": {
+              "1": "433/10000",
+              "eligibleError": "-3187/1000",
+              "offset": "-1",
+              "smallError": "-3187/1000",
+              "switchCandidate": "-3187/1000"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "op": "<",
+          "right": 0,
+          "status": "checked"
+        },
+        {
+          "certificate": {
+            "!goal": "1000/3187",
+            "eligibleError-lo": "1",
+            "offset-lo": "1000/3187",
+            "productCandidate-lo": "1",
+            "smallError-lo": "1"
+          },
+          "group": "goal",
+          "left": {
+            "1": "17/1000",
+            "eligibleError": "-3187/1000",
+            "offset": "-1",
+            "productCandidate": "-3187/1000",
+            "smallError": "-3187/1000"
+          },
+          "name": "productExclusion3187",
+          "negation": {
+            "left": {
+              "1": "-17/1000",
+              "eligibleError": "3187/1000",
+              "offset": "1",
+              "productCandidate": "3187/1000",
+              "smallError": "3187/1000"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "op": "<",
+          "right": 0,
+          "status": "checked"
+        },
+        {
+          "certificate": {
+            "!goal": "500/1597",
+            "contrast-hi": "1",
+            "eligibleError-hi": "1",
+            "offset-hi": "500/1597",
+            "smallError-hi": "1",
+            "stop-hi": "1"
+          },
+          "group": "goal",
+          "left": {
+            "1": "-21/500",
+            "contrast": "1597/500",
+            "offset": "1"
+          },
+          "name": "realIfAssumed3194",
+          "negation": {
+            "left": {
+              "1": "21/500",
+              "contrast": "-1597/500",
+              "offset": "-1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "op": "<",
+          "right": 0,
+          "status": "checked"
+        },
+        {
+          "certificate": {
+            "!goal": "500/1597",
+            "eligibleError-hi": "1",
+            "offset-hi": "500/1597",
+            "smallError-hi": "1",
+            "switchCandidate-hi": "1"
+          },
+          "group": "goal",
+          "left": {
+            "1": "-433/10000",
+            "eligibleError": "1597/500",
+            "offset": "1",
+            "smallError": "1597/500",
+            "switchCandidate": "1597/500"
+          },
+          "name": "switchedExclusion3194",
+          "negation": {
+            "left": {
+              "1": "433/10000",
+              "eligibleError": "-1597/500",
+              "offset": "-1",
+              "smallError": "-1597/500",
+              "switchCandidate": "-1597/500"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "op": "<",
+          "right": 0,
+          "status": "checked"
+        },
+        {
+          "certificate": {
+            "!goal": "500/1597",
+            "eligibleError-lo": "1",
+            "offset-lo": "500/1597",
+            "productCandidate-lo": "1",
+            "smallError-lo": "1"
+          },
+          "group": "goal",
+          "left": {
+            "1": "17/1000",
+            "eligibleError": "-1597/500",
+            "offset": "-1",
+            "productCandidate": "-1597/500",
+            "smallError": "-1597/500"
+          },
+          "name": "productExclusion3194",
+          "negation": {
+            "left": {
+              "1": "-17/1000",
+              "eligibleError": "1597/500",
+              "offset": "1",
+              "productCandidate": "1597/500",
+              "smallError": "1597/500"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "op": "<",
+          "right": 0,
+          "status": "checked"
+        }
+      ],
+      "budgets": [],
+      "domain": {
+        "point": {
+          "contrast": "-99583/50000",
+          "eligibleError": "0",
+          "offset": "253/20000",
+          "productCandidate": "5011/5000",
+          "smallError": "0",
+          "stop": "-49583/50000",
+          "switchCandidate": "-24781/25000"
+        },
+        "rows": {
+          "contrast-hi": {
+            "left": {
+              "contrast": "1",
+              "eligibleError": "-1",
+              "smallError": "-1",
+              "stop": "-1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "eligibleError-hi": {
+            "left": {
+              "1": "-27/125000",
+              "eligibleError": "1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "eligibleError-lo": {
+            "left": {
+              "1": "-27/125000",
+              "eligibleError": "-1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "offset-hi": {
+            "left": {
+              "1": "-73/5000",
+              "offset": "1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "offset-lo": {
+            "left": {
+              "1": "107/10000",
+              "offset": "-1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "productCandidate-lo": {
+            "left": {
+              "1": "11/5000",
+              "productCandidate": "-1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "smallError-hi": {
+            "left": {
+              "1": "-1/10000000000",
+              "smallError": "1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "smallError-lo": {
+            "left": {
+              "1": "-1/10000000000",
+              "smallError": "-1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "stop-hi": {
+            "left": {
+              "1": "-417/50000",
+              "stop": "1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "switchCandidate-hi": {
+            "left": {
+              "1": "-219/25000",
+              "switchCandidate": "1"
+            },
+            "op": "<=",
+            "right": 0
+          }
+        },
+        "status": "nonempty"
+      },
+      "evidence": [],
+      "expression": "The same-progression estimate for the sum stopped at the first product above X^0.474 is the outstanding assumption. Its bound by 0.00834 would suffice. The rest of the argument uses the short orthogonality, mark correction, and deletion test. The two alternative laws preserving short tests and small residues allow a check of the inference from only those properties. Neither obeys the common argument over the integers. All inputs are paper hypotheses except the checked rational implications.",
+      "matches": [],
+      "operation": "bound",
+      "quantifiers": [
+        [
+          "smallError",
+          "forall"
+        ],
+        [
+          "eligibleError",
+          "forall"
+        ],
+        [
+          "offset",
+          "forall"
+        ],
+        [
+          "stop",
+          "forall"
+        ],
+        [
+          "contrast",
+          "forall"
+        ],
+        [
+          "switchCandidate",
+          "forall"
+        ],
+        [
+          "productCandidate",
+          "forall"
+        ]
+      ],
+      "remaining": 14559,
+      "scope": "Conditional algebra over the declared real domain. The original expression is descriptive text. Bounds and counterexamples concern affine expressions over all assignments in that domain. Forward projections and sum estimates assume upper bounds. Gaps track their possible excess. Logarithms assume positive inputs and a common base greater than one. Quantifiers and source revisions are declarations. External assumptions, support and existential witnesses need separate review.",
+      "status": "checked",
+      "steps": [],
+      "trace": [],
+      "unit": "dimensionless",
+      "unresolved": []
+    }
+  },
+  "source": {
+    "id": "g41-bias-crossing-v1",
+    "version": 1
+  },
+  "source_digest": "89888fcb482ec85248f3a80e91d2fff0fc488dd783bd8ef73773eda60fc9829b",
+  "source_type": "math-estimate",
+  "status": "checked",
+  "warnings": []
+}

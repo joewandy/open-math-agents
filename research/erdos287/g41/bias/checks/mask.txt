@@ -1,0 +1,4 @@
+Scale and block arithmetic verified
+Upper bounds divided by t squared 1.0000210104 0.0000310104
+Grid 672 reproduced signed 99434978 100397933 in units of 10^-8
+Comparison law only. Upper bounds on empty groups and Theta 0.0510773000 0.0247360416

@@ -1,0 +1,69 @@
+{
+  "action": "refine",
+  "method": null,
+  "parameters": {
+    "auto": false,
+    "candidate": {
+      "g0": 1,
+      "g10": 1,
+      "g9": 1
+    },
+    "claims": [],
+    "max_nodes": 100000,
+    "max_steps": 32,
+    "options": {
+      "project": [
+        "g9",
+        "g0",
+        "g10"
+      ]
+    }
+  },
+  "result": {
+    "assumptions": {},
+    "candidate": {
+      "g0": 1,
+      "g10": 1,
+      "g9": 1
+    },
+    "claims": [],
+    "next_tools": [
+      "board",
+      "validate"
+    ],
+    "nodes": 21,
+    "outcome": "witness",
+    "reconstructed": false,
+    "summary": "A full assignment confirms the abstract candidate.",
+    "supporting_claims": [],
+    "trace": [
+      {
+        "method": "refine",
+        "nodes": 21,
+        "summary": "A full assignment confirms the abstract candidate."
+      }
+    ],
+    "validated": false,
+    "witness": {
+      "g0": 1,
+      "g1": 0,
+      "g10": 1,
+      "g2": 0,
+      "g3": 0,
+      "g4": 0,
+      "g5": 0,
+      "g6": 0,
+      "g7": 0,
+      "g8": 0,
+      "g9": 1
+    }
+  },
+  "source": {
+    "id": "g41-share-groups-v1",
+    "version": 1
+  },
+  "source_digest": "112f1699429280892924a2ace4cf34f4fce74718ee61ab367bf519e25ec756a0",
+  "source_type": "math-selection",
+  "status": "checked",
+  "warnings": []
+}

@@ -1,0 +1,46 @@
+{
+  "action": "backwards",
+  "items": [
+    {
+      "claims": [],
+      "consequence": "One of k occupied classes contains at least ceil(n/k) of the n observations.",
+      "goal": "More than three occupied groups from total assigned mass",
+      "missing_structure": "pigeonhole",
+      "path": [],
+      "prerequisites": [
+        {
+          "statement": "Every observation belongs to exactly one class.",
+          "status": "open"
+        },
+        {
+          "statement": "At least one class is occupied.",
+          "status": "open"
+        }
+      ],
+      "status": "candidate",
+      "structure": "pigeonhole",
+      "summary": "Find a forward map into pigeonhole and show how the conclusion returns.",
+      "theorem": {
+        "branch": "combinatorics",
+        "conclusion": "One of k occupied classes contains at least ceil(n/k) of the n observations.",
+        "digest": "0b9f46ad3f1fc5211b1ecfa9264a2a729e60c11a18ccd5f9617c22bae1761a65",
+        "goal": "multiplicity lower bound",
+        "hypotheses": [
+          "Every observation belongs to exactly one class.",
+          "At least one class is occupied."
+        ],
+        "id": "pigeonhole",
+        "origin": "builtin",
+        "reference": "Dirichlet box principle",
+        "status": "schema",
+        "structure": "pigeonhole",
+        "title": "Generalised pigeonhole principle",
+        "version": 1
+      },
+      "title": "Generalised pigeonhole principle"
+    }
+  ],
+  "summary": "Candidate routes only. Verify each map, hypothesis and return implication.",
+  "total": 1,
+  "warnings": []
+}

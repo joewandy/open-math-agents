@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "unit": "dimensionless",
+  "expression": "Select a prime hit, an eligible label weighted by its true conditional prime rate, or a uniform label. All partners keep their actual integer values. R is the difference between the first two expectations of the same test, and is explicitly unproved. EBminusER is the analytic bound from the untouched partner argument. The probability offset converts the contrast to the original excess with observed rate t, whose two endpoints cover both signs.",
+  "variables": [
+    {
+      "name": "R",
+      "quantifier": "forall",
+      "upper": "835/100000"
+    },
+    {
+      "name": "EBminusER",
+      "quantifier": "forall",
+      "lower": "-216/1000000",
+      "upper": "216/1000000"
+    },
+    {
+      "name": "contrast",
+      "quantifier": "forall",
+      "upper": {
+        "R": 1,
+        "EBminusER": 1
+      }
+    },
+    {
+      "name": "offset",
+      "quantifier": "forall",
+      "upper": "146/10000"
+    }
+  ],
+  "goals": [
+    {
+      "name": "contrastSufficient",
+      "left": {
+        "contrast": 1
+      },
+      "op": "<",
+      "right": "857/100000"
+    },
+    {
+      "name": "suffices3187",
+      "left": {
+        "offset": 1,
+        "contrast": "3187/1000"
+      },
+      "op": "<",
+      "right": "42/1000"
+    },
+    {
+      "name": "suffices3194",
+      "left": {
+        "offset": 1,
+        "contrast": "3194/1000"
+      },
+      "op": "<",
+      "right": "42/1000"
+    }
+  ]
+}

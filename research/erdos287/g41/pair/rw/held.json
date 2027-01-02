@@ -1,0 +1,109 @@
+{
+  "source_type": "comparison-cases",
+  "payload": {
+    "cases": [
+      {
+        "id": "mixture0",
+        "representations": {
+          "shortData": "same"
+        },
+        "features": {
+          "mixed": false,
+          "positive": false,
+          "majorityShared": false
+        },
+        "questions": {
+          "below1078": true
+        }
+      },
+      {
+        "id": "mixture25",
+        "representations": {
+          "shortData": "same"
+        },
+        "features": {
+          "mixed": true,
+          "positive": true,
+          "majorityShared": false
+        },
+        "questions": {
+          "below1078": true
+        }
+      },
+      {
+        "id": "mixture75",
+        "representations": {
+          "shortData": "same"
+        },
+        "features": {
+          "mixed": true,
+          "positive": true,
+          "majorityShared": true
+        },
+        "questions": {
+          "below1078": false
+        }
+      },
+      {
+        "id": "mixture100",
+        "representations": {
+          "shortData": "same"
+        },
+        "features": {
+          "mixed": false,
+          "positive": true,
+          "majorityShared": true
+        },
+        "questions": {
+          "below1078": false
+        }
+      }
+    ],
+    "challenge": [
+      {
+        "id": "mixture40",
+        "representations": {
+          "shortData": "same"
+        },
+        "features": {
+          "mixed": true,
+          "positive": true,
+          "majorityShared": false
+        },
+        "questions": {
+          "below1078": true
+        }
+      },
+      {
+        "id": "mixture60",
+        "representations": {
+          "shortData": "same"
+        },
+        "features": {
+          "mixed": true,
+          "positive": true,
+          "majorityShared": true
+        },
+        "questions": {
+          "below1078": false
+        }
+      }
+    ]
+  },
+  "options": {
+    "question": "below1078"
+  },
+  "expression": {
+    "op": "tuple",
+    "args": [
+      {
+        "name": "shortData",
+        "op": "representation"
+      },
+      {
+        "name": "majorityShared",
+        "op": "feature"
+      }
+    ]
+  }
+}

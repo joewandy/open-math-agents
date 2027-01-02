@@ -1,0 +1,5 @@
+upper relative second moment times 10^10 10000002666
+absolute mean error and centered second moment times 10^12 958200 9181473
+one-law expectation vs g(t), 10^-12 rounded up 1195798
+one-law cost of product approximation, 10^-12 rounded up 52792
+baseline difference, 10^-12 rounded up 2497178

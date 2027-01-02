@@ -1,0 +1,84 @@
+{
+  "action": "refine",
+  "method": null,
+  "parameters": {
+    "auto": false,
+    "candidate": {
+      "g0": 0,
+      "g1": 1,
+      "g10": 1
+    },
+    "claims": [],
+    "max_nodes": 100000,
+    "max_steps": 32,
+    "options": {
+      "project": [
+        "g10",
+        "g0",
+        "g1"
+      ]
+    }
+  },
+  "result": {
+    "assumptions": {},
+    "candidate": {
+      "g0": 0,
+      "g1": 1,
+      "g10": 1
+    },
+    "claims": [
+      {
+        "kind": "forbidden",
+        "values": {
+          "g0": 0,
+          "g1": 1,
+          "g10": 1
+        }
+      }
+    ],
+    "next_tools": [
+      "refine",
+      "board"
+    ],
+    "nodes": 148,
+    "outcome": "refined",
+    "reconstructed": false,
+    "stop": "single_step",
+    "summary": "Only spurious candidates were excluded. The question remains open.",
+    "supporting_claims": [],
+    "trace": [
+      {
+        "candidate": {
+          "g0": 0,
+          "g1": 1,
+          "g10": 1
+        },
+        "exclusion": {
+          "kind": "forbidden",
+          "values": {
+            "g0": 0,
+            "g1": 1,
+            "g10": 1
+          }
+        },
+        "method": "refine",
+        "step": 1,
+        "summary": "The original has no simultaneous completion."
+      },
+      {
+        "method": "refine",
+        "nodes": 148,
+        "summary": "Only spurious candidates were excluded. The question remains open."
+      }
+    ],
+    "validated": true
+  },
+  "source": {
+    "id": "g41b-joint-triple-v1",
+    "version": 1
+  },
+  "source_digest": "58148d8a32ecfc170a0ef9439ba1c56c0029c12074010145a97c69b5047fe2ea",
+  "source_type": "math-selection",
+  "status": "checked",
+  "warnings": []
+}

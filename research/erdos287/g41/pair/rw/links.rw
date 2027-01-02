@@ -1,0 +1,285 @@
+{
+  "action": "connect",
+  "examined": 12,
+  "items": [
+    {
+      "assumptions": [
+        "Cases remain distinct and use the same question and features."
+      ],
+      "claims": [],
+      "complexity": 3,
+      "connections": [],
+      "direction": "projection",
+      "evidence": {
+        "challenge": null,
+        "cross": null,
+        "observed": {
+          "conflicting_pairs": 0,
+          "equal_pairs": 2,
+          "examples": [],
+          "pairs": 6,
+          "population": 4
+        }
+      },
+      "expression": {
+        "args": [
+          {
+            "name": "shortData",
+            "op": "representation"
+          },
+          {
+            "name": "majorityShared",
+            "op": "feature"
+          }
+        ],
+        "op": "tuple"
+      },
+      "id": "expr-956f75b37e9df594",
+      "losses": [
+        "A conflict refutes sufficiency. Agreement on finite cases cannot establish a universal result."
+      ],
+      "mapping": "Equal expression values define classes. Compare answers inside each class.",
+      "options": {
+        "question": "below1078"
+      },
+      "scope": "Only this finite input. General applicability remains a separate obligation.",
+      "status": "finite",
+      "structure": "partition",
+      "summary": "0 conflicting pairs for below1078 across 4 cases.",
+      "title": "Partition by projected values"
+    },
+    {
+      "assumptions": [
+        "Cases remain distinct and use the same question and features."
+      ],
+      "claims": [],
+      "complexity": 4,
+      "connections": [],
+      "direction": "projection",
+      "evidence": {
+        "challenge": null,
+        "cross": null,
+        "observed": {
+          "conflicting_pairs": 0,
+          "equal_pairs": 1,
+          "examples": [],
+          "pairs": 6,
+          "population": 4
+        }
+      },
+      "expression": {
+        "args": [
+          {
+            "name": "shortData",
+            "op": "representation"
+          },
+          {
+            "name": "majorityShared",
+            "op": "feature"
+          },
+          {
+            "name": "positive",
+            "op": "feature"
+          }
+        ],
+        "op": "tuple"
+      },
+      "id": "expr-0ff34c2fbd6c53fc",
+      "losses": [
+        "A conflict refutes sufficiency. Agreement on finite cases cannot establish a universal result."
+      ],
+      "mapping": "Equal expression values define classes. Compare answers inside each class.",
+      "options": {
+        "question": "below1078"
+      },
+      "scope": "Only this finite input. General applicability remains a separate obligation.",
+      "status": "finite",
+      "structure": "partition",
+      "summary": "0 conflicting pairs for below1078 across 4 cases.",
+      "title": "Partition by projected values"
+    },
+    {
+      "assumptions": [
+        "Cases remain distinct and use the same question and features."
+      ],
+      "claims": [],
+      "complexity": 4,
+      "connections": [],
+      "direction": "projection",
+      "evidence": {
+        "challenge": null,
+        "cross": null,
+        "observed": {
+          "conflicting_pairs": 0,
+          "equal_pairs": 0,
+          "examples": [],
+          "pairs": 6,
+          "population": 4
+        }
+      },
+      "expression": {
+        "args": [
+          {
+            "name": "shortData",
+            "op": "representation"
+          },
+          {
+            "name": "majorityShared",
+            "op": "feature"
+          },
+          {
+            "name": "mixed",
+            "op": "feature"
+          }
+        ],
+        "op": "tuple"
+      },
+      "id": "expr-80cbc64f77482e4e",
+      "losses": [
+        "A conflict refutes sufficiency. Agreement on finite cases cannot establish a universal result."
+      ],
+      "mapping": "Equal expression values define classes. Compare answers inside each class.",
+      "options": {
+        "question": "below1078"
+      },
+      "scope": "Only this finite input. General applicability remains a separate obligation.",
+      "status": "finite",
+      "structure": "partition",
+      "summary": "0 conflicting pairs for below1078 across 4 cases.",
+      "title": "Partition by projected values"
+    },
+    {
+      "assumptions": [
+        "Cases remain distinct and use the same question and features."
+      ],
+      "claims": [],
+      "complexity": 5,
+      "connections": [],
+      "direction": "projection",
+      "evidence": {
+        "challenge": null,
+        "cross": null,
+        "observed": {
+          "conflicting_pairs": 0,
+          "equal_pairs": 0,
+          "examples": [],
+          "pairs": 6,
+          "population": 4
+        }
+      },
+      "expression": {
+        "args": [
+          {
+            "name": "shortData",
+            "op": "representation"
+          },
+          {
+            "name": "majorityShared",
+            "op": "feature"
+          },
+          {
+            "name": "mixed",
+            "op": "feature"
+          },
+          {
+            "name": "positive",
+            "op": "feature"
+          }
+        ],
+        "op": "tuple"
+      },
+      "id": "expr-d0835bb2718f7ca6",
+      "losses": [
+        "A conflict refutes sufficiency. Agreement on finite cases cannot establish a universal result."
+      ],
+      "mapping": "Equal expression values define classes. Compare answers inside each class.",
+      "options": {
+        "question": "below1078"
+      },
+      "scope": "Only this finite input. General applicability remains a separate obligation.",
+      "status": "finite",
+      "structure": "partition",
+      "summary": "0 conflicting pairs for below1078 across 4 cases.",
+      "title": "Partition by projected values"
+    },
+    {
+      "assumptions": [
+        "Cases remain distinct and use the same question and features."
+      ],
+      "claims": [],
+      "complexity": 1,
+      "connections": [
+        {
+          "consequence": "One of k occupied classes contains at least ceil(n/k) of the n observations.",
+          "path": [],
+          "theorem": "pigeonhole"
+        },
+        {
+          "consequence": "Conflicting answers in the same class refute sufficiency of that representation.",
+          "path": [
+            {
+              "mapping": "Preserve class membership and the population.",
+              "source": "pigeonhole",
+              "target": "partition"
+            }
+          ],
+          "theorem": "collision"
+        }
+      ],
+      "direction": "projection",
+      "evidence": {
+        "bound": 4,
+        "challenge": null,
+        "cross": null,
+        "multiplicity": 4,
+        "observed": {
+          "conflicting_pairs": 4,
+          "equal_pairs": 6,
+          "examples": [
+            {
+              "left": "mixture0",
+              "right": "mixture100"
+            }
+          ],
+          "pairs": 6,
+          "population": 4
+        },
+        "occupied": 1,
+        "witness": "mixture0"
+      },
+      "expression": {
+        "args": [
+          {
+            "name": "shortData",
+            "op": "representation"
+          }
+        ],
+        "op": "pigeonhole"
+      },
+      "id": "expr-494b5799323ee0a4",
+      "losses": [
+        "A conflict refutes sufficiency. Agreement on finite cases cannot establish a universal result."
+      ],
+      "mapping": "Place each original observation in its unique class and compare class sizes.",
+      "options": {
+        "question": "below1078"
+      },
+      "scope": "Only this finite input. General applicability remains a separate obligation.",
+      "status": "finite",
+      "structure": "pigeonhole",
+      "summary": "Some class has at least 4 of the 4 original cases.",
+      "title": "Multiplicity by counting classes"
+    }
+  ],
+  "source": {
+    "digest": "c52c8344eaf083b3ad71c177956c3aeae0b2f43dea7c00191db9894474eaf0fe",
+    "source_type": "comparison-cases"
+  },
+  "stop": "exhausted",
+  "summary": "Examined 12 definitions and returned 5 applicable views.",
+  "tested": 12,
+  "total": 12,
+  "warnings": [
+    "Fresh cases are withheld until test receives a frozen expression."
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "action": "theorems",
+  "items": [
+    {
+      "branch": "number theory",
+      "conclusion": "The gcd of the integer coefficients must divide a reachable total.",
+      "digest": "45df58d6569f237a32a823b9b2ab30b2b403af4dcf4ac66f1855a893d7e95ee5",
+      "goal": "contradiction",
+      "hypotheses": [
+        "The coefficients are integers.",
+        "Every feasible selection must reach the target exactly."
+      ],
+      "id": "divisibility",
+      "origin": "builtin",
+      "reference": "Bézout identity and closure under integer sums",
+      "status": "schema",
+      "structure": "integer-sum",
+      "title": "Common divisor obstruction",
+      "version": 2
+    },
+    {
+      "branch": "combinatorics",
+      "conclusion": "A transversal of k disjoint nonempty sets contains at least k elements.",
+      "digest": "01dd2fa9c43781bb07bd5825cf089db5bf8301b94d204d254ce8315a2277dad9",
+      "goal": "lower bound",
+      "hypotheses": [
+        "Each counted set meets the witness.",
+        "No two counted sets overlap."
+      ],
+      "id": "disjoint-sets",
+      "origin": "builtin",
+      "reference": "Transversal number versus packing number",
+      "status": "schema",
+      "structure": "hitting-set",
+      "title": "Disjoint family bound",
+      "version": 1
+    },
+    {
+      "branch": "logic",
+      "conclusion": "Conflicting answers in the same class refute sufficiency of that representation.",
+      "digest": "930477b73e93ca55e8521d32195517558f86dd9e61aa19fa0c0895c2e6ebf6db",
+      "goal": "counterexample",
+      "hypotheses": [
+        "Find two cases in the same class.",
+        "Their answers differ for the same question."
+      ],
+      "id": "collision",
+      "origin": "builtin",
+      "reference": "Definition of functional dependence",
+      "status": "schema",
+      "structure": "partition",
+      "title": "Failure of functional dependence",
+      "version": 1
+    }
+  ],
+  "summary": "Hypotheses need checking on the original problem.",
+  "total": 3,
+  "warnings": []
+}

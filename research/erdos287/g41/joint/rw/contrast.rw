@@ -1,0 +1,224 @@
+{
+  "action": "convert",
+  "method": null,
+  "parameters": {
+    "auto": false,
+    "candidate": null,
+    "claims": [],
+    "max_nodes": 100000,
+    "max_steps": 32,
+    "options": {}
+  },
+  "result": {
+    "claims": [],
+    "next_tools": [
+      "convert --method estimate-explain",
+      "board"
+    ],
+    "outcome": "conditional",
+    "reconstructed": false,
+    "summary": "The requested checks pass under the declared assumptions.",
+    "supporting_claims": [],
+    "trace": [
+      {
+        "method": "estimate-bound",
+        "summary": "The requested checks pass under the declared assumptions."
+      }
+    ],
+    "validated": false,
+    "view": {
+      "blockers": [],
+      "bounds": [
+        {
+          "certificate": {
+            "!goal": "10000/4203",
+            "leading-lo": "10000/4203",
+            "masssq-hi": "1"
+          },
+          "group": "goal",
+          "left": {
+            "leading": "-1",
+            "masssq": "4203/10000"
+          },
+          "name": "weighted",
+          "negation": {
+            "left": {
+              "leading": "1",
+              "masssq": "-4203/10000"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "op": "<",
+          "right": 0,
+          "status": "checked"
+        },
+        {
+          "certificate": {
+            "!goal": "500/71",
+            "masssq-hi": "175461/142000",
+            "same-hi": "1",
+            "second-lo": "500/71"
+          },
+          "group": "goal",
+          "left": {
+            "masssq": "175461/1000000",
+            "same": "71/500",
+            "second": "-1"
+          },
+          "name": "plain",
+          "negation": {
+            "left": {
+              "masssq": "-175461/1000000",
+              "same": "-71/500",
+              "second": "1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "op": "<",
+          "right": 0,
+          "status": "checked"
+        },
+        {
+          "certificate": {
+            "!goal": "1",
+            "tilt-hi": "1"
+          },
+          "group": "goal",
+          "left": {
+            "1": "-4203/10000",
+            "tilt": "1"
+          },
+          "name": "signedlaw",
+          "negation": {
+            "left": {
+              "1": "4203/10000",
+              "tilt": "-1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "op": "<",
+          "right": 0,
+          "status": "checked"
+        }
+      ],
+      "budgets": [],
+      "domain": {
+        "point": {
+          "leading": "35113/10000",
+          "masssq": "11947/4000",
+          "same": "1168213/250000",
+          "second": "33757/10000",
+          "tilt": "41589/200000"
+        },
+        "rows": {
+          "leading-lo": {
+            "left": {
+              "1": "25113/10000",
+              "leading": "-1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "masssq-hi": {
+            "left": {
+              "1": "-11947/2000",
+              "masssq": "1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "masssq-lo": {
+            "left": {
+              "masssq": "-1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "same-hi": {
+            "left": {
+              "1": "-1168213/125000",
+              "same": "1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "same-lo": {
+            "left": {
+              "same": "-1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "second-lo": {
+            "left": {
+              "1": "23757/10000",
+              "second": "-1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "tilt-hi": {
+            "left": {
+              "1": "-41589/100000",
+              "tilt": "1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "tilt-lo": {
+            "left": {
+              "tilt": "-1"
+            },
+            "op": "<=",
+            "right": 0
+          }
+        },
+        "status": "nonempty"
+      },
+      "evidence": [],
+      "expression": "Tests in T units for actual ordered pairs under confinement. A second row gives the unweighted difference using the earlier switching bound. The matrix, normalization and comparison estimates are separate inputs.",
+      "matches": [],
+      "operation": "bound",
+      "quantifiers": [
+        [
+          "leading",
+          "forall"
+        ],
+        [
+          "second",
+          "forall"
+        ],
+        [
+          "same",
+          "forall"
+        ],
+        [
+          "masssq",
+          "forall"
+        ],
+        [
+          "tilt",
+          "forall"
+        ]
+      ],
+      "remaining": 14853,
+      "scope": "Conditional algebra over the declared real domain. The original expression is descriptive text. Bounds and counterexamples concern affine expressions over all assignments in that domain. Forward projections and sum estimates assume upper bounds. Gaps track their possible excess. Logarithms assume positive inputs and a common base greater than one. Quantifiers and source revisions are declarations. External assumptions, support and existential witnesses need separate review.",
+      "status": "checked",
+      "steps": [],
+      "trace": [],
+      "unit": "dimensionless",
+      "unresolved": []
+    }
+  },
+  "source": {
+    "id": "g41b-joint-contrast-v1",
+    "version": 1
+  },
+  "source_digest": "b28b27088bc914f7377daee90d744c91b806a8ef8c863d58e300f6321fb2a880",
+  "source_type": "math-estimate",
+  "status": "checked",
+  "warnings": []
+}

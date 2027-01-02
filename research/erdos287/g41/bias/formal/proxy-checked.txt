@@ -1,0 +1,28 @@
+149bb25a2fb28f36895fd9438106a1c07839ddbd26a2a1d78965fd20fac4b0cb  BiasProxy.lean
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Gap287.G41.Proxy.Sample.second_bound.{u_1} {ι : Type u_1} (b : Sample ι) (mean : 0.96752 ≤ b.E b.G)
+  (gg : (b.E fun i => b.G i ^ 2) ≤ 0.24136 / 3.187 + 0.960252856562)
+  (cg : (b.E fun i => ↑(b.C i) * b.G i) ≤ 0.295208 + b.t * 1.058761175118)
+  (cc : (b.E fun i => ↑(b.C i) ^ 2) ≤ 14.475 * b.t) (mass : b.m ≤ 1.00001) (high : b.t ≤ 3.194) :
+  b.second ≤ 0.122419574317
+Gap287.G41.Proxy.Sample.from_second.{u_1} {ι : Type u_1} (b : Sample ι) (mu : b.E b.A ≤ 0.999132)
+  (pay : b.over ≤ 0.10659) (mean : 0.96752 ≤ b.E b.G) (low : 3.187 ≤ b.t) (mass : 0.99999 ≤ b.m)
+  (moment : b.second ≤ 0.122419574317) : b.theta ≤ 0.275397
+Gap287.G41.Proxy.Sample.upper.{u_1} {ι : Type u_1} (b : Sample ι) (mu : b.E b.A ≤ 0.999132) (pay : b.over ≤ 0.10659)
+  (mean : 0.96752 ≤ b.E b.G) (low : 3.187 ≤ b.t) (mass : 0.99999 ≤ b.m) (moment : b.second ≤ 0.122419574316) :
+  b.theta ≤ 0.275409
+Gap287.G41.Proxy.Sample.from_components.{u_1} {ι : Type u_1} (b : Sample ι) (mu : b.E b.A ≤ 0.999132)
+  (pay : b.over ≤ 0.10659) (mean : 0.96752 ≤ b.E b.G) (low : 3.187 ≤ b.t)
+  (gg : (b.E fun i => b.G i ^ 2) ≤ 0.24136 / 3.187 + 0.960252856562)
+  (cg : (b.E fun i => ↑(b.C i) * b.G i) ≤ 0.295208 + b.t * 1.058761175118)
+  (cc : (b.E fun i => ↑(b.C i) ^ 2) ≤ 14.475 * b.t) (mass : b.m ≤ 1.00001) : b.theta ≤ 0.275368
+'Gap287.G41.Proxy.empty_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Proxy.empty_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Proxy.majorant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Proxy.Sample.identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Proxy.Sample.deficit_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Proxy.Sample.expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Proxy.Sample.second_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Proxy.Sample.from_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Proxy.Sample.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Proxy.Sample.from_components' depends on axioms: [propext, Classical.choice, Quot.sound]

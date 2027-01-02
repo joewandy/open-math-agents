@@ -1,0 +1,11 @@
+J/H and (J+off)/H down in millionths 13054660 14156660
+distance, q, x=y, z down in millionths 0 3779598 345519 7526765
+distance, q, x=y, z down in millionths 1 2444444 1306406 6856145
+distance, q, x=y, z down in millionths 2 1222222 2267293 6100714
+distance, q, x=y, z down in millionths 3 0 3228180 5345284
+distance, q, x=y, z down in millionths 4 0 3228180 5345284
+distance, q, x=y, z down in millionths 5 0 3228180 5345284
+far multiplier, normalized contrast down in millionths 0 1262167
+far multiplier, normalized contrast down in millionths 21/25 509230
+far multiplier, normalized contrast down in millionths 1 365813
+PASS for a constructed score law only

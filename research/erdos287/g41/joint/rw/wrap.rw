@@ -1,0 +1,59 @@
+{
+  "action": "validate",
+  "method": null,
+  "parameters": {
+    "auto": false,
+    "candidate": {
+      "g0": 1,
+      "g1": 1,
+      "g10": 1
+    },
+    "claims": [],
+    "max_nodes": 100000,
+    "max_steps": 32,
+    "options": {}
+  },
+  "result": {
+    "assumptions": {},
+    "claims": [],
+    "next_tools": [
+      "refine",
+      "combine",
+      "validate"
+    ],
+    "nodes": 24,
+    "outcome": "witness",
+    "reconstructed": false,
+    "summary": "The candidate has an exact completion.",
+    "supporting_claims": [],
+    "trace": [
+      {
+        "method": "validate",
+        "nodes": 24,
+        "summary": "The candidate has an exact completion."
+      }
+    ],
+    "validated": false,
+    "witness": {
+      "g0": 1,
+      "g1": 1,
+      "g10": 1,
+      "g2": 0,
+      "g3": 0,
+      "g4": 0,
+      "g5": 0,
+      "g6": 0,
+      "g7": 0,
+      "g8": 0,
+      "g9": 0
+    }
+  },
+  "source": {
+    "id": "g41b-joint-triple-v1",
+    "version": 1
+  },
+  "source_digest": "58148d8a32ecfc170a0ef9439ba1c56c0029c12074010145a97c69b5047fe2ea",
+  "source_type": "math-selection",
+  "status": "checked",
+  "warnings": []
+}

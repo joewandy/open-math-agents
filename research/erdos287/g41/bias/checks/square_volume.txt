@@ -1,0 +1,6 @@
+one equality at leaf 72 0
+one equality internal 24 12
+two disjoint 6 6
+two equalities on cycle 12 6
+two touching 24 12
+Unit diagonal volume 3/4

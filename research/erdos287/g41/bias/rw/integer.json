@@ -1,0 +1,110 @@
+{
+  "version": 1,
+  "unit": "dimensionless",
+  "expression": "Conditional resampling laws for G41 with identical one-label marginals, small factors at the original argument and the same short marked moments. The independent law has an empty-group term bounded above by a quadratic in the conditional prime rate. The switched law has an affine lower bound. The functional is the signed mean per prime minus the sample mass plus this term. No claim that either law consists of simultaneous shifted values. The final realCorrection of at most 0.025 is expressly unproved. This replaces the pilot resample calculation, allowing for mass down to 0.9998 in the affine lower estimate.",
+  "variables": [
+    {
+      "name": "mass",
+      "quantifier": "forall",
+      "lower": "9998/10000",
+      "upper": "100001/100000"
+    },
+    {
+      "name": "mean",
+      "quantifier": "forall",
+      "lower": "999131/1000000",
+      "upper": "999132/1000000"
+    },
+    {
+      "name": "rateSecond",
+      "quantifier": "forall",
+      "lower": 0,
+      "upper": "215/100000"
+    },
+    {
+      "name": "baseEmpty",
+      "quantifier": "forall",
+      "upper": {
+        "1": "2/100000",
+        "mass": "15/1000",
+        "rateSecond": 1
+      }
+    },
+    {
+      "name": "baseTheta",
+      "quantifier": "forall",
+      "upper": {
+        "mean": 1,
+        "mass": -1,
+        "baseEmpty": 1
+      }
+    },
+    {
+      "name": "switchEmpty",
+      "quantifier": "forall",
+      "lower": {
+        "1": "-55/1000000",
+        "mass": "1107/25000"
+      }
+    },
+    {
+      "name": "switchTheta",
+      "quantifier": "forall",
+      "lower": {
+        "mean": 1,
+        "mass": -1,
+        "switchEmpty": 1
+      }
+    },
+    {
+      "name": "realCorrection",
+      "quantifier": "forall",
+      "upper": "25/1000"
+    },
+    {
+      "name": "realTheta",
+      "quantifier": "forall",
+      "upper": {
+        "baseTheta": 1,
+        "realCorrection": 1
+      }
+    }
+  ],
+  "goals": [
+    {
+      "name": "independent",
+      "left": {
+        "baseTheta": 1
+      },
+      "op": "<",
+      "right": "17/1000"
+    },
+    {
+      "name": "dependent",
+      "left": "43/1000",
+      "op": "<",
+      "right": {
+        "switchTheta": 1
+      }
+    },
+    {
+      "name": "separated",
+      "left": {
+        "1": "26/1000",
+        "baseTheta": 1
+      },
+      "op": "<",
+      "right": {
+        "switchTheta": 1
+      }
+    },
+    {
+      "name": "givenGap",
+      "left": {
+        "realTheta": 1
+      },
+      "op": "<",
+      "right": "42/1000"
+    }
+  ]
+}

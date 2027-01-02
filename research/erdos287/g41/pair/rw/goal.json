@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "unit": "dimensionless",
+  "expression": "Four separate sufficient tests. In each comparison W includes both orders at distinct labels in the same group. The absolute rates are 11 W divided by T squared. Relative rates use the squared observed composite mass instead. Evaluate each displayed implication with its own hypothetical input.",
+  "variables": [
+    {
+      "name": "oldcost",
+      "quantifier": "forall",
+      "lower": 0,
+      "upper": "642169/100000"
+    },
+    {
+      "name": "relative",
+      "quantifier": "forall",
+      "lower": 0,
+      "upper": "1078/1000"
+    },
+    {
+      "name": "relaxed",
+      "quantifier": "forall",
+      "lower": 0,
+      "upper": "1188/1000"
+    },
+    {
+      "name": "rate",
+      "quantifier": "forall",
+      "lower": 0,
+      "upper": "71/10"
+    }
+  ],
+  "goals": [
+    {
+      "name": "costToRelative",
+      "left": {
+        "oldcost": "100000000000000000000/595704379023705829329"
+      },
+      "op": "<",
+      "right": "1078/1000"
+    },
+    {
+      "name": "relativeToOldRate",
+      "left": {
+        "relative": "59734118834696697217024/10000000000000000000000"
+      },
+      "op": "<",
+      "right": "644/100"
+    },
+    {
+      "name": "newRelativeToRate",
+      "left": {
+        "relaxed": "59734118834696697217024/10000000000000000000000"
+      },
+      "op": "<",
+      "right": "71/10"
+    },
+    {
+      "name": "newMoment",
+      "left": {
+        "1": "189512/100000",
+        "rate": "123084680796421696/38591382352317300"
+      },
+      "op": "<",
+      "right": "2455198948/100000000"
+    }
+  ]
+}

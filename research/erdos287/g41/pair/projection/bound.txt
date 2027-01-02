@@ -1,0 +1,8 @@
+slope integral down, square integral up in 1e-9 886153846 2240390770
+length, positive cells, lower and upper in 1e-9 2 29 1230566709 1231382625
+length, positive cells, lower and upper in 1e-9 3 421 345688790 346184564
+integral energy down in 1e-9 2241350999
+base term down in 1e-9 22321989482
+gain per T after all allowances down in 1e-9 2240196400
+second, cost, ratio down in 1e-9 24551989482 7103726535 1189224294
+PASS on the stated transfer bounds and separation hypotheses

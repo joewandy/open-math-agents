@@ -1,0 +1,6 @@
+Singleton and pair coefficients and filled high gaps pass
+Selected mark count and maximum coefficient micro-units 168 632784
+Upper and lower triple shell bounds pass {2: 33, 1: 4, 3: 30}
+Micro-units for low-factor upper bounds 1710 936
+Micro-units for small, intercept A, intercept B 26030 10853502 8953626
+Micro-units for absolute tail and large four-factor upper bounds 409 476245

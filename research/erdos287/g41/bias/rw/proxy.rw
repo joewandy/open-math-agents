@@ -1,0 +1,313 @@
+{
+  "action": "convert",
+  "method": null,
+  "parameters": {
+    "auto": false,
+    "candidate": null,
+    "claims": [],
+    "max_nodes": 100000,
+    "max_steps": 32,
+    "options": {}
+  },
+  "result": {
+    "claims": [],
+    "next_tools": [
+      "convert --method estimate-explain",
+      "board"
+    ],
+    "outcome": "conditional",
+    "reconstructed": false,
+    "summary": "The requested checks pass under the declared assumptions.",
+    "supporting_claims": [],
+    "trace": [
+      {
+        "method": "estimate-bound",
+        "summary": "The requested checks pass under the declared assumptions."
+      }
+    ],
+    "validated": false,
+    "view": {
+      "blockers": [],
+      "bounds": [
+        {
+          "certificate": {
+            "!goal": "500000000000000/2112310239093",
+            "cc-hi": "3375000000/78233712559",
+            "cg-hi": "500000000000/78233712559",
+            "cg0-hi": "500000000000/78233712559",
+            "gg1-hi": "500000000000000/2112310239093",
+            "gg2-hi": "500000000000000/2112310239093",
+            "m-hi": "500000000000000/2112310239093",
+            "second-hi": "500000000000000/2112310239093",
+            "t-hi": "1",
+            "u-lo": "1000000000000000/2112310239093"
+          },
+          "group": "goal",
+          "left": {
+            "1": "-122419574317/1000000000000",
+            "second": "1"
+          },
+          "name": "secondBound",
+          "negation": {
+            "left": {
+              "1": "122419574317/1000000000000",
+              "second": "-1"
+            },
+            "op": "<",
+            "right": 0
+          },
+          "op": "<=",
+          "right": 0,
+          "status": "checked"
+        },
+        {
+          "certificate": {
+            "!goal": "700000000000000/2612689760907",
+            "cc-hi": "1125000000/32255429147",
+            "cg-hi": "500000000000/96766287441",
+            "cg0-hi": "500000000000/96766287441",
+            "gg1-hi": "500000000000000/2612689760907",
+            "gg2-hi": "500000000000000/2612689760907",
+            "m-hi": "211250000000000/2612689760907",
+            "mu-hi": "700000000000000/2612689760907",
+            "pay-hi": "700000000000000/2612689760907",
+            "second-hi": "500000000000000/2612689760907",
+            "t-lo": "1",
+            "theta-hi": "700000000000000/2612689760907",
+            "u-lo": "50000000000000/96766287441"
+          },
+          "group": "goal",
+          "left": {
+            "1": "-34421/125000",
+            "theta": "1"
+          },
+          "name": "fullBound",
+          "negation": {
+            "left": {
+              "1": "34421/125000",
+              "theta": "-1"
+            },
+            "op": "<",
+            "right": 0
+          },
+          "op": "<=",
+          "right": 0,
+          "status": "checked"
+        }
+      ],
+      "budgets": [],
+      "domain": {
+        "point": {
+          "cc": "3614599/80000",
+          "cg": "1673185529213979/1000000000000000",
+          "cg0": "-88099/125000",
+          "gg1": "-73641/79675",
+          "gg2": "-19873571719/500000000000",
+          "m": "1",
+          "mu": "-217/250000",
+          "pay": "-89341/100000",
+          "second": "-15717606640932081696029/3187000000000000000000",
+          "t": "6381/2000",
+          "theta": "-30495417856407081696029/4461800000000000000000",
+          "u": "12297/6250"
+        },
+        "rows": {
+          "cc-hi": {
+            "left": {
+              "cc": "1",
+              "t": "-579/40"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "cg-hi": {
+            "left": {
+              "cg": "1",
+              "cg0": "-1",
+              "t": "-529380587559/500000000000"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "cg0-hi": {
+            "left": {
+              "1": "-36901/125000",
+              "cg0": "1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "gg1-hi": {
+            "left": {
+              "1": "-6034/79675",
+              "gg1": "1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "gg2-hi": {
+            "left": {
+              "1": "-480126428281/500000000000",
+              "gg2": "1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "m-hi": {
+            "left": {
+              "1": "-100001/100000",
+              "m": "1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "m-lo": {
+            "left": {
+              "1": "99999/100000",
+              "m": "-1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "mu-hi": {
+            "left": {
+              "1": "-249783/250000",
+              "mu": "1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "pay-hi": {
+            "left": {
+              "1": "-10659/100000",
+              "pay": "1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "second-hi": {
+            "left": {
+              "cc": "-729/4000000",
+              "cg": "-27/1000",
+              "gg1": "-1",
+              "gg2": "-1",
+              "m": "-1",
+              "second": "1",
+              "t": "27/1000",
+              "u": "2"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "t-hi": {
+            "left": {
+              "1": "-1597/500",
+              "t": "1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "t-lo": {
+            "left": {
+              "1": "3187/1000",
+              "t": "-1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "theta-hi": {
+            "left": {
+              "m": "33/80",
+              "mu": "-1",
+              "pay": "-1",
+              "second": "-5/7",
+              "t": "27/4000",
+              "theta": "1",
+              "u": "1/2"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "u-lo": {
+            "left": {
+              "1": "6047/6250",
+              "u": "-1"
+            },
+            "op": "<=",
+            "right": 0
+          }
+        },
+        "status": "nonempty"
+      },
+      "evidence": [],
+      "expression": "Upper bound on all eleven groups at the same argument, using Proxy.md. The affine majorant for positive parts is X/2+5(X^2+0.35^2)/7. The component moment bounds are paper inputs, with beta sieve and single-label calculations. Use the same observed rate and mass throughout. No joint prime distribution assumption is used. This checks arithmetic and cannot establish the required 0.042 bound.",
+      "matches": [],
+      "operation": "bound",
+      "quantifiers": [
+        [
+          "mu",
+          "forall"
+        ],
+        [
+          "pay",
+          "forall"
+        ],
+        [
+          "u",
+          "forall"
+        ],
+        [
+          "m",
+          "forall"
+        ],
+        [
+          "t",
+          "forall"
+        ],
+        [
+          "gg1",
+          "forall"
+        ],
+        [
+          "gg2",
+          "forall"
+        ],
+        [
+          "cg0",
+          "forall"
+        ],
+        [
+          "cg",
+          "forall"
+        ],
+        [
+          "cc",
+          "forall"
+        ],
+        [
+          "second",
+          "forall"
+        ],
+        [
+          "theta",
+          "forall"
+        ]
+      ],
+      "remaining": 14628,
+      "scope": "Conditional algebra over the declared real domain. The original expression is descriptive text. Bounds and counterexamples concern affine expressions over all assignments in that domain. Forward projections and sum estimates assume upper bounds. Gaps track their possible excess. Logarithms assume positive inputs and a common base greater than one. Quantifiers and source revisions are declarations. External assumptions, support and existential witnesses need separate review.",
+      "status": "checked",
+      "steps": [],
+      "trace": [],
+      "unit": "dimensionless",
+      "unresolved": []
+    }
+  },
+  "source": {
+    "id": "g41-bias-proxy-v1",
+    "version": 1
+  },
+  "source_digest": "f4ee79576b24d84fb066f9e9d20634d2ebb846e7cfb655421bea756db5cc5ea4",
+  "source_type": "math-estimate",
+  "status": "checked",
+  "warnings": []
+}

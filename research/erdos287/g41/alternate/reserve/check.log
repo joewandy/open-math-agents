@@ -1,0 +1,73 @@
+pin.Q69: OK
+baa91c6cf6c6324a39d290563d2fa505d8a7df32a3e82702287581e19cef6b8c  Circle.lean
+d5c4ad64e099517eb6a59bcaf3188c150887afa79f8d4d3d8b17cd8d944e1980  Bridge.lean
+a2f0410a7a1b1b9b73f17070b0d32db7ecd6798fd3af9f00a89040fb67fde254  PairKernel.lean
+a1928c046fdd56f4cd902e563dc0daf46636db328309890d89f462107f03e105  PairSplit.lean
+c15830cb26d57728bb62f41a744fab8d95f11366b694d734fb176ecfb74dbf5a  Mark.lean
+84b7a60c98ac3e9609b2764f39c79d80aa549effb3536638435c2e781b5462a9  Modules.txt
+70eabf96fae05ea2bd5e9c25edff660bc11e296c01f61b3fef1a90f7fc96389d  ReserveAudit.lean
+56cdc01f55be0a05076d7c41c9e040a3a8f5eb203c5a6015304a3c63615fd188  ReserveChoice.lean
+2abc079cd3ce362d33c422a67ed3ad5be6a92c611440ee04fb0fd4815f0716bc  ReserveDivisors.lean
+18169c0930426a56f802a3da04ed7b05bf7d7aeda4197d3d3b058a86842bd3e4  ReserveEndpoints.lean
+224685c876fad7f78eb2d52c92688476f47bdfb6b2268a85b50469221e00bae0  ReserveGroups.lean
+1c3125b518a452d28925f7c8b0b0195fc3c2a7bcddacda5ad136fb9e36854635  ReserveLoss.lean
+96a9c36da7d767d1717c11cd47e3bf17c1c19c904164b352af8ffcb3e9b52e2c  ReserveQuadratic.lean
+sandbox nonroot=1000 net=lo caps=0 nnp=1 readonly-root=yes
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+Checking ReserveDivisors
+'Gap287.G41.Reservation.divisor_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ReserveEndpoints
+'Gap287.G41.Reservation.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Reservation.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ReserveQuadratic
+'Gap287.G41.Reservation.conductorRadical' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ReserveChoice
+'Gap287.G41.Reservation.choosePrime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Reservation.filter_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Reservation.toEndpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Circle
+'Gap287.G41.Moment.Arc.separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Moment.Arc.cost_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Moment.Arc.dual_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Moment.Arc.dual_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Moment.Arc.pay_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking PairKernel
+'Gap287.G41.Pairs.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Pairs.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ReserveLoss
+'Gap287.G41.Reservation.perturb' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Bridge
+'Gap287.G41.Grouped.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Grouped.actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Grouped.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Grouped.assigned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Grouped.sustainable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Grouped.h2' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking PairSplit
+'Gap287.G41.Pairs.partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Pairs.combine' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ReserveGroups
+'Gap287.G41.Reservation.conditionalGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Reservation.conditionalH2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Reservation.correction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Reservation.exceptionalCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Reservation.scoreIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Reservation.construct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Reservation.ticket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Reservation.gapFromGroups' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Reservation.h2FromGroups' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Mark
+'Gap287.G41.MarkedPairs.growth3' depends on axioms: [propext, Quot.sound]
+'Gap287.G41.MarkedPairs.decay' depends on axioms: [propext, Quot.sound]
+'Gap287.G41.MarkedPairs.point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.MarkedPairs.block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.MarkedPairs.series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.MarkedPairs.ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.MarkedPairs.remaining' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.MarkedPairs.incidences' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.MarkedPairs.affordable' depends on axioms: [propext, Classical.choice, Quot.sound]
+Imported 4629 modules, no Erdos287 or G41Loaded
+Required [Gap287.G41.Reservation.conductorRadical, Gap287.G41.Reservation.largeFactor, Gap287.G41.Reservation.filter_mean, Gap287.G41.Reservation.single, Gap287.G41.Reservation.weighted, Gap287.G41.Reservation.mean, Gap287.G41.Reservation.divisor_moment, Gap287.G41.BV.unit, Gap287.G41.Endpoint.powers, Gap287.G41.Marked.transfer, Gap287.G41.Scalars.single, Gap287.G41.Pairs.distinct, Gap287.G41.Pairs.partition, Gap287.G41.Pairs.combine, Gap287.G41.Grouped.budget, Gap287.G41.Moment.Arc.separated, Gap287.G41.Progression.harmonics]
+Rejected [Gap287.G41.Loaded.single, Gap287.G41.PrimeReturn.single, Gap287.G41.BV.Input, Gap287.G41.Endpoint.Input, Gap287.KimSarnak, Gap287.G41.ClassicalTransfer.physical_power, Gap287.Signed.complete_classical, Gap287.G41.Moment.Pairs, sorryAx]
+Passed Gap287.G41.Reservation.conditionalGap, 45673 constants, axioms [Classical.choice, Quot.sound, propext]
+Passed Gap287.G41.Reservation.conditionalH2, 45784 constants, axioms [Classical.choice, Quot.sound, propext]

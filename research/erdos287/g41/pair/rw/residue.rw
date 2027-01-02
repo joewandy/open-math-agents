@@ -1,0 +1,84 @@
+{
+  "action": "refine",
+  "method": null,
+  "parameters": {
+    "auto": false,
+    "candidate": {
+      "prime": 0,
+      "rest": 0,
+      "shift": 1
+    },
+    "claims": [],
+    "max_nodes": 100000,
+    "max_steps": 32,
+    "options": {
+      "project": [
+        "prime",
+        "rest",
+        "shift"
+      ]
+    }
+  },
+  "result": {
+    "assumptions": {},
+    "candidate": {
+      "prime": 0,
+      "rest": 0,
+      "shift": 1
+    },
+    "claims": [
+      {
+        "kind": "forbidden",
+        "values": {
+          "prime": 0,
+          "rest": 0,
+          "shift": 1
+        }
+      }
+    ],
+    "next_tools": [
+      "refine",
+      "board"
+    ],
+    "nodes": 20,
+    "outcome": "refined",
+    "reconstructed": false,
+    "stop": "single_step",
+    "summary": "Only spurious candidates were excluded. The question remains open.",
+    "supporting_claims": [],
+    "trace": [
+      {
+        "candidate": {
+          "prime": 0,
+          "rest": 0,
+          "shift": 1
+        },
+        "exclusion": {
+          "kind": "forbidden",
+          "values": {
+            "prime": 0,
+            "rest": 0,
+            "shift": 1
+          }
+        },
+        "method": "refine",
+        "step": 1,
+        "summary": "No allowed row remains in relation 1."
+      },
+      {
+        "method": "refine",
+        "nodes": 20,
+        "summary": "Only spurious candidates were excluded. The question remains open."
+      }
+    ],
+    "validated": true
+  },
+  "source": {
+    "id": "g41-pair-residue-v1",
+    "version": 1
+  },
+  "source_digest": "d26938805e0bee6fb3d652aa1c23e8d44171eb643aaa690906ba043a3dfa372d",
+  "source_type": "math-selection",
+  "status": "checked",
+  "warnings": []
+}

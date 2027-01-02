@@ -1,0 +1,226 @@
+{
+  "action": "convert",
+  "method": null,
+  "parameters": {
+    "auto": false,
+    "candidate": null,
+    "claims": [],
+    "max_nodes": 100000,
+    "max_steps": 32,
+    "options": {}
+  },
+  "result": {
+    "claims": [],
+    "next_tools": [
+      "convert --method estimate-bound",
+      "board"
+    ],
+    "outcome": "mismatch",
+    "reconstructed": false,
+    "summary": "The stated application or bound fails at least one check.",
+    "supporting_claims": [],
+    "trace": [
+      {
+        "method": "estimate-explain",
+        "summary": "The stated application or bound fails at least one check."
+      }
+    ],
+    "validated": false,
+    "view": {
+      "blockers": [
+        "realIfAssumed3187",
+        "realIfAssumed3194"
+      ],
+      "bounds": [
+        {
+          "counterexample": {
+            "contrast": "65501/254960",
+            "eligibleError": "0",
+            "offset": "253/20000",
+            "productCandidate": "5011/5000",
+            "smallError": "0",
+            "stop": "64327/127480",
+            "switchCandidate": "-24781/25000"
+          },
+          "group": "goal",
+          "left": {
+            "1": "-21/500",
+            "contrast": "3187/1000",
+            "offset": "1"
+          },
+          "name": "realIfAssumed3187",
+          "op": "<",
+          "right": 0,
+          "status": "mismatch"
+        },
+        {
+          "counterexample": {
+            "contrast": "65641/255520",
+            "eligibleError": "0",
+            "offset": "253/20000",
+            "productCandidate": "5011/5000",
+            "smallError": "0",
+            "stop": "64467/127760",
+            "switchCandidate": "-24781/25000"
+          },
+          "group": "goal",
+          "left": {
+            "1": "-21/500",
+            "contrast": "1597/500",
+            "offset": "1"
+          },
+          "name": "realIfAssumed3194",
+          "op": "<",
+          "right": 0,
+          "status": "mismatch"
+        }
+      ],
+      "budgets": [],
+      "domain": {
+        "point": {
+          "contrast": "-1",
+          "eligibleError": "0",
+          "offset": "253/20000",
+          "productCandidate": "5011/5000",
+          "smallError": "0",
+          "stop": "0",
+          "switchCandidate": "-24781/25000"
+        },
+        "rows": {
+          "contrast-hi": {
+            "left": {
+              "contrast": "1",
+              "eligibleError": "-1",
+              "smallError": "-1",
+              "stop": "-1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "eligibleError-hi": {
+            "left": {
+              "1": "-27/125000",
+              "eligibleError": "1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "eligibleError-lo": {
+            "left": {
+              "1": "-27/125000",
+              "eligibleError": "-1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "offset-hi": {
+            "left": {
+              "1": "-73/5000",
+              "offset": "1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "offset-lo": {
+            "left": {
+              "1": "107/10000",
+              "offset": "-1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "productCandidate-lo": {
+            "left": {
+              "1": "11/5000",
+              "productCandidate": "-1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "smallError-hi": {
+            "left": {
+              "1": "-1/10000000000",
+              "smallError": "1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "smallError-lo": {
+            "left": {
+              "1": "-1/10000000000",
+              "smallError": "-1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "stop-hi": {
+            "left": {
+              "1": "-1",
+              "stop": "1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "switchCandidate-hi": {
+            "left": {
+              "1": "-219/25000",
+              "switchCandidate": "1"
+            },
+            "op": "<=",
+            "right": 0
+          }
+        },
+        "status": "nonempty"
+      },
+      "evidence": [],
+      "expression": "Diagnostic only. Relax the open stopped-sum upper bound to one. This is an abstract arithmetic relaxation. No value or law here is certified as realized by the common integer argument.",
+      "matches": [],
+      "operation": "explain",
+      "quantifiers": [
+        [
+          "smallError",
+          "forall"
+        ],
+        [
+          "eligibleError",
+          "forall"
+        ],
+        [
+          "offset",
+          "forall"
+        ],
+        [
+          "stop",
+          "forall"
+        ],
+        [
+          "contrast",
+          "forall"
+        ],
+        [
+          "switchCandidate",
+          "forall"
+        ],
+        [
+          "productCandidate",
+          "forall"
+        ]
+      ],
+      "remaining": 14815,
+      "scope": "Conditional algebra over the declared real domain. The original expression is descriptive text. Bounds and counterexamples concern affine expressions over all assignments in that domain. Forward projections and sum estimates assume upper bounds. Gaps track their possible excess. Logarithms assume positive inputs and a common base greater than one. Quantifiers and source revisions are declarations. External assumptions, support and existential witnesses need separate review.",
+      "status": "mismatch",
+      "steps": [],
+      "trace": [],
+      "unit": "dimensionless",
+      "unresolved": []
+    }
+  },
+  "source": {
+    "id": "g41-bias-unpriced-v1",
+    "version": 1
+  },
+  "source_digest": "6bfafc2543b9f2bb2bdf380af0100347bfb4b325220e1dc9544bf14a98e15fc9",
+  "source_type": "math-estimate",
+  "status": "checked",
+  "warnings": []
+}

@@ -1,0 +1,19 @@
+support 243/250 min 4 roots 1 relative sieve error in 1e-12 units, up 1
+support 243/250 min 4 roots 2 relative sieve error in 1e-12 units, up 1
+support 243/250 min 4 roots 3 relative sieve error in 1e-12 units, up 3
+support 243/250 min 4 roots 4 relative sieve error in 1e-12 units, up 83454
+early in 1e-12 units, up 1344973934
+long labels, degree 24 cut 4 upper in 1e-12 prime units 965985543
+long labels, degree 24 cut 5 upper in 1e-12 prime units 118964121
+long labels, degree 24 cut 6 upper in 1e-12 prime units 10661445
+long labels, degree 32 cut 4 upper in 1e-12 prime units 965985543
+long labels, degree 32 cut 5 upper in 1e-12 prime units 118964121
+long labels, degree 32 cut 6 upper in 1e-12 prime units 10661445
+support 473/1000 min 4 roots 1 relative sieve error in 1e-12 units, up 715
+support 473/1000 min 4 roots 2 relative sieve error in 1e-12 units, up 118963018
+support 473/1000 min 5 roots 1 relative sieve error in 1e-12 units, up 584344
+support 473/1000 min 5 roots 2 relative sieve error in 1e-12 units, up 10382704695
+support 473/1000 min 6 roots 1 relative sieve error in 1e-12 units, up 31992760
+support 473/1000 min 6 roots 2 relative sieve error in 1e-12 units, up 115403716627
+long bound including cap cost in 1e-12 units, up 991572459
+The remaining 2 through 8 factor estimate is an open input.

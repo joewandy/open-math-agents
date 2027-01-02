@@ -1,0 +1,73 @@
+{
+  "action": "test",
+  "examined": 1,
+  "items": [
+    {
+      "assumptions": [
+        "Cases remain distinct and use the same question and features."
+      ],
+      "claims": [],
+      "complexity": 3,
+      "connections": [],
+      "direction": "projection",
+      "evidence": {
+        "challenge": {
+          "conflicting_pairs": 0,
+          "equal_pairs": 0,
+          "examples": [],
+          "pairs": 1,
+          "population": 2
+        },
+        "cross": {
+          "conflicting_pairs": 0,
+          "equal_pairs": 4,
+          "examples": [],
+          "pairs": 8,
+          "population": 6
+        },
+        "observed": {
+          "conflicting_pairs": 0,
+          "equal_pairs": 2,
+          "examples": [],
+          "pairs": 6,
+          "population": 4
+        }
+      },
+      "expression": {
+        "args": [
+          {
+            "name": "shortData",
+            "op": "representation"
+          },
+          {
+            "name": "majorityShared",
+            "op": "feature"
+          }
+        ],
+        "op": "tuple"
+      },
+      "id": "expr-956f75b37e9df594",
+      "losses": [
+        "A conflict refutes sufficiency. Agreement on finite cases cannot establish a universal result."
+      ],
+      "mapping": "Equal expression values define classes. Compare answers inside each class.",
+      "options": {
+        "question": "below1078"
+      },
+      "scope": "Only this finite input. General applicability remains a separate obligation.",
+      "status": "finite",
+      "structure": "partition",
+      "summary": "0 conflicting pairs for below1078 across 6 cases.",
+      "title": "Partition by projected values"
+    }
+  ],
+  "source": {
+    "digest": "c52c8344eaf083b3ad71c177956c3aeae0b2f43dea7c00191db9894474eaf0fe",
+    "source_type": "comparison-cases"
+  },
+  "stop": "exhausted",
+  "summary": "Examined 1 definitions and returned 1 applicable views.",
+  "tested": 1,
+  "total": 1,
+  "warnings": []
+}

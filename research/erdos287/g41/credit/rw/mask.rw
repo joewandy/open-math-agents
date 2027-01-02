@@ -1,0 +1,79 @@
+{
+  "action": "validate",
+  "method": null,
+  "parameters": {
+    "auto": false,
+    "candidate": null,
+    "claims": [
+      {
+        "bound": 3,
+        "kind": "cardinality",
+        "op": "le",
+        "variables": [
+          "g0",
+          "g1",
+          "g2",
+          "g3",
+          "g4",
+          "g5",
+          "g6",
+          "g7",
+          "g8",
+          "g9",
+          "g10"
+        ]
+      }
+    ],
+    "max_nodes": 100000,
+    "max_steps": 32,
+    "options": {}
+  },
+  "result": {
+    "assumptions": {},
+    "claims": [
+      {
+        "bound": 3,
+        "kind": "cardinality",
+        "op": "le",
+        "variables": [
+          "g0",
+          "g1",
+          "g2",
+          "g3",
+          "g4",
+          "g5",
+          "g6",
+          "g7",
+          "g8",
+          "g9",
+          "g10"
+        ]
+      }
+    ],
+    "next_tools": [
+      "combine",
+      "validate"
+    ],
+    "nodes": 301,
+    "outcome": "proved",
+    "reconstructed": false,
+    "summary": "Every proposed deduction holds on the original.",
+    "supporting_claims": [],
+    "trace": [
+      {
+        "method": "validate",
+        "nodes": 301,
+        "summary": "Every proposed deduction holds on the original."
+      }
+    ],
+    "validated": true
+  },
+  "source": {
+    "id": "g41-share-groups-v1",
+    "version": 1
+  },
+  "source_digest": "112f1699429280892924a2ace4cf34f4fce74718ee61ab367bf519e25ec756a0",
+  "source_type": "math-selection",
+  "status": "checked",
+  "warnings": []
+}

@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "unit": "dimensionless",
+  "expression": "Use H = observed total prime mass > 0, m = sample mass. Common progression, all ordered within-group pairs. J + S < H (base + edge + tail + B), S the nonnegative composite slack. For each test independently, net is B - S/H, additionally subtract D11/H in the first two only. 132 O = 23 H - J + D11. The third test assumes the projection moments. Bounds for the three net quantities are proposed, not established.",
+  "variables": [
+    {
+      "name": "base",
+      "quantifier": "forall",
+      "upper": "8954/1000"
+    },
+    {
+      "name": "edge",
+      "quantifier": "forall",
+      "upper": "477/1000"
+    },
+    {
+      "name": "tail",
+      "quantifier": "forall",
+      "upper": "41/100000"
+    },
+    {
+      "name": "massOverH",
+      "quantifier": "forall",
+      "lower": 0,
+      "upper": "100001/3499965"
+    },
+    {
+      "name": "directNet",
+      "quantifier": "forall",
+      "upper": "225/100"
+    },
+    {
+      "name": "payNet",
+      "quantifier": "forall",
+      "upper": "221/100"
+    },
+    {
+      "name": "projectNet",
+      "quantifier": "forall",
+      "upper": "238/100"
+    }
+  ],
+  "goals": [
+    {
+      "name": "surplus",
+      "left": {
+        "base": 1,
+        "edge": 1,
+        "tail": 1,
+        "directNet": 1,
+        "massOverH": 396
+      },
+      "op": "<",
+      "right": 23
+    },
+    {
+      "name": "payment",
+      "left": {
+        "base": 1,
+        "edge": 1,
+        "tail": 1,
+        "payNet": 1
+      },
+      "op": "<",
+      "right": "11648/1000"
+    },
+    {
+      "name": "projection",
+      "left": {
+        "base": 1,
+        "edge": 1,
+        "tail": 1,
+        "projectNet": 1
+      },
+      "op": "<",
+      "right": "1182/100"
+    }
+  ]
+}

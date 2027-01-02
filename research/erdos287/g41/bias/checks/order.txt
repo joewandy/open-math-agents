@@ -1,0 +1,8 @@
+three-label lower intercept, units 10^-9 rounded down 52771562
+three-label example lower, units 10^-9 rounded down 50710657
+four-label replacement error, units 10^-9 rounded up 1007
+order 1 coefficient absolute upper in 10^-9 42175712
+order 2 coefficient absolute upper in 10^-9 40414836
+order 3 coefficient absolute upper in 10^-9 3295009
+order 4 coefficient absolute upper in 10^-9 3536616
+four-label conditional upper, units 10^-9 rounded up 41846742

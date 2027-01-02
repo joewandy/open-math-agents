@@ -1,5 +1,9 @@
 # Progress and verification record
 
+## 1 January 2027 · G41b is paused
+
+[The alternative upper argument](g41/G41b.md) has a [conditional Lean reduction](g41/joint/formal/README.md). Its proposed lower bounds require a further estimate on the actual integers. It leaves both [original endpoints](original/README.md) unchanged.
+
 ## 1 January 2027 · The two ends of the interval
 
 The [G41 snapshot](original/README.md) includes a kernel replay of 38 upper targets and a separate replay of 3,850 prime-power witness rows. The [joint replay](original/replay/README.md) then checked all 33 named targets with their dependencies in one Lean 4.35.0 environment. The [complete log](original/evidence/joint.log) and [driver](original/replay/join-repaired.sh) are included. The [remaining interval](original/g41/formal/analytic/G41Joint.lean) retains the original subset and full-interval mass conditions of Sloan’s H2. The external library used here places this result outside the standard Left to Solve submission format.

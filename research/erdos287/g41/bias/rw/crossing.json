@@ -1,0 +1,113 @@
+{
+  "version": 1,
+  "unit": "dimensionless",
+  "expression": "The same-progression estimate for the sum stopped at the first product above X^0.474 is the outstanding assumption. Its bound by 0.00834 would suffice. The rest of the argument uses the short orthogonality, mark correction, and deletion test. The two alternative laws preserving short tests and small residues allow a check of the inference from only those properties. Neither obeys the common argument over the integers. All inputs are paper hypotheses except the checked rational implications.",
+  "variables": [
+    {
+      "name": "smallError",
+      "quantifier": "forall",
+      "lower": "-1/10000000000",
+      "upper": "1/10000000000"
+    },
+    {
+      "name": "eligibleError",
+      "quantifier": "forall",
+      "lower": "-216/1000000",
+      "upper": "216/1000000"
+    },
+    {
+      "name": "offset",
+      "quantifier": "forall",
+      "lower": "107/10000",
+      "upper": "146/10000"
+    },
+    {
+      "name": "stop",
+      "quantifier": "forall",
+      "upper": "834/100000"
+    },
+    {
+      "name": "contrast",
+      "quantifier": "forall",
+      "upper": {
+        "stop": 1,
+        "smallError": 1,
+        "eligibleError": 1
+      }
+    },
+    {
+      "name": "switchCandidate",
+      "quantifier": "forall",
+      "upper": "876/100000"
+    },
+    {
+      "name": "productCandidate",
+      "quantifier": "forall",
+      "lower": "22/10000"
+    }
+  ],
+  "goals": [
+    {
+      "name": "realIfAssumed3187",
+      "left": {
+        "offset": 1,
+        "contrast": "3187/1000"
+      },
+      "op": "<",
+      "right": "42/1000"
+    },
+    {
+      "name": "switchedExclusion3187",
+      "left": {
+        "offset": 1,
+        "smallError": "3187/1000",
+        "eligibleError": "3187/1000",
+        "switchCandidate": "3187/1000"
+      },
+      "op": "<",
+      "right": "433/10000"
+    },
+    {
+      "name": "productExclusion3187",
+      "left": "17/1000",
+      "op": "<",
+      "right": {
+        "offset": 1,
+        "smallError": "3187/1000",
+        "eligibleError": "3187/1000",
+        "productCandidate": "3187/1000"
+      }
+    },
+    {
+      "name": "realIfAssumed3194",
+      "left": {
+        "offset": 1,
+        "contrast": "3194/1000"
+      },
+      "op": "<",
+      "right": "42/1000"
+    },
+    {
+      "name": "switchedExclusion3194",
+      "left": {
+        "offset": 1,
+        "smallError": "3194/1000",
+        "eligibleError": "3194/1000",
+        "switchCandidate": "3194/1000"
+      },
+      "op": "<",
+      "right": "433/10000"
+    },
+    {
+      "name": "productExclusion3194",
+      "left": "17/1000",
+      "op": "<",
+      "right": {
+        "offset": 1,
+        "smallError": "3194/1000",
+        "eligibleError": "3194/1000",
+        "productCandidate": "3194/1000"
+      }
+    }
+  ]
+}

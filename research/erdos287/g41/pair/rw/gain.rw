@@ -1,0 +1,284 @@
+{
+  "action": "convert",
+  "method": null,
+  "parameters": {
+    "auto": false,
+    "candidate": null,
+    "claims": [],
+    "max_nodes": 100000,
+    "max_steps": 32,
+    "options": {}
+  },
+  "result": {
+    "claims": [],
+    "next_tools": [
+      "convert --method estimate-explain",
+      "board"
+    ],
+    "outcome": "conditional",
+    "reconstructed": false,
+    "summary": "The requested checks pass under the declared assumptions.",
+    "supporting_claims": [],
+    "trace": [
+      {
+        "method": "estimate-bound",
+        "summary": "The requested checks pass under the declared assumptions."
+      }
+    ],
+    "validated": false,
+    "view": {
+      "blockers": [],
+      "bounds": [
+        {
+          "certificate": {
+            "!goal": "1",
+            "co-lo": "2",
+            "ht-hi": "223/100",
+            "norm-hi": "1",
+            "offset-hi": "509/25",
+            "pr-lo": "3/2"
+          },
+          "group": "goal",
+          "left": {
+            "co": "-2",
+            "ht": "223/100",
+            "norm": "1",
+            "offset": "509/25",
+            "pr": "-3/2"
+          },
+          "name": "extra",
+          "negation": {
+            "left": {
+              "co": "2",
+              "ht": "-223/100",
+              "norm": "-1",
+              "offset": "-509/25",
+              "pr": "3/2"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "op": "<",
+          "right": 0,
+          "status": "checked"
+        },
+        {
+          "certificate": {
+            "!goal": "2500/2849891",
+            "combined-hi": "3750/2849891",
+            "gain-lo": "2500/2849891",
+            "j-lo": "9375/11399564",
+            "mass-lo": "100/5599",
+            "mh-hi": "1"
+          },
+          "group": "goal",
+          "left": {
+            "1": "232049737/25000000",
+            "combined": "3/2",
+            "gain": "-1",
+            "j": "-15/16",
+            "mass": "-509/25",
+            "mh": "2849891/2500"
+          },
+          "name": "square",
+          "negation": {
+            "left": {
+              "1": "-232049737/25000000",
+              "combined": "-3/2",
+              "gain": "1",
+              "j": "15/16",
+              "mass": "509/25",
+              "mh": "-2849891/2500"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "op": "<",
+          "right": 0,
+          "status": "checked"
+        }
+      ],
+      "budgets": [],
+      "domain": {
+        "point": {
+          "co": "322/125",
+          "combined": "658627/50000",
+          "gain": "323/100",
+          "ht": "1",
+          "j": "200807/15625",
+          "mass": "344073/100000",
+          "mh": "500005000000/35083074865743",
+          "norm": "11203/10000",
+          "offset": "-99999/100000",
+          "pr": "943/500"
+        },
+        "rows": {
+          "co-lo": {
+            "left": {
+              "1": "197/125",
+              "co": "-1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "combined-hi": {
+            "left": {
+              "1": "-708627/50000",
+              "combined": "1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "gain-lo": {
+            "left": {
+              "1": "223/100",
+              "gain": "-1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "ht-hi": {
+            "left": {
+              "1": "-100001/100000",
+              "ht": "1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "ht-lo": {
+            "left": {
+              "1": "99999/100000",
+              "ht": "-1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "j-lo": {
+            "left": {
+              "1": "185182/15625",
+              "j": "-1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "mass-lo": {
+            "left": {
+              "1": "244073/100000",
+              "mass": "-1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "mh-hi": {
+            "left": {
+              "1": "-1000010000000/35083074865743",
+              "mh": "1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "mh-lo": {
+            "left": {
+              "mh": "-1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "norm-hi": {
+            "left": {
+              "1": "-11203/5000",
+              "norm": "1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "norm-lo": {
+            "left": {
+              "norm": "-1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "offset-hi": {
+            "left": {
+              "1": "-1/100000",
+              "offset": "1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "pr-lo": {
+            "left": {
+              "1": "443/500",
+              "pr": "-1"
+            },
+            "op": "<=",
+            "right": 0
+          }
+        },
+        "status": "nonempty"
+      },
+      "evidence": [],
+      "expression": "Conditional contradiction for the two and three factor score. First check the four mixed moments per T. Then use the gain per H and the previously proved conditional bounds under failure of separation to check the composite square lower limit.",
+      "matches": [],
+      "operation": "bound",
+      "quantifiers": [
+        [
+          "pr",
+          "forall"
+        ],
+        [
+          "co",
+          "forall"
+        ],
+        [
+          "offset",
+          "forall"
+        ],
+        [
+          "norm",
+          "forall"
+        ],
+        [
+          "ht",
+          "forall"
+        ],
+        [
+          "j",
+          "forall"
+        ],
+        [
+          "combined",
+          "forall"
+        ],
+        [
+          "mh",
+          "forall"
+        ],
+        [
+          "mass",
+          "forall"
+        ],
+        [
+          "gain",
+          "forall"
+        ]
+      ],
+      "remaining": 14699,
+      "scope": "Conditional algebra over the declared real domain. The original expression is descriptive text. Bounds and counterexamples concern affine expressions over all assignments in that domain. Forward projections and sum estimates assume upper bounds. Gaps track their possible excess. Logarithms assume positive inputs and a common base greater than one. Quantifiers and source revisions are declarations. External assumptions, support and existential witnesses need separate review.",
+      "status": "checked",
+      "steps": [],
+      "trace": [],
+      "unit": "dimensionless",
+      "unresolved": []
+    }
+  },
+  "source": {
+    "id": "g41-pair-gain-v1",
+    "version": 1
+  },
+  "source_digest": "250df89c0d1ef4c6246180a3ab117a4dbc36aecd48302362d1454d494106856d",
+  "source_type": "math-estimate",
+  "status": "checked",
+  "warnings": []
+}

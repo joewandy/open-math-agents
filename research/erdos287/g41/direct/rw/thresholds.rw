@@ -1,0 +1,261 @@
+{
+  "action": "convert",
+  "method": null,
+  "parameters": {
+    "auto": false,
+    "candidate": null,
+    "claims": [],
+    "max_nodes": 100000,
+    "max_steps": 32,
+    "options": {}
+  },
+  "result": {
+    "claims": [],
+    "next_tools": [
+      "convert --method estimate-explain",
+      "board"
+    ],
+    "outcome": "conditional",
+    "reconstructed": false,
+    "summary": "The requested checks pass under the declared assumptions.",
+    "supporting_claims": [],
+    "trace": [
+      {
+        "method": "estimate-bound",
+        "summary": "The requested checks pass under the declared assumptions."
+      }
+    ],
+    "validated": false,
+    "view": {
+      "blockers": [],
+      "bounds": [
+        {
+          "certificate": {
+            "!goal": "1/396",
+            "base-hi": "1/396",
+            "directNet-hi": "1/396",
+            "edge-hi": "1/396",
+            "massOverH-hi": "1",
+            "tail-hi": "1/396"
+          },
+          "group": "goal",
+          "left": {
+            "1": "-23",
+            "base": "1",
+            "directNet": "1",
+            "edge": "1",
+            "massOverH": "396",
+            "tail": "1"
+          },
+          "name": "surplus",
+          "negation": {
+            "left": {
+              "1": "23",
+              "base": "-1",
+              "directNet": "-1",
+              "edge": "-1",
+              "massOverH": "-396",
+              "tail": "-1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "op": "<",
+          "right": 0,
+          "status": "checked"
+        },
+        {
+          "certificate": {
+            "!goal": "1",
+            "base-hi": "1",
+            "edge-hi": "1",
+            "payNet-hi": "1",
+            "tail-hi": "1"
+          },
+          "group": "goal",
+          "left": {
+            "1": "-1456/125",
+            "base": "1",
+            "edge": "1",
+            "payNet": "1",
+            "tail": "1"
+          },
+          "name": "payment",
+          "negation": {
+            "left": {
+              "1": "1456/125",
+              "base": "-1",
+              "edge": "-1",
+              "payNet": "-1",
+              "tail": "-1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "op": "<",
+          "right": 0,
+          "status": "checked"
+        },
+        {
+          "certificate": {
+            "!goal": "1",
+            "base-hi": "1",
+            "edge-hi": "1",
+            "projectNet-hi": "1",
+            "tail-hi": "1"
+          },
+          "group": "goal",
+          "left": {
+            "1": "-591/50",
+            "base": "1",
+            "edge": "1",
+            "projectNet": "1",
+            "tail": "1"
+          },
+          "name": "projection",
+          "negation": {
+            "left": {
+              "1": "591/50",
+              "base": "-1",
+              "edge": "-1",
+              "projectNet": "-1",
+              "tail": "-1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "op": "<",
+          "right": 0,
+          "status": "checked"
+        }
+      ],
+      "budgets": [],
+      "domain": {
+        "point": {
+          "base": "3977/500",
+          "directNet": "5/4",
+          "edge": "-523/1000",
+          "massOverH": "100001/6999930",
+          "payNet": "121/100",
+          "projectNet": "69/50",
+          "tail": "-99959/100000"
+        },
+        "rows": {
+          "base-hi": {
+            "left": {
+              "1": "-4477/500",
+              "base": "1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "directNet-hi": {
+            "left": {
+              "1": "-9/4",
+              "directNet": "1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "edge-hi": {
+            "left": {
+              "1": "-477/1000",
+              "edge": "1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "massOverH-hi": {
+            "left": {
+              "1": "-100001/3499965",
+              "massOverH": "1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "massOverH-lo": {
+            "left": {
+              "massOverH": "-1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "payNet-hi": {
+            "left": {
+              "1": "-221/100",
+              "payNet": "1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "projectNet-hi": {
+            "left": {
+              "1": "-119/50",
+              "projectNet": "1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "tail-hi": {
+            "left": {
+              "1": "-41/100000",
+              "tail": "1"
+            },
+            "op": "<=",
+            "right": 0
+          }
+        },
+        "status": "nonempty"
+      },
+      "evidence": [],
+      "expression": "Use H = observed total prime mass > 0, m = sample mass. Common progression, all ordered within-group pairs. J + S < H (base + edge + tail + B), S the nonnegative composite slack. For each test independently, net is B - S/H, additionally subtract D11/H in the first two only. 132 O = 23 H - J + D11. The third test assumes the projection moments. Bounds for the three net quantities are proposed, not established.",
+      "matches": [],
+      "operation": "bound",
+      "quantifiers": [
+        [
+          "base",
+          "forall"
+        ],
+        [
+          "edge",
+          "forall"
+        ],
+        [
+          "tail",
+          "forall"
+        ],
+        [
+          "massOverH",
+          "forall"
+        ],
+        [
+          "directNet",
+          "forall"
+        ],
+        [
+          "payNet",
+          "forall"
+        ],
+        [
+          "projectNet",
+          "forall"
+        ]
+      ],
+      "remaining": 14805,
+      "scope": "Conditional algebra over the declared real domain. The original expression is descriptive text. Bounds and counterexamples concern affine expressions over all assignments in that domain. Forward projections and sum estimates assume upper bounds. Gaps track their possible excess. Logarithms assume positive inputs and a common base greater than one. Quantifiers and source revisions are declarations. External assumptions, support and existential witnesses need separate review.",
+      "status": "checked",
+      "steps": [],
+      "trace": [],
+      "unit": "dimensionless",
+      "unresolved": []
+    }
+  },
+  "source": {
+    "id": "g41-direct-thresholds-v1",
+    "version": 1
+  },
+  "source_digest": "0a4b530c19cb3576089c90d53f5fd4fff7125141254bed0438bbcce1491ceb4a",
+  "source_type": "math-estimate",
+  "status": "checked",
+  "warnings": []
+}

@@ -1,0 +1,8 @@
+cells 22 degree 32
+simplex 0.31674614939200 0.31674614939201
+B4 lower bound magnitude 1.01136290149765 1.01136290149766
+B4 upper bound 3.25656384167407 3.25656384167408
+cost floor for this majorant only 3.24516473189697 3.24516473189698
+projection remaining allowance times 10^6 -876564
+separation remaining allowance times 10^6 -1006564
+payment remaining allowance times 10^6 -1046564

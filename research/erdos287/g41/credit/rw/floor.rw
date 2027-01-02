@@ -1,0 +1,195 @@
+{
+  "action": "convert",
+  "method": null,
+  "parameters": {
+    "auto": false,
+    "candidate": null,
+    "claims": [],
+    "max_nodes": 100000,
+    "max_steps": 32,
+    "options": {}
+  },
+  "result": {
+    "claims": [],
+    "next_tools": [
+      "convert --method estimate-explain",
+      "board"
+    ],
+    "outcome": "conditional",
+    "reconstructed": false,
+    "summary": "The requested checks pass under the declared assumptions.",
+    "supporting_claims": [],
+    "trace": [
+      {
+        "method": "estimate-bound",
+        "summary": "The requested checks pass under the declared assumptions."
+      }
+    ],
+    "validated": false,
+    "view": {
+      "blockers": [],
+      "bounds": [
+        {
+          "certificate": {
+            "!goal": "1099989/422000",
+            "JoverH-hi": "1099989/422000",
+            "T-hi": "1"
+          },
+          "group": "goal",
+          "left": {
+            "1": "-579/40",
+            "JoverH": "1"
+          },
+          "name": "square",
+          "negation": {
+            "left": {
+              "1": "579/40",
+              "JoverH": "-1"
+            },
+            "op": "<",
+            "right": 0
+          },
+          "op": "<=",
+          "right": 0,
+          "status": "checked"
+        },
+        {
+          "certificate": {
+            "!goal": "23099769/42200",
+            "JoverH-hi": "1099989/422000",
+            "T-hi": "1",
+            "share-lo": "23099769/42200"
+          },
+          "group": "goal",
+          "left": {
+            "1": "1729/25000",
+            "share": "-1"
+          },
+          "name": "floor",
+          "negation": {
+            "left": {
+              "1": "-1729/25000",
+              "share": "1"
+            },
+            "op": "<",
+            "right": 0
+          },
+          "op": "<=",
+          "right": 0,
+          "status": "checked"
+        },
+        {
+          "certificate": {
+            "!goal": "23099769/42200",
+            "JoverH-hi": "1099989/422000",
+            "T-hi": "1",
+            "share-lo": "23099769/42200"
+          },
+          "group": "goal",
+          "left": {
+            "1": "6917/100000",
+            "share": "-1"
+          },
+          "name": "round",
+          "negation": {
+            "left": {
+              "1": "-6917/100000",
+              "share": "1"
+            },
+            "op": "<",
+            "right": 0
+          },
+          "op": "<=",
+          "right": 0,
+          "status": "checked"
+        }
+      ],
+      "budgets": [],
+      "domain": {
+        "point": {
+          "JoverH": "2832620/366663",
+          "T": "35061/1000",
+          "share": "84799837/76999230"
+        },
+        "rows": {
+          "JoverH-hi": {
+            "left": {
+              "1": "-1",
+              "JoverH": "1",
+              "T": "-422000/1099989"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "JoverH-lo": {
+            "left": {
+              "1": "1",
+              "JoverH": "-1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "T-hi": {
+            "left": {
+              "1": "-17561/500",
+              "T": "1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "T-lo": {
+            "left": {
+              "1": "35",
+              "T": "-1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "share-lo": {
+            "left": {
+              "1": "29/210",
+              "JoverH": "-1/210",
+              "share": "-1"
+            },
+            "op": "<=",
+            "right": 0
+          }
+        },
+        "status": "nonempty"
+      },
+      "evidence": [],
+      "expression": "Divide all quantities by the observed weighted prime count H. Suppose H/T >= 0.99999 and T <= 35.122. With ordered prime pairs in each group at most 4.22 times T^2 / 11, J/H is at most 1 + 4.22 T/(11 times 0.99999). The integer inequality at 14 gives O/H >= (29-J/H)/210. All inputs are conditional.",
+      "matches": [],
+      "operation": "bound",
+      "quantifiers": [
+        [
+          "T",
+          "forall"
+        ],
+        [
+          "JoverH",
+          "forall"
+        ],
+        [
+          "share",
+          "forall"
+        ]
+      ],
+      "remaining": 14927,
+      "scope": "Conditional algebra over the declared real domain. The original expression is descriptive text. Bounds and counterexamples concern affine expressions over all assignments in that domain. Forward projections and sum estimates assume upper bounds. Gaps track their possible excess. Logarithms assume positive inputs and a common base greater than one. Quantifiers and source revisions are declarations. External assumptions, support and existential witnesses need separate review.",
+      "status": "checked",
+      "steps": [],
+      "trace": [],
+      "unit": "dimensionless",
+      "unresolved": []
+    }
+  },
+  "source": {
+    "id": "g41-share-floor-v1",
+    "version": 1
+  },
+  "source_digest": "e1a6f6e71ff80385c0d5dfb58c797c239ce9fbb36bcae5a1aa04e69b4e01f746",
+  "source_type": "math-estimate",
+  "status": "checked",
+  "warnings": []
+}

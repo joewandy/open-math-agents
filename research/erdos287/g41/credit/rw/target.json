@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "unit": "dimensionless",
+  "expression": "At every high maximum, on one G41 progression, suppose mass M <= 1.00001 and weighted number H of prime hits >= 0.99999 T. Each occupied group pays at most one per argument and empty groups pay zero. The assigned total >= 0.086 H is a target. The cycle excludes four occupied groups in the absence of a separated pair. A payoff above 3 M is sufficient.",
+  "variables": [
+    {
+      "name": "T",
+      "quantifier": "forall",
+      "lower": 35,
+      "upper": 36
+    },
+    {
+      "name": "M",
+      "quantifier": "forall",
+      "lower": 0,
+      "upper": "100001/100000"
+    },
+    {
+      "name": "H",
+      "quantifier": "forall",
+      "lower": {
+        "T": "99999/100000"
+      }
+    },
+    {
+      "name": "pay",
+      "quantifier": "forall",
+      "lower": {
+        "H": "43/500"
+      }
+    }
+  ],
+  "goals": [
+    {
+      "name": "forced",
+      "left": {
+        "M": 3
+      },
+      "op": "<",
+      "right": {
+        "pay": 1
+      }
+    },
+    {
+      "name": "margin",
+      "left": {
+        "1": "99399/10000000",
+        "M": 3
+      },
+      "op": "<=",
+      "right": {
+        "pay": 1
+      }
+    }
+  ]
+}

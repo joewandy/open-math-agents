@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "unit": "dimensionless",
+  "expression": "The real inequality (1) in Pivot.md is the unproved input R. The direct partition by the last surviving composite and the analytic moment transfers are external to this affine calculation. The second test concerns compatible comparison laws only. They lose the same integer and do not establish a rate for that sample.",
+  "variables": [
+    {
+      "name": "mu",
+      "quantifier": "forall",
+      "upper": "999132/1000000"
+    },
+    {
+      "name": "mass",
+      "quantifier": "forall",
+      "lower": "99999/100000"
+    },
+    {
+      "name": "early",
+      "quantifier": "forall",
+      "upper": "1345/1000000"
+    },
+    {
+      "name": "long",
+      "quantifier": "forall",
+      "upper": "1/1000"
+    },
+    {
+      "name": "R",
+      "quantifier": "forall",
+      "upper": "405/10000"
+    },
+    {
+      "name": "real",
+      "quantifier": "forall",
+      "upper": {
+        "mu": 1,
+        "mass": -1,
+        "early": 1,
+        "long": 1,
+        "R": 1
+      }
+    },
+    {
+      "name": "t",
+      "quantifier": "forall",
+      "lower": "3187/1000",
+      "upper": "3194/1000"
+    },
+    {
+      "name": "modelSecond",
+      "quantifier": "forall",
+      "lower": 0,
+      "upper": "24"
+    }
+  ],
+  "goals": [
+    {
+      "name": "ifR",
+      "left": {
+        "real": 1
+      },
+      "op": "<=",
+      "right": "41987/1000000"
+    },
+    {
+      "name": "target",
+      "left": {
+        "real": 1
+      },
+      "op": "<",
+      "right": "42/1000"
+    },
+    {
+      "name": "comparisonRatio",
+      "left": {
+        "modelSecond": "13279/100000"
+      },
+      "op": "<",
+      "right": {
+        "t": 1
+      }
+    },
+    {
+      "name": "comparisonPayment",
+      "left": {
+        "modelSecond": "86/1000"
+      },
+      "op": "<",
+      "right": {
+        "t": 1
+      }
+    }
+  ]
+}

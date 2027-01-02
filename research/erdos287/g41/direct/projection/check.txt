@@ -1,0 +1,14 @@
+log k in 1e-12 units 2829745244776815 2829745244776816
+T in 1e-12 units 35083426062525 35083426062526
+short-tail upper in 1e-12 units 0 228
+supports 0.973, 0.499 plus fixed modulus below X^0.0001
+projected lower threshold in 1e-12 units 11851648312629 11851648312630
+base + edge + tail in 1e-12 units 9421018784285 9421018784286
+base + tail in 1e-12 units 8945297670554 8945297670555
+projection budget after three charges in 1e-12 units 2430629528344 2430629528345
+projection budget before four-factor charge in 1e-12 units 2906350642075 2906350642076
+occupancy budget after three charges in 1e-12 units 2291374373285 2291374373286
+occupancy budget before four-factor charge in 1e-12 units 2767095487016 2767095487017
+payment budget after three charges in 1e-12 units 2226981215714 2226981215715
+payment budget before four-factor charge in 1e-12 units 2702702329445 2702702329446
+PASS (conditional margins, no estimate on the remaining signed sum)

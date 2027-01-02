@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "unit": "dimensionless",
+  "expression": "Diagnostic only. Relax the open stopped-sum upper bound to one. This is an abstract arithmetic relaxation. No value or law here is certified as realized by the common integer argument.",
+  "variables": [
+    {
+      "name": "smallError",
+      "quantifier": "forall",
+      "lower": "-1/10000000000",
+      "upper": "1/10000000000"
+    },
+    {
+      "name": "eligibleError",
+      "quantifier": "forall",
+      "lower": "-216/1000000",
+      "upper": "216/1000000"
+    },
+    {
+      "name": "offset",
+      "quantifier": "forall",
+      "lower": "107/10000",
+      "upper": "146/10000"
+    },
+    {
+      "name": "stop",
+      "quantifier": "forall",
+      "upper": "1"
+    },
+    {
+      "name": "contrast",
+      "quantifier": "forall",
+      "upper": {
+        "stop": 1,
+        "smallError": 1,
+        "eligibleError": 1
+      }
+    },
+    {
+      "name": "switchCandidate",
+      "quantifier": "forall",
+      "upper": "876/100000"
+    },
+    {
+      "name": "productCandidate",
+      "quantifier": "forall",
+      "lower": "22/10000"
+    }
+  ],
+  "goals": [
+    {
+      "name": "realIfAssumed3187",
+      "left": {
+        "offset": 1,
+        "contrast": "3187/1000"
+      },
+      "op": "<",
+      "right": "42/1000"
+    },
+    {
+      "name": "realIfAssumed3194",
+      "left": {
+        "offset": 1,
+        "contrast": "3194/1000"
+      },
+      "op": "<",
+      "right": "42/1000"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "variables": [
+    "prime",
+    "rest",
+    "shift"
+  ],
+  "relations": [
+    {
+      "scope": [
+        "prime",
+        "rest",
+        "shift"
+      ],
+      "allowed": [
+        "000",
+        "110",
+        "101",
+        "011"
+      ]
+    }
+  ]
+}

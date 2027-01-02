@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "unit": "dimensionless",
+  "expression": "Separate sufficient conditions on one common G41 progression. U bounds the two signed terms in units T^2/11. short and full bound composite masses divided by H. Each corresponding mean is hypothetical. d is the proposed mean shortage below six over all eleven groups. Prime projections and all analytic inputs require separate proof.",
+  "variables": [
+    {
+      "name": "U",
+      "quantifier": "forall",
+      "lower": 0,
+      "upper": "4130053/1000000"
+    },
+    {
+      "name": "short",
+      "quantifier": "forall",
+      "lower": "244073/100000"
+    },
+    {
+      "name": "full",
+      "quantifier": "forall",
+      "lower": "266619/100000"
+    },
+    {
+      "name": "m",
+      "quantifier": "forall",
+      "lower": 0,
+      "upper": "100001/100000"
+    },
+    {
+      "name": "H",
+      "quantifier": "forall",
+      "lower": "35083074865743/1000000000000"
+    },
+    {
+      "name": "d",
+      "quantifier": "forall",
+      "lower": 0,
+      "upper": "908/1000"
+    }
+  ],
+  "goals": [
+    {
+      "name": "J",
+      "left": {
+        "1": 1,
+        "U": "350834264/109998900"
+      },
+      "op": "<",
+      "right": "1417254/100000"
+    },
+    {
+      "name": "occupancy14",
+      "left": {
+        "1": "14827449/1000000",
+        "U": "350834264/109998900"
+      },
+      "op": "<",
+      "right": 28
+    },
+    {
+      "name": "shortTest",
+      "left": {
+        "1": "10851648/1000000",
+        "short": "952/1000",
+        "U": "-350834264/109998900"
+      },
+      "op": ">",
+      "right": 0
+    },
+    {
+      "name": "fullTest",
+      "left": {
+        "1": "10851648/1000000",
+        "full": "871/1000",
+        "U": "-350834264/109998900"
+      },
+      "op": ">",
+      "right": 0
+    },
+    {
+      "name": "shortage",
+      "left": {
+        "H": "1182746/100000",
+        "m": -300,
+        "d": "-253/2"
+      },
+      "op": ">",
+      "right": 0
+    }
+  ]
+}

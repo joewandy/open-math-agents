@@ -1,0 +1,35 @@
+marks 5df40567d1bff4e8032c256e1d8f339344395256f0498f27918897548f299ebb
+marks by number of slots [(0, 1), (1, 13), (2, 60), (3, 50), (4, 26)]
+absolute volume including survival up in 1e-12 21211917342654
+signed complete cycle up in 1e-12 3625637796248
+upper error up in 1e-12 325387223689
+price after transfer up in 1e-12 3951029429936
+profiles boundary/interior [21580, 79707] negative [5714, 21393]
+slots 2 negative up 0 positive down 1695204254592
+slots 3 negative up 1389 positive down 745535786938
+slots 4 negative up 23328002719 positive down 90644607280
+slots 5 negative up 15967930288 positive down 71875358895
+slots 6 negative up 1347037766 positive down 50041917252
+slots 7 negative up 1248005748 positive down 11851503521
+slots 8 negative up 448671274 positive down 948049802
+slots 9 negative up 79552474 positive down 79776255
+slots 10 negative up 2853856 positive down 13216822
+slots 11 negative up 41 positive down 1054959
+slots 12 negative up 0 positive down 24199
+slots 13 negative up 0 positive down 111
+slots 14 negative up 0 positive down 0
+slots 15 negative up 0 positive down 0
+slots 16 negative up 0 positive down 0
+reverse price up in 1e-12 42422055552
+positive composite integrals down in 1e-12 (2-3, all) 2440740041530 2666195550630
+pair multiplier up in 1e-12 4130051504362
+J/H up in 1e-12 14172527905413
+payment lower in 1e-12 70607009974
+extra per hit to remove for projection up in 1e-12 2320879905413
+required composite lower bound per ordered pair up in 1e-12 727677603997
+sufficient average on scores worth at least 244073/100000 per hit up in 1e-12 951317092133
+sufficient average on scores worth at least 266619/100000 per hit up in 1e-12 870871230589
+deficit threshold down in 1e-12 908623813371
+4 through 106 less composite credit, per hit up in 1e-12 5231010986783
+same, excluding the charged edge up in 1e-12 5427374811437
+PASS under the stated analytic inputs

@@ -6,7 +6,13 @@ Write one as a sum of distinct unit fractions with denominators $1<n_1<\cdots<n_
 
 **Erdős 287 remains open.** The [original G41 Lean development](original/README.md) rules out every maximum above an explicit threshold, including the threshold itself. For Sloan’s interval problem the lower endpoint now reaches 6,634 digits. A [fresh Lean kernel check](original/replay/README.md) passed all 33 joint targets, including the reduction to the remaining middle interval. That interval is still open.
 
-[Roadmap](ROADMAP.md) · [Download the sources](https://raw.githubusercontent.com/joewandy/open-math-agents/erdos287-g41-original/research/erdos287/Erdos287-source.zip) · [Reproduce the checks](reproduction/README.md) · [Verification record](PROGRESS.md) · [Credits](CREDITS.md)
+[Roadmap](ROADMAP.md) · [Download the sources](https://raw.githubusercontent.com/joewandy/open-math-agents/erdos287-g41b/research/erdos287/Erdos287-source.zip) · [Reproduce the checks](reproduction/README.md) · [Verification record](PROGRESS.md) · [Credits](CREDITS.md)
+
+## G41b · A paused alternative
+
+This branch also includes [G41b](g41/G41b.md), an incomplete attempt to obtain the same upper bound without spectral theory or the generalized Riemann hypothesis. The [new conditional Lean reduction](g41/joint/formal/README.md) gives two sufficient lower bounds on composite scores. Both remain open on the actual integers. The [countermodel](g41/joint/Tests.md) explains what the current pair estimates miss.
+
+[Check the alternative](g41/G41b-reproduction.md) · [Read the original verified argument](https://github.com/joewandy/open-math-agents/tree/erdos287-verified/research/erdos287/original)
 
 ## A pair beyond the last possible start
 
@@ -47,7 +53,7 @@ The **49.41%** figure in G29 compares an exclusion with the first interval left 
 
 The original 500-module collection and the standalone day 27 proof remain available unchanged. Here $U=5^{24}2^{16945}$ is the historical 5,118-digit endpoint.
 
-[Download the small ZIP](https://raw.githubusercontent.com/joewandy/open-math-agents/erdos287-g41-original/research/erdos287/day27/Erdos287-Day27.zip) · [Read the guide](day27/README.md) · [View the Lean proof](day27/ExtendDay27.lean#L1019)
+[Download the small ZIP](https://raw.githubusercontent.com/joewandy/open-math-agents/erdos287-g41b/research/erdos287/day27/Erdos287-Day27.zip) · [Read the guide](day27/README.md) · [View the Lean proof](day27/ExtendDay27.lean#L1019)
 
 The proof starts at Sloan's 5,109-digit cutoff and reaches the 5,118-digit bound $U$ above. It imports only Mathlib. `Gap287.Day27.gap` gives two consecutive denominators that differ by at least three. [The comparison with Sloan's bounded problem](day27/ExtendDay27.lean#L991) shows that raising its lower cutoff to $U$ leaves an equivalent problem. This file covers the final 24 intervals of the existing finite proof.
 

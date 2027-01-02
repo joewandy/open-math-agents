@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "unit": "dimensionless",
+  "expression": "G41 on the actual progression. D is the unnormalized signed error from the weighted deletion identity. The upper limit 0.02745 on that error is the missing joint estimate. Offset bounds use a uniform polynomial check on all integer counts and the single-label paper estimates. For a separate probability comparison, contrast is the difference after deleting a weighted prime or a random label. Testing each endpoint in t suffices by affinity even for a negative contrast. All implication tests are conditional.",
+  "variables": [
+    {
+      "name": "offset",
+      "quantifier": "forall",
+      "lower": "1078/100000",
+      "upper": "1455/100000"
+    },
+    {
+      "name": "D",
+      "quantifier": "forall",
+      "upper": "2745/100000"
+    },
+    {
+      "name": "directTheta",
+      "quantifier": "forall",
+      "upper": {
+        "D": 1,
+        "offset": 1
+      }
+    },
+    {
+      "name": "probOffset",
+      "quantifier": "forall",
+      "lower": "107/10000",
+      "upper": "146/10000"
+    },
+    {
+      "name": "contrast",
+      "quantifier": "forall",
+      "upper": "857/100000"
+    },
+    {
+      "name": "badContrast",
+      "quantifier": "forall",
+      "lower": "983/100000"
+    }
+  ],
+  "goals": [
+    {
+      "name": "direct",
+      "left": {
+        "directTheta": 1
+      },
+      "op": "<=",
+      "right": "42/1000"
+    },
+    {
+      "name": "suffices3187",
+      "left": {
+        "probOffset": 1,
+        "contrast": "3187/1000"
+      },
+      "op": "<",
+      "right": "42/1000"
+    },
+    {
+      "name": "fails3187",
+      "left": "42/1000",
+      "op": "<",
+      "right": {
+        "probOffset": 1,
+        "badContrast": "3187/1000"
+      }
+    },
+    {
+      "name": "suffices3194",
+      "left": {
+        "probOffset": 1,
+        "contrast": "3194/1000"
+      },
+      "op": "<",
+      "right": "42/1000"
+    },
+    {
+      "name": "fails3194",
+      "left": "42/1000",
+      "op": "<",
+      "right": {
+        "probOffset": 1,
+        "badContrast": "3194/1000"
+      }
+    }
+  ]
+}

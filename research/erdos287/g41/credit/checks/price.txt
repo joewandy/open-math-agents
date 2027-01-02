@@ -1,0 +1,12 @@
+grid 168 counts {'all': 3886, 'positive': 3282, 'negative': 573}
+negative 1501589 1730593 in units of 10^-8
+signed 98037533 101893898 in units of 10^-8
+square 26597055 27253674 in units of 10^-8
+grid 336 counts {'all': 3886, 'positive': 3282, 'negative': 573}
+negative 1554876 1669226 in units of 10^-8
+signed 98963118 100889477 in units of 10^-8
+square 26753925 27081812 in units of 10^-8
+grid 672 counts {'all': 3886, 'positive': 3282, 'negative': 573}
+negative 1582464 1639621 in units of 10^-8
+signed 99434978 100397933 in units of 10^-8
+square 26834054 26997947 in units of 10^-8

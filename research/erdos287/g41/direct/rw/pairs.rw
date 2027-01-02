@@ -1,0 +1,246 @@
+{
+  "action": "convert",
+  "method": null,
+  "parameters": {
+    "auto": false,
+    "candidate": null,
+    "claims": [],
+    "max_nodes": 100000,
+    "max_steps": 32,
+    "options": {}
+  },
+  "result": {
+    "claims": [],
+    "next_tools": [
+      "convert --method estimate-explain",
+      "board"
+    ],
+    "outcome": "conditional",
+    "reconstructed": false,
+    "summary": "The requested checks pass under the declared assumptions.",
+    "supporting_claims": [],
+    "trace": [
+      {
+        "method": "estimate-bound",
+        "summary": "The requested checks pass under the declared assumptions."
+      }
+    ],
+    "validated": false,
+    "view": {
+      "blockers": [],
+      "bounds": [
+        {
+          "certificate": {
+            "!goal": "10000/10542851",
+            "Q23-hi": "10000/10542851",
+            "col-hi": "12600/10542851",
+            "j-lo": "8631/10542851",
+            "m-hi": "1",
+            "short-lo": "200/10769"
+          },
+          "group": "goal",
+          "left": {
+            "1": "-61677/5000",
+            "Q23": "1",
+            "col": "63/50",
+            "j": "-8631/10000",
+            "m": "10542851/10000",
+            "short": "-979/50"
+          },
+          "name": "contradiction23",
+          "negation": {
+            "left": {
+              "1": "61677/5000",
+              "Q23": "-1",
+              "col": "-63/50",
+              "j": "8631/10000",
+              "m": "-10542851/10000",
+              "short": "979/50"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "op": "<",
+          "right": 0,
+          "status": "checked"
+        },
+        {
+          "certificate": {
+            "!goal": "10000/12759219",
+            "Qall-hi": "10000/12759219",
+            "col-hi": "14200/12759219",
+            "full-lo": "200/11847",
+            "j-lo": "3053/4253073",
+            "m-hi": "1"
+          },
+          "group": "goal",
+          "left": {
+            "1": "-76467/5000",
+            "Qall": "1",
+            "col": "71/50",
+            "full": "-1077/50",
+            "j": "-9159/10000",
+            "m": "12759219/10000"
+          },
+          "name": "contradictionAll",
+          "negation": {
+            "left": {
+              "1": "76467/5000",
+              "Qall": "-1",
+              "col": "-71/50",
+              "full": "1077/50",
+              "j": "9159/10000",
+              "m": "-12759219/10000"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "op": "<",
+          "right": 0,
+          "status": "checked"
+        }
+      ],
+      "budgets": [],
+      "domain": {
+        "point": {
+          "Q23": "4489/400",
+          "Qall": "6771/500",
+          "col": "658627/50000",
+          "full": "366619/100000",
+          "j": "200807/15625",
+          "m": "500005000000/35083074865743",
+          "short": "344073/100000"
+        },
+        "rows": {
+          "Q23-hi": {
+            "left": {
+              "1": "-4489/200",
+              "Q23": "1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "Q23-lo": {
+            "left": {
+              "Q23": "-1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "Qall-hi": {
+            "left": {
+              "1": "-6771/250",
+              "Qall": "1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "Qall-lo": {
+            "left": {
+              "Qall": "-1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "col-hi": {
+            "left": {
+              "1": "-708627/50000",
+              "col": "1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "full-lo": {
+            "left": {
+              "1": "266619/100000",
+              "full": "-1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "j-lo": {
+            "left": {
+              "1": "185182/15625",
+              "j": "-1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "m-hi": {
+            "left": {
+              "1": "-1000010000000/35083074865743",
+              "m": "1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "m-lo": {
+            "left": {
+              "m": "-1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "short-lo": {
+            "left": {
+              "1": "244073/100000",
+              "short": "-1"
+            },
+            "op": "<=",
+            "right": 0
+          }
+        },
+        "status": "nonempty"
+      },
+      "evidence": [],
+      "expression": "Hypothetical upper tests on group second moments of composite scores. All totals are divided by H, the weighted mass of every prime hit on this progression. Failure of separation gives J >= 11.851648 by projection. For each choice, the affine upper estimate on its square moment would be smaller than the lower bound obtained from failure and nonnegative squares. Each test has its own open assumption on off-diagonal products.",
+      "matches": [],
+      "operation": "bound",
+      "quantifiers": [
+        [
+          "j",
+          "forall"
+        ],
+        [
+          "col",
+          "forall"
+        ],
+        [
+          "m",
+          "forall"
+        ],
+        [
+          "short",
+          "forall"
+        ],
+        [
+          "full",
+          "forall"
+        ],
+        [
+          "Q23",
+          "forall"
+        ],
+        [
+          "Qall",
+          "forall"
+        ]
+      ],
+      "remaining": 14821,
+      "scope": "Conditional algebra over the declared real domain. The original expression is descriptive text. Bounds and counterexamples concern affine expressions over all assignments in that domain. Forward projections and sum estimates assume upper bounds. Gaps track their possible excess. Logarithms assume positive inputs and a common base greater than one. Quantifiers and source revisions are declarations. External assumptions, support and existential witnesses need separate review.",
+      "status": "checked",
+      "steps": [],
+      "trace": [],
+      "unit": "dimensionless",
+      "unresolved": []
+    }
+  },
+  "source": {
+    "id": "g41-direct-pairs-v1",
+    "version": 1
+  },
+  "source_digest": "ebcdd5caf41c9efd698ac8d2f8988599a67b44ce50693b77927f29e992e5153f",
+  "source_type": "math-estimate",
+  "status": "checked",
+  "warnings": []
+}

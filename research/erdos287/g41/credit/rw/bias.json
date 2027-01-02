@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "unit": "dimensionless",
+  "expression": "On the true progression f is a score on each label. Let H be prime mass, p occupied mass divided by 11. Per H, debt is the negative part of f, bias the excess score in occupied groups above their baseline H/11 each, and value a lower bound for f at every prime. Pointwise comparison implies p >= value - debt - bias. The net value and bias limits below are targets on the true sample. The finite model does not supply them.",
+  "variables": [
+    {
+      "name": "H",
+      "quantifier": "forall",
+      "lower": "3499965/100000",
+      "upper": "3512235122/100000000"
+    },
+    {
+      "name": "net",
+      "quantifier": "forall",
+      "lower": "3007471/10000000"
+    },
+    {
+      "name": "bias",
+      "quantifier": "forall",
+      "upper": "26/1000"
+    },
+    {
+      "name": "p",
+      "quantifier": "forall",
+      "lower": {
+        "net": 1,
+        "bias": -1
+      }
+    }
+  ],
+  "goals": [
+    {
+      "name": "full",
+      "left": {
+        "H": "43/500"
+      },
+      "op": "<=",
+      "right": {
+        "p": 11
+      }
+    },
+    {
+      "name": "strict",
+      "left": {
+        "1": "300003/100000"
+      },
+      "op": "<",
+      "right": {
+        "p": 11
+      }
+    }
+  ]
+}

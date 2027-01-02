@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "unit": "dimensionless",
+  "expression": "Divide all quantities by the observed weighted prime count H. Suppose H/T >= 0.99999 and T <= 35.122. With ordered prime pairs in each group at most 4.22 times T^2 / 11, J/H is at most 1 + 4.22 T/(11 times 0.99999). The integer inequality at 14 gives O/H >= (29-J/H)/210. All inputs are conditional.",
+  "variables": [
+    {
+      "name": "T",
+      "quantifier": "forall",
+      "lower": 35,
+      "upper": "35122/1000"
+    },
+    {
+      "name": "JoverH",
+      "quantifier": "forall",
+      "lower": 1,
+      "upper": {
+        "1": 1,
+        "T": "422000/1099989"
+      }
+    },
+    {
+      "name": "share",
+      "quantifier": "forall",
+      "lower": {
+        "1": "29/210",
+        "JoverH": "-1/210"
+      }
+    }
+  ],
+  "goals": [
+    {
+      "name": "square",
+      "left": {
+        "JoverH": 1
+      },
+      "op": "<=",
+      "right": {
+        "1": "14475/1000"
+      }
+    },
+    {
+      "name": "floor",
+      "left": {
+        "1": "6916/100000"
+      },
+      "op": "<=",
+      "right": {
+        "share": 1
+      }
+    },
+    {
+      "name": "round",
+      "left": {
+        "1": "6917/100000"
+      },
+      "op": "<=",
+      "right": {
+        "share": 1
+      }
+    }
+  ]
+}

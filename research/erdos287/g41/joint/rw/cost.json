@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "unit": "dimensionless",
+  "expression": "Cyclic triple loss per unit mass. Verify the four forced fractions using the signed upper estimate and deterministic bad-event thresholds. The thresholds and the mean inequality are established separately.",
+  "variables": [
+    {
+      "name": "hits",
+      "quantifier": "forall",
+      "lower": "35082724/1000000"
+    },
+    {
+      "name": "cost",
+      "quantifier": "forall",
+      "lower": 0,
+      "upper": "9206049/100000"
+    }
+  ],
+  "goals": [
+    {
+      "name": "mean",
+      "left": {
+        "1": 507,
+        "hits": "-1182746/100000"
+      },
+      "op": "<",
+      "right": "9206049/100000"
+    },
+    {
+      "name": "mass4",
+      "left": {
+        "1": 1,
+        "cost": "-16/1479"
+      },
+      "op": ">",
+      "right": "4/1000"
+    },
+    {
+      "name": "mass154",
+      "left": {
+        "1": 1,
+        "cost": "-16/1743"
+      },
+      "op": ">",
+      "right": "154/1000"
+    },
+    {
+      "name": "mass250",
+      "left": {
+        "1": 1,
+        "cost": "-16/1975"
+      },
+      "op": ">",
+      "right": "250/1000"
+    },
+    {
+      "name": "mass360",
+      "left": {
+        "1": 1,
+        "cost": "-16/2304"
+      },
+      "op": ">",
+      "right": "360/1000"
+    }
+  ]
+}

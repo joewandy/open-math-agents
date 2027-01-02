@@ -1,0 +1,9 @@
+certificate 91527d6add9c3045df41a899c06f08a9b0e196d680c73fbaadf18592ddc588cf
+interior composite profiles 79707 observed classes 46743 marks 150
+positive composite mass up in 1e-12 2461284586693
+negative composite magnitude up in 1e-12 64902774198
+maximal prime shift with exact moments up in 1e-12 987884494208
+maximal prime shift at three percent of one-root errors up in 1e-12 999599052057
+signed composite scale down, floor in 1e-12 1005115551948
+share of tighter one-root allowance up in 1e-12 243735544423
+largest ratio at mark (6,)

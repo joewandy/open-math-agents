@@ -1,0 +1,22 @@
+cost per hit length 2, 3 up in 1e-12 1697021031720 747010354043
+joint floor and ceiling in 1e-12 2440740010000 2444031385762
+interval endpoints in 1e-12 1695204240000 1697021031720
+interval endpoints in 1e-12 745535770000 747010354043
+sufficient via lower mass, down 6421745879691
+parity shift per hit lower, down 948193866475
+product ratio upper, shared sign ratio lower and upper 1002728942187 1147812239047 1154233957147
+shared sign ordered cross cost lower in T units 6856077573826
+same-sign 22, 23, 33 complete profile contributions, H units
+same length lower/upper 5747377176000 5759933624616
+same length lower/upper 1111636009292 1116082440721
+both orders mixed upper 60710
+prime clustering upper, paid share lower, shared sign in comparison
+7388191713880 135351116853
+PASS, two comparison laws only
+share percent, ratio endpoints in 1e-12 0 997298420335 1002728942187
+share percent, ratio endpoints in 1e-12 25 1034926875013 1040605195927
+share percent, ratio endpoints in 1e-12 75 1110183784369 1116357703407
+share percent, ratio endpoints in 1e-12 100 1147812239047 1154233957147
+share percent, ratio endpoints in 1e-12 40 1057503947820 1063330948171
+share percent, ratio endpoints in 1e-12 60 1087606711562 1093631951163
+PASS on held mixtures

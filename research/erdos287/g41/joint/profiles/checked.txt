@@ -1,0 +1,29 @@
+a in 1e-9 2109702816 2109704642
+mean and square per d in 1e-9 1109700816 1109706642
+mean and square per hit in 1e-9 1109699706 1109707752
+distinct-pair increment in 1e-9 231436340 231448392
+r=2, moment 1 in 1e-9 1459443706 1459520727
+r=2, moment 2 in 1e-9 853781780 853934801
+r=3, moment 1 in 1e-9 89020269 91238661
+r=3, moment 2 in 1e-9 6010762 10366374
+r=2,3 share of composite energy in 1e-9 774791869 778860416
+r>=4 mean per hit in 1e-9 -441059680 -438756224
+r>=4 square per hit in 1e-9 245398532 249915208
+negative mass per hit lower 1e-9, upper integer 438756224 1875
+absolute mass per hit lower 1e-9 1987220200
+positive comparison floor in T units 1e-9 3948996737
+total prime second moment lower in 1e-9 11147727376
+prime adjacent, step 1 lower in 1e-9 1216977108
+prime step 2 lower in 1e-9 565134593
+prime sum of steps 1 and 2 lower in 1e-9 3352066437
+same group composite in 1e-9 3633810241 4361501392
+same group relative in 1e-9 2950841442 3541801391
+composite weighted contrast lower in 1e-9 5754191562
+all-offset profile dispersion lower in 1e-9 13798304286
+same to far profile dispersion lower in 1e-9 10431694744
+negative mixed contribution for r>=4 lower in 1e-9 1287923979
+tail pair affine only lower in 1e-9 376810163
+tail relative affine only lower in 1e-9 1928720886
+tail pair projected lower in 1e-9 428254327
+tail relative projected lower in 1e-9 2192040307
+PASS arithmetic under the stated distribution assumptions

@@ -1,0 +1,4 @@
+E Z^2 and E (Z-1)^2, micro-units rounded up 3379608 3048023
+normalized variance of mask, times 10^12 rounded up 166592
+Cauchy price squared, times 10^12 rounded up 46005
+Real deletion against eligibility costs below .000216

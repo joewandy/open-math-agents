@@ -1,0 +1,11 @@
+marks: 150 caps checked for 13 singles and 91 pairs
+shifted congruences: 632736 checks, 840 hits, 133 with shared prime
+inverse energy: 26 primes through 101
+Gram rows: 6 primes, 5 labels, 3 sieve slots, overlaps included
+Fourier exponents: main two-frequency error 3999/4000 q-divisible < 9/10
+fourth moment denominator exponent <= 149/375 < 401/1000
+graph slices: 3584 integral upper 3992.6487020728
+graph coefficient in 11W/M^2: 1353.8850279068  < 1355
+residual allowance taking epsilon=1e-6: 1.0766450000
+extreme corner d^2 upper 0.0012444800 ratio upper 0.0002089090
+rectangular upper charges alone on [.489,.50]^2 cost > 389/50 per d^2

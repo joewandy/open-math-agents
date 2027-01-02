@@ -1,0 +1,13 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+fc1c96a21a20ae897c2b895f5ad9702fa2cd9ecd42d76ab4db808192091dec5c  BiasQuartic.lean
+8b36f1d37447bf98c135b80a2ed936d61d57297aa7d7829a3f66641dce51ccff  BiasPayment.lean
+'Gap287.G41.Bias.Q_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Bias.pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Bias.theta_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Bias.theta_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Bias.Groups.accounting' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Bias.Groups.theta_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Bias.Groups.excess_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Bias.Groups.occupancy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Bias.Groups.payment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap287.G41.Bias.Groups.surplus' depends on axioms: [propext, Classical.choice, Quot.sound]

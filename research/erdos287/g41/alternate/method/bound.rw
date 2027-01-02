@@ -1,0 +1,253 @@
+{
+  "action": "convert",
+  "method": null,
+  "parameters": {
+    "auto": false,
+    "candidate": null,
+    "claims": [],
+    "max_nodes": 100000,
+    "max_steps": 32,
+    "options": {}
+  },
+  "result": {
+    "claims": [],
+    "next_tools": [
+      "convert --method estimate-match",
+      "convert --method estimate-transform",
+      "convert --method estimate-explain",
+      "board"
+    ],
+    "outcome": "conditional",
+    "reconstructed": false,
+    "summary": "The requested checks pass under the declared assumptions.",
+    "supporting_claims": [],
+    "trace": [
+      {
+        "method": "estimate-bound",
+        "summary": "The requested checks pass under the declared assumptions."
+      }
+    ],
+    "validated": false,
+    "view": {
+      "blockers": [],
+      "bounds": [
+        {
+          "certificate": {
+            "!goal": "16",
+            "central-hi": "1",
+            "diagonal-hi": "1",
+            "largefour-hi": "1",
+            "mixed-hi": "1",
+            "mu-hi": "48/11",
+            "tail-hi": "1"
+          },
+          "group": "goal",
+          "left": {
+            "1": "-8391/10000",
+            "central": "1/16",
+            "diagonal": "1/16",
+            "largefour": "1/16",
+            "mixed": "1/16",
+            "mu": "3/11",
+            "tail": "1/16"
+          },
+          "name": "cost",
+          "negation": {
+            "left": {
+              "1": "8391/10000",
+              "central": "-1/16",
+              "diagonal": "-1/16",
+              "largefour": "-1/16",
+              "mixed": "-1/16",
+              "mu": "-3/11",
+              "tail": "-1/16"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "op": "<",
+          "right": 0,
+          "status": "checked"
+        },
+        {
+          "certificate": {
+            "!goal": "1",
+            "central-hi": "1",
+            "largefour-hi": "1",
+            "tail-hi": "1"
+          },
+          "group": "goal",
+          "left": {
+            "1": "-17/25",
+            "central": "1",
+            "largefour": "1",
+            "tail": "1"
+          },
+          "name": "pairbound",
+          "negation": {
+            "left": {
+              "1": "17/25",
+              "central": "-1",
+              "largefour": "-1",
+              "tail": "-1"
+            },
+            "op": "<",
+            "right": 0
+          },
+          "op": "<=",
+          "right": 0,
+          "status": "checked"
+        }
+      ],
+      "budgets": [],
+      "domain": {
+        "point": {
+          "central": "13/80",
+          "diagonal": "15/16",
+          "largefour": "177/1000",
+          "mixed": "1/20000",
+          "mu": "2491/2000",
+          "tail": "1/2000"
+        },
+        "rows": {
+          "central-hi": {
+            "left": {
+              "1": "-13/40",
+              "central": "1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "central-lo": {
+            "left": {
+              "central": "-1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "diagonal-hi": {
+            "left": {
+              "1": "-15/8",
+              "diagonal": "1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "diagonal-lo": {
+            "left": {
+              "diagonal": "-1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "largefour-hi": {
+            "left": {
+              "1": "-177/500",
+              "largefour": "1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "largefour-lo": {
+            "left": {
+              "largefour": "-1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "mixed-hi": {
+            "left": {
+              "1": "-1/10000",
+              "mixed": "1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "mixed-lo": {
+            "left": {
+              "mixed": "-1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "mu-hi": {
+            "left": {
+              "1": "-2491/1000",
+              "mu": "1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "mu-lo": {
+            "left": {
+              "mu": "-1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "tail-hi": {
+            "left": {
+              "1": "-1/1000",
+              "tail": "1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "tail-lo": {
+            "left": {
+              "tail": "-1"
+            },
+            "op": "<=",
+            "right": 0
+          }
+        },
+        "status": "nonempty"
+      },
+      "evidence": [],
+      "expression": "G41 conditional eleven-group cost divided by T, using nonnegative upper bounds on the positive parts of signed sums. The intervals are disjoint. Central is a required input with no proof so far.",
+      "matches": [],
+      "operation": "bound",
+      "quantifiers": [
+        [
+          "mu",
+          "forall"
+        ],
+        [
+          "diagonal",
+          "forall"
+        ],
+        [
+          "mixed",
+          "forall"
+        ],
+        [
+          "largefour",
+          "forall"
+        ],
+        [
+          "tail",
+          "forall"
+        ],
+        [
+          "central",
+          "forall"
+        ]
+      ],
+      "remaining": 14823,
+      "scope": "Conditional algebra over the declared real domain. The original expression is descriptive text. Bounds and counterexamples concern affine expressions over all assignments in that domain. Forward projections and sum estimates assume upper bounds. Gaps track their possible excess. Logarithms assume positive inputs and a common base greater than one. Quantifiers and source revisions are declarations. External assumptions, support and existential witnesses need separate review.",
+      "status": "checked",
+      "steps": [],
+      "trace": [],
+      "unit": "dimensionless",
+      "unresolved": []
+    }
+  },
+  "source": {
+    "id": "g41-split-reserved-v1",
+    "version": 1
+  },
+  "source_digest": "7f506a116156a2e75dc23d15e95d124d162e530a2bc5e1b2b8dc0fcff31138fa",
+  "source_type": "math-estimate",
+  "status": "checked",
+  "warnings": []
+}

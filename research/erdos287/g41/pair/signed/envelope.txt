@@ -1,0 +1,5 @@
+terms, profiles, maximum, denominator 156 166462 10000014 10000000
+signed term negated, down in 1e-12 2 1108669107145
+signed term negated, down in 1e-12 3 -25239946644
+shift lower, price lower, ratio lower in 1e-12 1083429129668 7130816347881 1193807111472
+PASS for the modified comparison law only

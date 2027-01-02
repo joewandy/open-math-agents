@@ -1,0 +1,324 @@
+{
+  "action": "convert",
+  "method": null,
+  "parameters": {
+    "auto": false,
+    "candidate": null,
+    "claims": [],
+    "max_nodes": 100000,
+    "max_steps": 32,
+    "options": {}
+  },
+  "result": {
+    "claims": [],
+    "next_tools": [
+      "convert --method estimate-explain",
+      "board"
+    ],
+    "outcome": "conditional",
+    "reconstructed": false,
+    "summary": "The requested checks pass under the declared assumptions.",
+    "supporting_claims": [],
+    "trace": [
+      {
+        "method": "estimate-bound",
+        "summary": "The requested checks pass under the declared assumptions."
+      }
+    ],
+    "validated": false,
+    "view": {
+      "blockers": [],
+      "bounds": [
+        {
+          "certificate": {
+            "!goal": "1",
+            "baseEmpty-hi": "1",
+            "baseTheta-hi": "1",
+            "mass-lo": "197/200",
+            "mean-hi": "1",
+            "rateSecond-hi": "1"
+          },
+          "group": "goal",
+          "left": {
+            "1": "-17/1000",
+            "baseTheta": "1"
+          },
+          "name": "independent",
+          "negation": {
+            "left": {
+              "1": "17/1000",
+              "baseTheta": "-1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "op": "<",
+          "right": 0,
+          "status": "checked"
+        },
+        {
+          "certificate": {
+            "!goal": "1",
+            "mass-hi": "23893/25000",
+            "mean-lo": "1",
+            "switchEmpty-lo": "1",
+            "switchTheta-lo": "1"
+          },
+          "group": "goal",
+          "left": {
+            "1": "43/1000",
+            "switchTheta": "-1"
+          },
+          "name": "dependent",
+          "negation": {
+            "left": {
+              "1": "-43/1000",
+              "switchTheta": "1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "op": "<",
+          "right": 0,
+          "status": "checked"
+        },
+        {
+          "certificate": {
+            "!goal": "1",
+            "baseEmpty-hi": "1",
+            "baseTheta-hi": "1",
+            "mass-lo": "183/6250",
+            "rateSecond-hi": "1",
+            "switchEmpty-lo": "1",
+            "switchTheta-lo": "1"
+          },
+          "group": "goal",
+          "left": {
+            "1": "13/500",
+            "baseTheta": "1",
+            "switchTheta": "-1"
+          },
+          "name": "separated",
+          "negation": {
+            "left": {
+              "1": "-13/500",
+              "baseTheta": "-1",
+              "switchTheta": "1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "op": "<",
+          "right": 0,
+          "status": "checked"
+        },
+        {
+          "certificate": {
+            "!goal": "1",
+            "baseEmpty-hi": "1",
+            "baseTheta-hi": "1",
+            "mass-lo": "197/200",
+            "mean-hi": "1",
+            "rateSecond-hi": "1",
+            "realCorrection-hi": "1",
+            "realTheta-hi": "1"
+          },
+          "group": "goal",
+          "left": {
+            "1": "-21/500",
+            "realTheta": "1"
+          },
+          "name": "givenGap",
+          "negation": {
+            "left": {
+              "1": "21/500",
+              "realTheta": "-1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "op": "<",
+          "right": 0,
+          "status": "checked"
+        }
+      ],
+      "budgets": [],
+      "domain": {
+        "point": {
+          "baseEmpty": "-39356257/40000000",
+          "baseTheta": "-79387197/40000000",
+          "mass": "199981/200000",
+          "mean": "1998263/2000000",
+          "rateSecond": "43/40000",
+          "realCorrection": "-39/40",
+          "realTheta": "-158387197/40000000",
+          "switchEmpty": "5221363967/5000000000",
+          "switchTheta": "10217496467/5000000000"
+        },
+        "rows": {
+          "baseEmpty-hi": {
+            "left": {
+              "1": "-1/50000",
+              "baseEmpty": "1",
+              "mass": "-3/200",
+              "rateSecond": "-1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "baseTheta-hi": {
+            "left": {
+              "baseEmpty": "-1",
+              "baseTheta": "1",
+              "mass": "1",
+              "mean": "-1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "mass-hi": {
+            "left": {
+              "1": "-100001/100000",
+              "mass": "1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "mass-lo": {
+            "left": {
+              "1": "4999/5000",
+              "mass": "-1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "mean-hi": {
+            "left": {
+              "1": "-249783/250000",
+              "mean": "1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "mean-lo": {
+            "left": {
+              "1": "999131/1000000",
+              "mean": "-1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "rateSecond-hi": {
+            "left": {
+              "1": "-43/20000",
+              "rateSecond": "1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "rateSecond-lo": {
+            "left": {
+              "rateSecond": "-1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "realCorrection-hi": {
+            "left": {
+              "1": "-1/40",
+              "realCorrection": "1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "realTheta-hi": {
+            "left": {
+              "baseTheta": "-1",
+              "realCorrection": "-1",
+              "realTheta": "1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "switchEmpty-lo": {
+            "left": {
+              "1": "-3/1000000",
+              "mass": "1107/25000",
+              "switchEmpty": "-1"
+            },
+            "op": "<=",
+            "right": 0
+          },
+          "switchTheta-lo": {
+            "left": {
+              "mass": "-1",
+              "mean": "1",
+              "switchEmpty": "1",
+              "switchTheta": "-1"
+            },
+            "op": "<=",
+            "right": 0
+          }
+        },
+        "status": "nonempty"
+      },
+      "evidence": [],
+      "expression": "Conditional resampling laws for G41 with identical one-label marginals, small factors at the original argument and the same short marked moments. The independent law has an empty-group term bounded above by a quadratic in the conditional prime rate. The switched law has an affine lower bound. The functional is the signed mean per prime minus the sample mass plus this term. No claim that either law consists of simultaneous shifted values. The final realCorrection of at most 0.025 is expressly unproved.",
+      "matches": [],
+      "operation": "bound",
+      "quantifiers": [
+        [
+          "mass",
+          "forall"
+        ],
+        [
+          "mean",
+          "forall"
+        ],
+        [
+          "rateSecond",
+          "forall"
+        ],
+        [
+          "baseEmpty",
+          "forall"
+        ],
+        [
+          "baseTheta",
+          "forall"
+        ],
+        [
+          "switchEmpty",
+          "forall"
+        ],
+        [
+          "switchTheta",
+          "forall"
+        ],
+        [
+          "realCorrection",
+          "forall"
+        ],
+        [
+          "realTheta",
+          "forall"
+        ]
+      ],
+      "remaining": 14556,
+      "scope": "Conditional algebra over the declared real domain. The original expression is descriptive text. Bounds and counterexamples concern affine expressions over all assignments in that domain. Forward projections and sum estimates assume upper bounds. Gaps track their possible excess. Logarithms assume positive inputs and a common base greater than one. Quantifiers and source revisions are declarations. External assumptions, support and existential witnesses need separate review.",
+      "status": "checked",
+      "steps": [],
+      "trace": [],
+      "unit": "dimensionless",
+      "unresolved": []
+    }
+  },
+  "source": {
+    "id": "g41-bias-resample-v1",
+    "version": 1
+  },
+  "source_digest": "993e13cb24c16e5d58dd13cd0be33fb4af7db8acd64f5ed055b950aa35129c4c",
+  "source_type": "math-estimate",
+  "status": "checked",
+  "warnings": []
+}

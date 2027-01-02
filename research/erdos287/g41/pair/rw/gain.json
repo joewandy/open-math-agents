@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "unit": "dimensionless",
+  "expression": "Conditional contradiction for the two and three factor score. First check the four mixed moments per T. Then use the gain per H and the previously proved conditional bounds under failure of separation to check the composite square lower limit.",
+  "variables": [
+    {
+      "name": "pr",
+      "quantifier": "forall",
+      "lower": "8860/10000"
+    },
+    {
+      "name": "co",
+      "quantifier": "forall",
+      "lower": "15760/10000"
+    },
+    {
+      "name": "offset",
+      "quantifier": "forall",
+      "upper": "1/100000"
+    },
+    {
+      "name": "norm",
+      "quantifier": "forall",
+      "lower": 0,
+      "upper": "22406/10000"
+    },
+    {
+      "name": "ht",
+      "quantifier": "forall",
+      "lower": "99999/100000",
+      "upper": "100001/100000"
+    },
+    {
+      "name": "j",
+      "quantifier": "forall",
+      "lower": "11851648/1000000"
+    },
+    {
+      "name": "combined",
+      "quantifier": "forall",
+      "upper": "1417254/100000"
+    },
+    {
+      "name": "mh",
+      "quantifier": "forall",
+      "lower": 0,
+      "upper": "1000010000000/35083074865743"
+    },
+    {
+      "name": "mass",
+      "quantifier": "forall",
+      "lower": "244073/100000"
+    },
+    {
+      "name": "gain",
+      "quantifier": "forall",
+      "lower": "223/100"
+    }
+  ],
+  "goals": [
+    {
+      "name": "extra",
+      "left": {
+        "pr": "3/2",
+        "co": 2,
+        "offset": "-2036/100",
+        "norm": -1,
+        "ht": "-223/100"
+      },
+      "op": ">",
+      "right": 0
+    },
+    {
+      "name": "square",
+      "left": {
+        "1": "1527/100",
+        "j": "15/16",
+        "combined": "-3/2",
+        "mh": "-11399564/10000",
+        "mass": "2036/100",
+        "gain": 1
+      },
+      "op": ">",
+      "right": "2455198948/100000000"
+    }
+  ]
+}

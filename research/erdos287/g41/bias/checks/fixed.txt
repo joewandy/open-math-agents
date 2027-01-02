@@ -1,0 +1,3 @@
+The shortest residual log size is 41/80 and the shortest after marking is 41/1680
+The moving modulus, residual length, box and divisor powers fit the large-sieve estimates.
+The signed bound, prime-complement lower bound and total-mass comparison pass.

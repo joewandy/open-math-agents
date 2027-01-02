@@ -1,0 +1,8 @@
+Composite costs in units per prime hit with transfer allowance
+max length 3 ceiling mass, square in 1e-12 2444031375762 1895119332206
+thresholds second, cross, ratio down in 1e-12 22445246773649 6443188708376 1078666763637
+sufficient second, cross, ratio 4489/200 161/25 539/500
+max length 16 ceiling mass, square in 1e-12 2671806686426 2001150351374
+thresholds second, cross, ratio down in 1e-12 27084098390914 7864387607408 1101678427578
+sufficient second, cross, ratio 6771/250 393/50 1101/1000
+PASS for the diagonal and conditional cutoffs only
